@@ -1,8 +1,7 @@
 ---
-title: "Philippians 1 BBE | Read the Bible Online"
+title: "Philippians 1"
 linkTitle: "1"
-description: >
-  Read Philippians 1 Online | Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus at Philippi, with the Bishops and Deacons of the church...
+description: "Philippians 1 (BBE): Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus at Philippi, with the Bishops and Deacons of the church..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Philippians 2 BBE | Read the Bible Online"
+title: "Philippians 2"
 linkTitle: "2"
-description: >
-  Read Philippians 2 Online | If then there is any comfort in Christ, any help given by love, any uniting of hearts in the Spirit, any loving mercies and pity...
+description: "Philippians 2 (BBE): If then there is any comfort in Christ, any help given by love, any uniting of hearts in the Spirit, any loving mercies and pity..."
 weight: 2
 ---
 

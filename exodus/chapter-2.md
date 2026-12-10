@@ -1,8 +1,7 @@
 ---
-title: "Exodus 2 BBE | Read the Bible Online"
+title: "Exodus 2"
 linkTitle: "2"
-description: >
-  Read Exodus 2 Online | Now a man of the house of Levi took as his wife a daughter of Levi...
+description: "Exodus 2 (BBE): Now a man of the house of Levi took as his wife a daughter of Levi..."
 weight: 2
 ---
 

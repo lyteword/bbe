@@ -1,8 +1,7 @@
 ---
-title: "Exodus 16 BBE | Read the Bible Online"
+title: "Exodus 16"
 linkTitle: "16"
-description: >
-  Read Exodus 16 Online | And they went on their way from Elim, and all the children of Israel came into the waste land of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after they went out of the land of Egypt...
+description: "Exodus 16 (BBE): And they went on their way from Elim, and all the children of Israel came into the waste land of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after they went out of the land of Egypt..."
 weight: 16
 ---
 

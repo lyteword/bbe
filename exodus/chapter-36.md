@@ -1,8 +1,7 @@
 ---
-title: "Exodus 36 BBE | Read the Bible Online"
+title: "Exodus 36"
 linkTitle: "36"
-description: >
-  Read Exodus 36 Online | So let Bezalel and Oholiab get to work, with every wise-hearted man to whom the Lord has given wisdom and knowledge, to do whatever is necessary for the ordering of the holy place, as the Lord has given orders...
+description: "Exodus 36 (BBE): So let Bezalel and Oholiab get to work, with every wise-hearted man to whom the Lord has given wisdom and knowledge, to do whatever is necessary for the ordering of the holy place, as the Lord has given orders..."
 weight: 36
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 25 BBE | Read the Bible Online"
+title: "Exodus 25"
 linkTitle: "25"
-description: >
-  Read Exodus 25 Online | And the Lord said to Moses...
+description: "Exodus 25 (BBE): And the Lord said to Moses..."
 weight: 25
 ---
 

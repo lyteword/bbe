@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 BBE | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | Now these are the laws which you are to put before them...
+description: "Exodus 21 (BBE): Now these are the laws which you are to put before them..."
 weight: 21
 ---
 

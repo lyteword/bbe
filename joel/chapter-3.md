@@ -1,8 +1,7 @@
 ---
-title: "Joel 3 BBE | Read the Bible Online"
+title: "Joel 3"
 linkTitle: "3"
-description: >
-  Read Joel 3 Online | For in those days and in that time, when I let the fate of Judah and Jerusalem be changed...
+description: "Joel 3 (BBE): For in those days and in that time, when I let the fate of Judah and Jerusalem be changed..."
 weight: 3
 ---
 

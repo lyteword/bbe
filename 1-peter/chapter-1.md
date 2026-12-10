@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 1 BBE | Read the Bible Online"
+title: "1 Peter 1"
 linkTitle: "1"
-description: >
-  Read 1 Peter 1 Online | Peter, an Apostle of Jesus Christ, to the saints who are living in Pontus, Galatia, Cappadocia, Asia, and Bithynia...
+description: "1 Peter 1 (BBE): Peter, an Apostle of Jesus Christ, to the saints who are living in Pontus, Galatia, Cappadocia, Asia, and Bithynia..."
 weight: 1
 ---
 

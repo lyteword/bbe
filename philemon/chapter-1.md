@@ -1,8 +1,7 @@
 ---
-title: "Philemon 1 BBE | Read the Bible Online"
+title: "Philemon 1"
 linkTitle: "1"
-description: >
-  Read Philemon 1 Online | Paul, a prisoner of Jesus Christ, and Timothy our brother, to Philemon, our dear helper in the faith...
+description: "Philemon 1 (BBE): Paul, a prisoner of Jesus Christ, and Timothy our brother, to Philemon, our dear helper in the faith..."
 weight: 1
 ---
 

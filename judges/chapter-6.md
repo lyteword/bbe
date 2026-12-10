@@ -1,8 +1,7 @@
 ---
-title: "Judges 6 BBE | Read the Bible Online"
+title: "Judges 6"
 linkTitle: "6"
-description: >
-  Read Judges 6 Online | And the children of Israel did evil in the eyes of the Lord; and the Lord gave them up into the hand of Midian for seven years...
+description: "Judges 6 (BBE): And the children of Israel did evil in the eyes of the Lord; and the Lord gave them up into the hand of Midian for seven years..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 19 BBE | Read the Bible Online"
+title: "Judges 19"
 linkTitle: "19"
-description: >
-  Read Judges 19 Online | Now in those days, when there was no king in Israel, a certain Levite was living in the inmost parts of the hill-country of Ephraim, and he got for himself a servant-wife from Beth-lehem-judah...
+description: "Judges 19 (BBE): Now in those days, when there was no king in Israel, a certain Levite was living in the inmost parts of the hill-country of Ephraim, and he got for himself a servant-wife from Beth-lehem-judah..."
 weight: 19
 ---
 

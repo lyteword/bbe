@@ -1,8 +1,7 @@
 ---
-title: "Judges 13 BBE | Read the Bible Online"
+title: "Judges 13"
 linkTitle: "13"
-description: >
-  Read Judges 13 Online | And the children of Israel again did evil in the eyes of the Lord; and the Lord gave them into the hands of the Philistines for forty years...
+description: "Judges 13 (BBE): And the children of Israel again did evil in the eyes of the Lord; and the Lord gave them into the hands of the Philistines for forty years..."
 weight: 13
 ---
 

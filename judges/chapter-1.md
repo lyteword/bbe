@@ -1,8 +1,7 @@
 ---
-title: "Judges 1 BBE | Read the Bible Online"
+title: "Judges 1"
 linkTitle: "1"
-description: >
-  Read Judges 1 Online | Now after the death of Joshua, the children of Israel made request to the Lord, saying, Who is to go up first to make war for us against the Canaanites...
+description: "Judges 1 (BBE): Now after the death of Joshua, the children of Israel made request to the Lord, saying, Who is to go up first to make war for us against the Canaanites..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Malachi 4 BBE | Read the Bible Online"
+title: "Malachi 4"
 linkTitle: "4"
-description: >
-  Read Malachi 4 Online | For see, the day is coming, it is burning like an oven; all the men of pride and all who do evil will be dry stems of grass: and in the day which is coming they will be burned up, says the Lord of armies, till they have not a root or a branch...
+description: "Malachi 4 (BBE): For see, the day is coming, it is burning like an oven; all the men of pride and all who do evil will be dry stems of grass: and in the day which is coming they will be burned up, says the Lord of armies, till they have not a root or a branch..."
 weight: 4
 ---
 

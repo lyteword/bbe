@@ -1,8 +1,7 @@
 ---
-title: "Job 37 BBE | Read the Bible Online"
+title: "Job 37"
 linkTitle: "37"
-description: >
-  Read Job 37 Online | At this my heart is shaking; it is moved out of its place...
+description: "Job 37 (BBE): At this my heart is shaking; it is moved out of its place..."
 weight: 37
 ---
 

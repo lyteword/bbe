@@ -1,8 +1,7 @@
 ---
-title: "Job 11 BBE | Read the Bible Online"
+title: "Job 11"
 linkTitle: "11"
-description: >
-  Read Job 11 Online | Then Zophar the Naamathite made answer and said...
+description: "Job 11 (BBE): Then Zophar the Naamathite made answer and said..."
 weight: 11
 ---
 

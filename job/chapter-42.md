@@ -1,8 +1,7 @@
 ---
-title: "Job 42 BBE | Read the Bible Online"
+title: "Job 42"
 linkTitle: "42"
-description: >
-  Read Job 42 Online | And Job said in answer to the Lord...
+description: "Job 42 (BBE): And Job said in answer to the Lord..."
 weight: 42
 ---
 

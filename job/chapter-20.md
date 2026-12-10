@@ -1,8 +1,7 @@
 ---
-title: "Job 20 BBE | Read the Bible Online"
+title: "Job 20"
 linkTitle: "20"
-description: >
-  Read Job 20 Online | Then Zophar the Naamathite made answer and said...
+description: "Job 20 (BBE): Then Zophar the Naamathite made answer and said..."
 weight: 20
 ---
 

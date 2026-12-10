@@ -1,8 +1,7 @@
 ---
-title: "Job 36 BBE | Read the Bible Online"
+title: "Job 36"
 linkTitle: "36"
-description: >
-  Read Job 36 Online | And Elihu went on to say...
+description: "Job 36 (BBE): And Elihu went on to say..."
 weight: 36
 ---
 

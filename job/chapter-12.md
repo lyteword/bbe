@@ -1,8 +1,7 @@
 ---
-title: "Job 12 BBE | Read the Bible Online"
+title: "Job 12"
 linkTitle: "12"
-description: >
-  Read Job 12 Online | And Job made answer and said...
+description: "Job 12 (BBE): And Job made answer and said..."
 weight: 12
 ---
 

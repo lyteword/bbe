@@ -1,8 +1,7 @@
 ---
-title: "Job 3 BBE | Read the Bible Online"
+title: "Job 3"
 linkTitle: "3"
-description: >
-  Read Job 3 Online | Then, opening his mouth, and cursing the day of his birth...
+description: "Job 3 (BBE): Then, opening his mouth, and cursing the day of his birth..."
 weight: 3
 ---
 

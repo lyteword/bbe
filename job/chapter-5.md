@@ -1,8 +1,7 @@
 ---
-title: "Job 5 BBE | Read the Bible Online"
+title: "Job 5"
 linkTitle: "5"
-description: >
-  Read Job 5 Online | Give now a cry for help; is there anyone who will give you an answer? and to which of the holy ones will you make your prayer...
+description: "Job 5 (BBE): Give now a cry for help; is there anyone who will give you an answer? and to which of the holy ones will you make your prayer..."
 weight: 5
 ---
 

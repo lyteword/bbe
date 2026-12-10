@@ -1,8 +1,7 @@
 ---
-title: "Job 41 BBE | Read the Bible Online"
+title: "Job 41"
 linkTitle: "41"
-description: >
-  Read Job 41 Online | Is it possible for Leviathan to be pulled out with a fish-hook, or for a hook to be put through the bone of his mouth...
+description: "Job 41 (BBE): Is it possible for Leviathan to be pulled out with a fish-hook, or for a hook to be put through the bone of his mouth..."
 weight: 41
 ---
 

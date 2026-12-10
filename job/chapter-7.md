@@ -1,8 +1,7 @@
 ---
-title: "Job 7 BBE | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | Has not man his ordered time of trouble on the earth? and are not his days like the days of a servant working for payment...
+description: "Job 7 (BBE): Has not man his ordered time of trouble on the earth? and are not his days like the days of a servant working for payment..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 32 BBE | Read the Bible Online"
+title: "Job 32"
 linkTitle: "32"
-description: >
-  Read Job 32 Online | So these three men gave no more answers to Job, because he seemed to himself to be right...
+description: "Job 32 (BBE): So these three men gave no more answers to Job, because he seemed to himself to be right..."
 weight: 32
 ---
 

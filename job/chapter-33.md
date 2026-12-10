@@ -1,8 +1,7 @@
 ---
-title: "Job 33 BBE | Read the Bible Online"
+title: "Job 33"
 linkTitle: "33"
-description: >
-  Read Job 33 Online | And now, O Job, give ear to my words, and take note of all I say...
+description: "Job 33 (BBE): And now, O Job, give ear to my words, and take note of all I say..."
 weight: 33
 ---
 

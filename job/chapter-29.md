@@ -1,8 +1,7 @@
 ---
-title: "Job 29 BBE | Read the Bible Online"
+title: "Job 29"
 linkTitle: "29"
-description: >
-  Read Job 29 Online | And Job again took up the word and said...
+description: "Job 29 (BBE): And Job again took up the word and said..."
 weight: 29
 ---
 

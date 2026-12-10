@@ -1,8 +1,7 @@
 ---
-title: "Job 31 BBE | Read the Bible Online"
+title: "Job 31"
 linkTitle: "31"
-description: >
-  Read Job 31 Online | I made an agreement with my eyes; how then might my eyes be looking on a virgin...
+description: "Job 31 (BBE): I made an agreement with my eyes; how then might my eyes be looking on a virgin..."
 weight: 31
 ---
 

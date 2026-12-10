@@ -1,8 +1,7 @@
 ---
-title: "Job 19 BBE | Read the Bible Online"
+title: "Job 19"
 linkTitle: "19"
-description: >
-  Read Job 19 Online | And Job made answer and said...
+description: "Job 19 (BBE): And Job made answer and said..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 3 BBE | Read the Bible Online"
+title: "1 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 1 Timothy 3 Online | This is a true saying, A man desiring the position of a Bishop has a desire for a good work...
+description: "1 Timothy 3 (BBE): This is a true saying, A man desiring the position of a Bishop has a desire for a good work..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 4 BBE | Read the Bible Online"
+title: "1 Timothy 4"
 linkTitle: "4"
-description: >
-  Read 1 Timothy 4 Online | But the Spirit says clearly that in later times some will be turned away from the faith, giving their minds to spirits of deceit, and the teachings of evil spirits...
+description: "1 Timothy 4 (BBE): But the Spirit says clearly that in later times some will be turned away from the faith, giving their minds to spirits of deceit, and the teachings of evil spirits..."
 weight: 4
 ---
 

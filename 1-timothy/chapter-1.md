@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 1 BBE | Read the Bible Online"
+title: "1 Timothy 1"
 linkTitle: "1"
-description: >
-  Read 1 Timothy 1 Online | Paul, an Apostle of Jesus Christ, by the order of God our Saviour and Christ Jesus our hope...
+description: "1 Timothy 1 (BBE): Paul, an Apostle of Jesus Christ, by the order of God our Saviour and Christ Jesus our hope..."
 weight: 1
 ---
 

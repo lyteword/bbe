@@ -1,8 +1,7 @@
 ---
-title: "Joshua 4 BBE | Read the Bible Online"
+title: "Joshua 4"
 linkTitle: "4"
-description: >
-  Read Joshua 4 Online | Now when all the nation had come to the other side of Jordan, the Lord said to Joshua...
+description: "Joshua 4 (BBE): Now when all the nation had come to the other side of Jordan, the Lord said to Joshua..."
 weight: 4
 ---
 

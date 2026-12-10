@@ -1,8 +1,7 @@
 ---
-title: "Joshua 8 BBE | Read the Bible Online"
+title: "Joshua 8"
 linkTitle: "8"
-description: >
-  Read Joshua 8 Online | Then the Lord said to Joshua, Have no fear and do not be troubled: take with you all the fighting-men and go up against Ai: for I have given into your hands the king of Ai and his people and his town and his land...
+description: "Joshua 8 (BBE): Then the Lord said to Joshua, Have no fear and do not be troubled: take with you all the fighting-men and go up against Ai: for I have given into your hands the king of Ai and his people and his town and his land..."
 weight: 8
 ---
 

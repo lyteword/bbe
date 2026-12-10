@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 9 BBE | Read the Bible Online"
+title: "Nehemiah 9"
 linkTitle: "9"
-description: >
-  Read Nehemiah 9 Online | Now on the twenty-fourth day of this month the children of Israel came together, taking no food and putting haircloth and dust on their bodies...
+description: "Nehemiah 9 (BBE): Now on the twenty-fourth day of this month the children of Israel came together, taking no food and putting haircloth and dust on their bodies..."
 weight: 9
 ---
 

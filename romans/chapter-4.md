@@ -1,8 +1,7 @@
 ---
-title: "Romans 4 BBE | Read the Bible Online"
+title: "Romans 4"
 linkTitle: "4"
-description: >
-  Read Romans 4 Online | What, then, may we say that Abraham, our father after the flesh, has got...
+description: "Romans 4 (BBE): What, then, may we say that Abraham, our father after the flesh, has got..."
 weight: 4
 ---
 

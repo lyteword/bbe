@@ -1,8 +1,7 @@
 ---
-title: "Romans 11 BBE | Read the Bible Online"
+title: "Romans 11"
 linkTitle: "11"
-description: >
-  Read Romans 11 Online | So I say, Has God put his people on one side? Let there be no such thought. For I am of Israel, of the seed of Abraham, of the tribe of Benjamin...
+description: "Romans 11 (BBE): So I say, Has God put his people on one side? Let there be no such thought. For I am of Israel, of the seed of Abraham, of the tribe of Benjamin..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Romans 6 BBE | Read the Bible Online"
+title: "Romans 6"
 linkTitle: "6"
-description: >
-  Read Romans 6 Online | What may we say, then? are we to go on in sin so that there may be more grace...
+description: "Romans 6 (BBE): What may we say, then? are we to go on in sin so that there may be more grace..."
 weight: 6
 ---
 

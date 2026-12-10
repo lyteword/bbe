@@ -1,8 +1,7 @@
 ---
-title: "Romans 13 BBE | Read the Bible Online"
+title: "Romans 13"
 linkTitle: "13"
-description: >
-  Read Romans 13 Online | Let everyone put himself under the authority of the higher powers, because there is no power which is not of God, and all powers are ordered by God...
+description: "Romans 13 (BBE): Let everyone put himself under the authority of the higher powers, because there is no power which is not of God, and all powers are ordered by God..."
 weight: 13
 ---
 

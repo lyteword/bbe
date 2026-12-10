@@ -1,8 +1,7 @@
 ---
-title: "Romans 12 BBE | Read the Bible Online"
+title: "Romans 12"
 linkTitle: "12"
-description: >
-  Read Romans 12 Online | For this reason I make request to you, brothers, by the mercies of God, that you will give your bodies as a living offering, holy, pleasing to God, which is the worship it is right for you to give him...
+description: "Romans 12 (BBE): For this reason I make request to you, brothers, by the mercies of God, that you will give your bodies as a living offering, holy, pleasing to God, which is the worship it is right for you to give him..."
 weight: 12
 ---
 

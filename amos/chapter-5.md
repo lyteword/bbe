@@ -1,8 +1,7 @@
 ---
-title: "Amos 5 BBE | Read the Bible Online"
+title: "Amos 5"
 linkTitle: "5"
-description: >
-  Read Amos 5 Online | Give ear to this word, my song of sorrow over you, O children of Israel...
+description: "Amos 5 (BBE): Give ear to this word, my song of sorrow over you, O children of Israel..."
 weight: 5
 ---
 

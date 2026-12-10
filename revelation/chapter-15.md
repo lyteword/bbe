@@ -1,8 +1,7 @@
 ---
-title: "Revelation 15 BBE | Read the Bible Online"
+title: "Revelation 15"
 linkTitle: "15"
-description: >
-  Read Revelation 15 Online | And I saw another sign in heaven, great and strange; seven angels having the seven last punishments, for in them the wrath of God is complete...
+description: "Revelation 15 (BBE): And I saw another sign in heaven, great and strange; seven angels having the seven last punishments, for in them the wrath of God is complete..."
 weight: 15
 ---
 

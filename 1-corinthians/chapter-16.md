@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 16 BBE | Read the Bible Online"
+title: "1 Corinthians 16"
 linkTitle: "16"
-description: >
-  Read 1 Corinthians 16 Online | Now about the giving of money for the saints, as I gave orders to the churches of Galatia, so do you...
+description: "1 Corinthians 16 (BBE): Now about the giving of money for the saints, as I gave orders to the churches of Galatia, so do you..."
 weight: 16
 ---
 

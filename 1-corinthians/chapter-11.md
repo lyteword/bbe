@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 11 BBE | Read the Bible Online"
+title: "1 Corinthians 11"
 linkTitle: "11"
-description: >
-  Read 1 Corinthians 11 Online | So take me for your example, even as I take Christ for mine...
+description: "1 Corinthians 11 (BBE): So take me for your example, even as I take Christ for mine..."
 weight: 11
 ---
 

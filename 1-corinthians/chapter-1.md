@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 1 BBE | Read the Bible Online"
+title: "1 Corinthians 1"
 linkTitle: "1"
-description: >
-  Read 1 Corinthians 1 Online | Paul, an Apostle of Jesus Christ by the purpose of God, and Sosthenes the brother...
+description: "1 Corinthians 1 (BBE): Paul, an Apostle of Jesus Christ by the purpose of God, and Sosthenes the brother..."
 weight: 1
 ---
 

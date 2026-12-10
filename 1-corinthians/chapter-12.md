@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 12 BBE | Read the Bible Online"
+title: "1 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 1 Corinthians 12 Online | But about the things of the spirit, my brothers, it is not right for you to be without teaching...
+description: "1 Corinthians 12 (BBE): But about the things of the spirit, my brothers, it is not right for you to be without teaching..."
 weight: 12
 ---
 

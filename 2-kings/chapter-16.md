@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 16 BBE | Read the Bible Online"
+title: "2 Kings 16"
 linkTitle: "16"
-description: >
-  Read 2 Kings 16 Online | In the seventeenth year of Pekah, the son of Remaliah, Ahaz, the son of Jotham, became king of Judah...
+description: "2 Kings 16 (BBE): In the seventeenth year of Pekah, the son of Remaliah, Ahaz, the son of Jotham, became king of Judah..."
 weight: 16
 ---
 

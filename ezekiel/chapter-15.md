@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 15 BBE | Read the Bible Online"
+title: "Ezekiel 15"
 linkTitle: "15"
-description: >
-  Read Ezekiel 15 Online | And the word of the Lord came to me, saying...
+description: "Ezekiel 15 (BBE): And the word of the Lord came to me, saying..."
 weight: 15
 ---
 

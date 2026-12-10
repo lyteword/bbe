@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 19 BBE | Read the Bible Online"
+title: "Ezekiel 19"
 linkTitle: "19"
-description: >
-  Read Ezekiel 19 Online | Take up now a song of grief for the ruler of Israel, and say...
+description: "Ezekiel 19 (BBE): Take up now a song of grief for the ruler of Israel, and say..."
 weight: 19
 ---
 

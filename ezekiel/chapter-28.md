@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 28 BBE | Read the Bible Online"
+title: "Ezekiel 28"
 linkTitle: "28"
-description: >
-  Read Ezekiel 28 Online | The word of the Lord came to me again, saying...
+description: "Ezekiel 28 (BBE): The word of the Lord came to me again, saying..."
 weight: 28
 ---
 

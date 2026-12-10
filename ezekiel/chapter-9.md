@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 9 BBE | Read the Bible Online"
+title: "Ezekiel 9"
 linkTitle: "9"
-description: >
-  Read Ezekiel 9 Online | Then crying out in my hearing in a loud voice, he said, Let the overseers of the town come near, every man armed...
+description: "Ezekiel 9 (BBE): Then crying out in my hearing in a loud voice, he said, Let the overseers of the town come near, every man armed..."
 weight: 9
 ---
 

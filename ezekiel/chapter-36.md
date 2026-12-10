@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 36 BBE | Read the Bible Online"
+title: "Ezekiel 36"
 linkTitle: "36"
-description: >
-  Read Ezekiel 36 Online | And you, son of man, be a prophet about the mountains of Israel, and say, You mountains of Israel, give ear to the word of the Lord...
+description: "Ezekiel 36 (BBE): And you, son of man, be a prophet about the mountains of Israel, and say, You mountains of Israel, give ear to the word of the Lord..."
 weight: 36
 ---
 

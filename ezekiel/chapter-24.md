@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 24 BBE | Read the Bible Online"
+title: "Ezekiel 24"
 linkTitle: "24"
-description: >
-  Read Ezekiel 24 Online | And the word of the Lord came to me in the ninth year, in the tenth month, on the tenth day of the month, saying...
+description: "Ezekiel 24 (BBE): And the word of the Lord came to me in the ninth year, in the tenth month, on the tenth day of the month, saying..."
 weight: 24
 ---
 

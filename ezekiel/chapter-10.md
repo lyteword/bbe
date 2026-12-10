@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 10 BBE | Read the Bible Online"
+title: "Ezekiel 10"
 linkTitle: "10"
-description: >
-  Read Ezekiel 10 Online | Then looking, I saw that on the arch which was over the head of the winged ones there was seen over them what seemed like a sapphire stone, having the form of a king's seat...
+description: "Ezekiel 10 (BBE): Then looking, I saw that on the arch which was over the head of the winged ones there was seen over them what seemed like a sapphire stone, having the form of a king's seat..."
 weight: 10
 ---
 

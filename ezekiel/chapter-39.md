@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 39 BBE | Read the Bible Online"
+title: "Ezekiel 39"
 linkTitle: "39"
-description: >
-  Read Ezekiel 39 Online | And you, son of man, be a prophet against Gog, and say, These are the words of the Lord: See, I am against you, O Gog, ruler of Rosh, Meshech, and Tubal...
+description: "Ezekiel 39 (BBE): And you, son of man, be a prophet against Gog, and say, These are the words of the Lord: See, I am against you, O Gog, ruler of Rosh, Meshech, and Tubal..."
 weight: 39
 ---
 

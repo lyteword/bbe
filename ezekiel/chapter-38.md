@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 38 BBE | Read the Bible Online"
+title: "Ezekiel 38"
 linkTitle: "38"
-description: >
-  Read Ezekiel 38 Online | And the word of the Lord came to me, saying...
+description: "Ezekiel 38 (BBE): And the word of the Lord came to me, saying..."
 weight: 38
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 2 BBE | Read the Bible Online"
+title: "Ephesians 2"
 linkTitle: "2"
-description: >
-  Read Ephesians 2 Online | And to you did he give life, when you were dead through your wrongdoing and sins...
+description: "Ephesians 2 (BBE): And to you did he give life, when you were dead through your wrongdoing and sins..."
 weight: 2
 ---
 

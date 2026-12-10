@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 50 BBE | Read the Bible Online"
+title: "Jeremiah 50"
 linkTitle: "50"
-description: >
-  Read Jeremiah 50 Online | The word which the Lord said about Babylon, about the land of the Chaldaeans, by Jeremiah the prophet...
+description: "Jeremiah 50 (BBE): The word which the Lord said about Babylon, about the land of the Chaldaeans, by Jeremiah the prophet..."
 weight: 50
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 47 BBE | Read the Bible Online"
+title: "Jeremiah 47"
 linkTitle: "47"
-description: >
-  Read Jeremiah 47 Online | The word of the Lord which came to Jeremiah the prophet about the Philistines, before Pharaoh's attack on Gaza...
+description: "Jeremiah 47 (BBE): The word of the Lord which came to Jeremiah the prophet about the Philistines, before Pharaoh's attack on Gaza..."
 weight: 47
 ---
 

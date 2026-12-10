@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 26 BBE | Read the Bible Online"
+title: "Jeremiah 26"
 linkTitle: "26"
-description: >
-  Read Jeremiah 26 Online | When Jehoiakim, the son of Josiah, king of Judah, first became king, this word came from the Lord, saying...
+description: "Jeremiah 26 (BBE): When Jehoiakim, the son of Josiah, king of Judah, first became king, this word came from the Lord, saying..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 11 BBE | Read the Bible Online"
+title: "Jeremiah 11"
 linkTitle: "11"
-description: >
-  Read Jeremiah 11 Online | The word which came to Jeremiah from the Lord, saying...
+description: "Jeremiah 11 (BBE): The word which came to Jeremiah from the Lord, saying..."
 weight: 11
 ---
 

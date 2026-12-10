@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 33 BBE | Read the Bible Online"
+title: "Jeremiah 33"
 linkTitle: "33"
-description: >
-  Read Jeremiah 33 Online | Then the word of the Lord came to Jeremiah the second time, while he was still shut up in the place of the armed watchmen, saying...
+description: "Jeremiah 33 (BBE): Then the word of the Lord came to Jeremiah the second time, while he was still shut up in the place of the armed watchmen, saying..."
 weight: 33
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 4 BBE | Read the Bible Online"
+title: "Jeremiah 4"
 linkTitle: "4"
-description: >
-  Read Jeremiah 4 Online | If you will come back, O Israel, says the Lord, you will come back to me: and if you will put away your disgusting ways, you will not be sent away from before me...
+description: "Jeremiah 4 (BBE): If you will come back, O Israel, says the Lord, you will come back to me: and if you will put away your disgusting ways, you will not be sent away from before me..."
 weight: 4
 ---
 

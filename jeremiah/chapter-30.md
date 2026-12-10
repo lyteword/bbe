@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 30 BBE | Read the Bible Online"
+title: "Jeremiah 30"
 linkTitle: "30"
-description: >
-  Read Jeremiah 30 Online | The word which came to Jeremiah from the Lord, saying...
+description: "Jeremiah 30 (BBE): The word which came to Jeremiah from the Lord, saying..."
 weight: 30
 ---
 

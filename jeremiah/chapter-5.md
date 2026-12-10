@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 5 BBE | Read the Bible Online"
+title: "Jeremiah 5"
 linkTitle: "5"
-description: >
-  Read Jeremiah 5 Online | Go quickly through the streets of Jerusalem, and see now, and get knowledge, and make a search in her wide places if there is a man, if there is one in her who is upright, who keeps faith; and she will have my forgiveness...
+description: "Jeremiah 5 (BBE): Go quickly through the streets of Jerusalem, and see now, and get knowledge, and make a search in her wide places if there is a man, if there is one in her who is upright, who keeps faith; and she will have my forgiveness..."
 weight: 5
 ---
 

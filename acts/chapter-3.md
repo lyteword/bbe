@@ -1,8 +1,7 @@
 ---
-title: "Acts 3 BBE | Read the Bible Online"
+title: "Acts 3"
 linkTitle: "3"
-description: >
-  Read Acts 3 Online | Now Peter and John were going up to the Temple at the ninth hour, the hour of prayer...
+description: "Acts 3 (BBE): Now Peter and John were going up to the Temple at the ninth hour, the hour of prayer..."
 weight: 3
 ---
 

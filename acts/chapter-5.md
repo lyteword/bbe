@@ -1,8 +1,7 @@
 ---
-title: "Acts 5 BBE | Read the Bible Online"
+title: "Acts 5"
 linkTitle: "5"
-description: >
-  Read Acts 5 Online | But a certain man named Ananias, with Sapphira his wife, got money for his property...
+description: "Acts 5 (BBE): But a certain man named Ananias, with Sapphira his wife, got money for his property..."
 weight: 5
 ---
 

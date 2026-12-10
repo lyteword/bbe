@@ -1,8 +1,7 @@
 ---
-title: "Acts 9 BBE | Read the Bible Online"
+title: "Acts 9"
 linkTitle: "9"
-description: >
-  Read Acts 9 Online | But Saul, still burning with desire to put to death the disciples of the Lord, went to the high priest...
+description: "Acts 9 (BBE): But Saul, still burning with desire to put to death the disciples of the Lord, went to the high priest..."
 weight: 9
 ---
 

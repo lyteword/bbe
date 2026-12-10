@@ -1,8 +1,7 @@
 ---
-title: "Acts 19 BBE | Read the Bible Online"
+title: "Acts 19"
 linkTitle: "19"
-description: >
-  Read Acts 19 Online | And it came about that while Apollos was at Corinth, Paul, having gone through the higher country, came to Ephesus, where there were certain disciples...
+description: "Acts 19 (BBE): And it came about that while Apollos was at Corinth, Paul, having gone through the higher country, came to Ephesus, where there were certain disciples..."
 weight: 19
 ---
 

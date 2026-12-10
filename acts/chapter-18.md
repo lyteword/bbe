@@ -1,8 +1,7 @@
 ---
-title: "Acts 18 BBE | Read the Bible Online"
+title: "Acts 18"
 linkTitle: "18"
-description: >
-  Read Acts 18 Online | After these things, he went away from Athens, and came to Corinth...
+description: "Acts 18 (BBE): After these things, he went away from Athens, and came to Corinth..."
 weight: 18
 ---
 

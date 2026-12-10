@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 BBE | Read the Bible Online"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Read Acts 28 Online | And when we were safe, we made the discovery that the island was named Melita...
+description: "Acts 28 (BBE): And when we were safe, we made the discovery that the island was named Melita..."
 weight: 28
 ---
 

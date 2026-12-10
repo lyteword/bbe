@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 BBE | Read the Bible Online"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Read Acts 7 Online | Then the high priest said, Are these things true...
+description: "Acts 7 (BBE): Then the high priest said, Are these things true..."
 weight: 7
 ---
 

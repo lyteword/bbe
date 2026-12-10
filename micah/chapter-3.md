@@ -1,8 +1,7 @@
 ---
-title: "Micah 3 BBE | Read the Bible Online"
+title: "Micah 3"
 linkTitle: "3"
-description: >
-  Read Micah 3 Online | And I said, Give ear, now, you heads of Jacob and rulers of the people of Israel: is it not for you to have knowledge of what is right...
+description: "Micah 3 (BBE): And I said, Give ear, now, you heads of Jacob and rulers of the people of Israel: is it not for you to have knowledge of what is right..."
 weight: 3
 ---
 

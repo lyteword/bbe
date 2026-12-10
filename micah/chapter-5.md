@@ -1,8 +1,7 @@
 ---
-title: "Micah 5 BBE | Read the Bible Online"
+title: "Micah 5"
 linkTitle: "5"
-description: >
-  Read Micah 5 Online | Now you will give yourselves deep wounds for grief; they will put up a wall round us: they will give the judge of Israel a blow on the face with a rod...
+description: "Micah 5 (BBE): Now you will give yourselves deep wounds for grief; they will put up a wall round us: they will give the judge of Israel a blow on the face with a rod..."
 weight: 5
 ---
 

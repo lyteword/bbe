@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 33 BBE | Read the Bible Online"
+title: "2 Chronicles 33"
 linkTitle: "33"
-description: >
-  Read 2 Chronicles 33 Online | Manasseh was twelve years old when he became king, and he was ruling for fifty-five years in Jerusalem...
+description: "2 Chronicles 33 (BBE): Manasseh was twelve years old when he became king, and he was ruling for fifty-five years in Jerusalem..."
 weight: 33
 ---
 

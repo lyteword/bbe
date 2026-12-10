@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 21 BBE | Read the Bible Online"
+title: "2 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 2 Chronicles 21 Online | And Jehoshaphat went to rest with his fathers, and his body was put into the earth in the town of David. And Jehoram his son became king in his place...
+description: "2 Chronicles 21 (BBE): And Jehoshaphat went to rest with his fathers, and his body was put into the earth in the town of David. And Jehoram his son became king in his place..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 7 BBE | Read the Bible Online"
+title: "2 Chronicles 7"
 linkTitle: "7"
-description: >
-  Read 2 Chronicles 7 Online | Now when Solomon's prayers were ended, fire came down from heaven, burning up all the offerings; and the house was full of the glory of the Lord...
+description: "2 Chronicles 7 (BBE): Now when Solomon's prayers were ended, fire came down from heaven, burning up all the offerings; and the house was full of the glory of the Lord..."
 weight: 7
 ---
 

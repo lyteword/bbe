@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 4 BBE | Read the Bible Online"
+title: "2 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 2 Chronicles 4 Online | Then he made a brass altar, twenty cubits long, twenty cubits wide and ten cubits high...
+description: "2 Chronicles 4 (BBE): Then he made a brass altar, twenty cubits long, twenty cubits wide and ten cubits high..."
 weight: 4
 ---
 

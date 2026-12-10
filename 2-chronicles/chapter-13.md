@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 13 BBE | Read the Bible Online"
+title: "2 Chronicles 13"
 linkTitle: "13"
-description: >
-  Read 2 Chronicles 13 Online | In the eighteenth year of King Jeroboam, Abijah became king over Judah...
+description: "2 Chronicles 13 (BBE): In the eighteenth year of King Jeroboam, Abijah became king over Judah..."
 weight: 13
 ---
 

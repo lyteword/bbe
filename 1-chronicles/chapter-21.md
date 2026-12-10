@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 21 BBE | Read the Bible Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 1 Chronicles 21 Online | Now Satan, designing evil against Israel, put into David's mind the impulse to take the number of Israel...
+description: "1 Chronicles 21 (BBE): Now Satan, designing evil against Israel, put into David's mind the impulse to take the number of Israel..."
 weight: 21
 ---
 

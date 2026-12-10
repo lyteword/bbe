@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 10 BBE | Read the Bible Online"
+title: "1 Chronicles 10"
 linkTitle: "10"
-description: >
-  Read 1 Chronicles 10 Online | Now the Philistines were fighting against Israel; and the men of Israel went in flight before the Philistines, falling down wounded in Mount Gilboa...
+description: "1 Chronicles 10 (BBE): Now the Philistines were fighting against Israel; and the men of Israel went in flight before the Philistines, falling down wounded in Mount Gilboa..."
 weight: 10
 ---
 

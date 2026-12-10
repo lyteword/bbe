@@ -1,8 +1,7 @@
 ---
-title: "Titus 3 BBE | Read the Bible Online"
+title: "Titus 3"
 linkTitle: "3"
-description: >
-  Read Titus 3 Online | Make clear to them that they are to put themselves under rulers and authorities, to do what they are ordered, to be ready for every good work...
+description: "Titus 3 (BBE): Make clear to them that they are to put themselves under rulers and authorities, to do what they are ordered, to be ready for every good work..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 11 BBE | Read the Bible Online"
+title: "Luke 11"
 linkTitle: "11"
-description: >
-  Read Luke 11 Online | And it came about that he was in prayer in a certain place, and when he came to an end, one of his disciples said to him, Lord, will you give us teaching about prayer, as John did to his disciples...
+description: "Luke 11 (BBE): And it came about that he was in prayer in a certain place, and when he came to an end, one of his disciples said to him, Lord, will you give us teaching about prayer, as John did to his disciples..."
 weight: 11
 ---
 

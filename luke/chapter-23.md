@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 BBE | Read the Bible Online"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Read Luke 23 Online | And they all went and took him before Pilate...
+description: "Luke 23 (BBE): And they all went and took him before Pilate..."
 weight: 23
 ---
 

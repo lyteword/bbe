@@ -1,8 +1,7 @@
 ---
-title: "Hosea 13 BBE | Read the Bible Online"
+title: "Hosea 13"
 linkTitle: "13"
-description: >
-  Read Hosea 13 Online | When the words of my law came from Ephraim, he was lifted up in Israel; but when he did evil through the Baal, death overtook him...
+description: "Hosea 13 (BBE): When the words of my law came from Ephraim, he was lifted up in Israel; but when he did evil through the Baal, death overtook him..."
 weight: 13
 ---
 

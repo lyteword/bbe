@@ -1,8 +1,7 @@
 ---
-title: "Hosea 14 BBE | Read the Bible Online"
+title: "Hosea 14"
 linkTitle: "14"
-description: >
-  Read Hosea 14 Online | O Israel, come back to the Lord your God; for your evil-doing has been the cause of your fall...
+description: "Hosea 14 (BBE): O Israel, come back to the Lord your God; for your evil-doing has been the cause of your fall..."
 weight: 14
 ---
 

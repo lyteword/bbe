@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 1 BBE | Read the Bible Online"
+title: "Song of Solomon 1"
 linkTitle: "1"
-description: >
-  Read Song Of Solomon 1 Online | The song of Songs, which is Solomon's...
+description: "Song of Solomon 1 (BBE): The song of Songs, which is Solomon's..."
 weight: 1
 ---
 

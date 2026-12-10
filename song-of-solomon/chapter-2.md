@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 2 BBE | Read the Bible Online"
+title: "Song of Solomon 2"
 linkTitle: "2"
-description: >
-  Read Song Of Solomon 2 Online | I am a rose of Sharon, a flower of the valleys...
+description: "Song of Solomon 2 (BBE): I am a rose of Sharon, a flower of the valleys..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Daniel 7 BBE | Read the Bible Online"
+title: "Daniel 7"
 linkTitle: "7"
-description: >
-  Read Daniel 7 Online | In the first year of Belshazzar, king of Babylon, Daniel saw a dream, and visions came into his head on his bed: then he put the dream in writing...
+description: "Daniel 7 (BBE): In the first year of Belshazzar, king of Babylon, Daniel saw a dream, and visions came into his head on his bed: then he put the dream in writing..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Daniel 4 BBE | Read the Bible Online"
+title: "Daniel 4"
 linkTitle: "4"
-description: >
-  Read Daniel 4 Online | Nebuchadnezzar the king, to all the peoples, nations, and languages living in all the earth: May your peace be increased...
+description: "Daniel 4 (BBE): Nebuchadnezzar the king, to all the peoples, nations, and languages living in all the earth: May your peace be increased..."
 weight: 4
 ---
 

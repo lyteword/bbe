@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 7 BBE | Read the Bible Online"
+title: "Ecclesiastes 7"
 linkTitle: "7"
-description: >
-  Read Ecclesiastes 7 Online | A good name is better than oil of great price, and the day of death than the day of birth...
+description: "Ecclesiastes 7 (BBE): A good name is better than oil of great price, and the day of death than the day of birth..."
 weight: 7
 ---
 

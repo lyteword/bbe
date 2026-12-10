@@ -1,8 +1,7 @@
 ---
-title: "Psalm 28 BBE | Read the Bible Online"
+title: "Psalm 28"
 linkTitle: "28"
-description: >
-  Read Psalm 28 Online | My cry goes up to you, O Lord, my Rock; do not keep back your answer from me, so that I may not become like those who go down into the underworld...
+description: "Psalm 28 (BBE): My cry goes up to you, O Lord, my Rock; do not keep back your answer from me, so that I may not become like those who go down into the underworld..."
 weight: 28
 ---
 

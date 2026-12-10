@@ -1,8 +1,7 @@
 ---
-title: "Genesis 43 BBE | Read the Bible Online"
+title: "Genesis 43"
 linkTitle: "43"
-description: >
-  Read Genesis 43 Online | Now the land was in bitter need of food...
+description: "Genesis 43 (BBE): Now the land was in bitter need of food..."
 weight: 43
 ---
 

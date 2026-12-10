@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 7 BBE | Read the Bible Online"
+title: "Jeremiah 7"
 linkTitle: "7"
-description: >
-  Read Jeremiah 7 Online | The word which came to Jeremiah from the Lord, saying...
+description: "Jeremiah 7 (BBE): The word which came to Jeremiah from the Lord, saying..."
 weight: 7
 ---
 

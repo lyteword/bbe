@@ -1,8 +1,7 @@
 ---
-title: "Psalm 99 BBE | Read the Bible Online"
+title: "Psalm 99"
 linkTitle: "99"
-description: >
-  Read Psalm 99 Online | The Lord is King; let the peoples be in fear: his seat is on the winged ones; let the earth be moved...
+description: "Psalm 99 (BBE): The Lord is King; let the peoples be in fear: his seat is on the winged ones; let the earth be moved..."
 weight: 99
 ---
 

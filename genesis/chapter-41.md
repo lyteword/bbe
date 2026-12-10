@@ -1,8 +1,7 @@
 ---
-title: "Genesis 41 BBE | Read the Bible Online"
+title: "Genesis 41"
 linkTitle: "41"
-description: >
-  Read Genesis 41 Online | Now after two years had gone by, Pharaoh had a dream; and in his dream he was by the side of the Nile...
+description: "Genesis 41 (BBE): Now after two years had gone by, Pharaoh had a dream; and in his dream he was by the side of the Nile..."
 weight: 41
 ---
 

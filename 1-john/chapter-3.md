@@ -1,8 +1,7 @@
 ---
-title: "1 John 3 BBE | Read the Bible Online"
+title: "1 John 3"
 linkTitle: "3"
-description: >
-  Read 1 John 3 Online | See what great love the Father has given us in naming us the children of God; and such we are. For this reason the world does not see who we are, because it did not see who he was...
+description: "1 John 3 (BBE): See what great love the Father has given us in naming us the children of God; and such we are. For this reason the world does not see who we are, because it did not see who he was..."
 weight: 3
 ---
 

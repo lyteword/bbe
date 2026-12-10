@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 16 BBE | Read the Bible Online"
+title: "Jeremiah 16"
 linkTitle: "16"
-description: >
-  Read Jeremiah 16 Online | Then again the word of the Lord came to me, saying...
+description: "Jeremiah 16 (BBE): Then again the word of the Lord came to me, saying..."
 weight: 16
 ---
 

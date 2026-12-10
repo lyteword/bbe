@@ -1,8 +1,7 @@
 ---
-title: "Psalm 10 BBE | Read the Bible Online"
+title: "Psalm 10"
 linkTitle: "10"
-description: >
-  Read Psalm 10 Online | Why do you keep far away, O Lord? why are you not to be seen in times of trouble...
+description: "Psalm 10 (BBE): Why do you keep far away, O Lord? why are you not to be seen in times of trouble..."
 weight: 10
 ---
 

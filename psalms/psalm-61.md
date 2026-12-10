@@ -1,8 +1,7 @@
 ---
-title: "Psalm 61 BBE | Read the Bible Online"
+title: "Psalm 61"
 linkTitle: "61"
-description: >
-  Read Psalm 61 Online | Let my cry come to you, O God; let your ears be open to my prayer...
+description: "Psalm 61 (BBE): Let my cry come to you, O God; let your ears be open to my prayer..."
 weight: 61
 ---
 

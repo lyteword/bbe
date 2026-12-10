@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 27 BBE | Read the Bible Online"
+title: "Proverbs 27"
 linkTitle: "27"
-description: >
-  Read Proverbs 27 Online | Do not make a noise about tomorrow, for you are not certain what a day's outcome may be...
+description: "Proverbs 27 (BBE): Do not make a noise about tomorrow, for you are not certain what a day's outcome may be..."
 weight: 27
 ---
 

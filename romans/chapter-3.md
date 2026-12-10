@@ -1,8 +1,7 @@
 ---
-title: "Romans 3 BBE | Read the Bible Online"
+title: "Romans 3"
 linkTitle: "3"
-description: >
-  Read Romans 3 Online | How then is the Jew better off? or what profit is there in circumcision...
+description: "Romans 3 (BBE): How then is the Jew better off? or what profit is there in circumcision..."
 weight: 3
 ---
 

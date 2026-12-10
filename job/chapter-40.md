@@ -1,8 +1,7 @@
 ---
-title: "Job 40 BBE | Read the Bible Online"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Read Job 40 Online | .....
+description: "Job 40 (BBE): ..."
 weight: 40
 ---
 

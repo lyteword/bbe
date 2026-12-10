@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 14 BBE | Read the Bible Online"
+title: "2 Samuel 14"
 linkTitle: "14"
-description: >
-  Read 2 Samuel 14 Online | Now it was clear to Joab, the son of Zeruiah, that the king's heart was turning to Absalom...
+description: "2 Samuel 14 (BBE): Now it was clear to Joab, the son of Zeruiah, that the king's heart was turning to Absalom..."
 weight: 14
 ---
 

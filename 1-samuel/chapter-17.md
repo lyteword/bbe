@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 17 BBE | Read the Bible Online"
+title: "1 Samuel 17"
 linkTitle: "17"
-description: >
-  Read 1 Samuel 17 Online | Now the Philistines got their armies together for war, and came together at Socoh in the land of Judah, and took up their position between Socoh and Azekah in Ephes-dammim...
+description: "1 Samuel 17 (BBE): Now the Philistines got their armies together for war, and came together at Socoh in the land of Judah, and took up their position between Socoh and Azekah in Ephes-dammim..."
 weight: 17
 ---
 

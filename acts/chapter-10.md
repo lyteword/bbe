@@ -1,8 +1,7 @@
 ---
-title: "Acts 10 BBE | Read the Bible Online"
+title: "Acts 10"
 linkTitle: "10"
-description: >
-  Read Acts 10 Online | Now there was a certain man in Caesarea, named Cornelius, the captain of the Italian band of the army...
+description: "Acts 10 (BBE): Now there was a certain man in Caesarea, named Cornelius, the captain of the Italian band of the army..."
 weight: 10
 ---
 

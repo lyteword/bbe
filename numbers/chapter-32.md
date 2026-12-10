@@ -1,8 +1,7 @@
 ---
-title: "Numbers 32 BBE | Read the Bible Online"
+title: "Numbers 32"
 linkTitle: "32"
-description: >
-  Read Numbers 32 Online | Now the children of Reuben and the children of Gad had a great number of cattle: and when they saw that the land of Jazer and the land of Gilead was a good place for cattle...
+description: "Numbers 32 (BBE): Now the children of Reuben and the children of Gad had a great number of cattle: and when they saw that the land of Jazer and the land of Gilead was a good place for cattle..."
 weight: 32
 ---
 

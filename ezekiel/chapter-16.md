@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 16 BBE | Read the Bible Online"
+title: "Ezekiel 16"
 linkTitle: "16"
-description: >
-  Read Ezekiel 16 Online | And the word of the Lord came to me, saying...
+description: "Ezekiel 16 (BBE): And the word of the Lord came to me, saying..."
 weight: 16
 ---
 

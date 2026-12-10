@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 27 BBE | Read the Bible Online"
+title: "Ezekiel 27"
 linkTitle: "27"
-description: >
-  Read Ezekiel 27 Online | The word of the Lord came to me again, saying...
+description: "Ezekiel 27 (BBE): The word of the Lord came to me again, saying..."
 weight: 27
 ---
 

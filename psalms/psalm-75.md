@@ -1,8 +1,7 @@
 ---
-title: "Psalm 75 BBE | Read the Bible Online"
+title: "Psalm 75"
 linkTitle: "75"
-description: >
-  Read Psalm 75 Online | To you, O God, we give praise, to you we give praise: and those who give honour to your name make clear your works of power...
+description: "Psalm 75 (BBE): To you, O God, we give praise, to you we give praise: and those who give honour to your name make clear your works of power..."
 weight: 75
 ---
 

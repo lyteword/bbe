@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 9 BBE | Read the Bible Online"
+title: "1 Samuel 9"
 linkTitle: "9"
-description: >
-  Read 1 Samuel 9 Online | Now there was a man of Benjamin named Kish, the son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah, a Benjamite, a man of wealth...
+description: "1 Samuel 9 (BBE): Now there was a man of Benjamin named Kish, the son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah, a Benjamite, a man of wealth..."
 weight: 9
 ---
 

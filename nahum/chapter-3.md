@@ -1,8 +1,7 @@
 ---
-title: "Nahum 3 BBE | Read the Bible Online"
+title: "Nahum 3"
 linkTitle: "3"
-description: >
-  Read Nahum 3 Online | A curse is on the town of blood; it is full of deceit and violent acts; and there is no end to the taking of life...
+description: "Nahum 3 (BBE): A curse is on the town of blood; it is full of deceit and violent acts; and there is no end to the taking of life..."
 weight: 3
 ---
 

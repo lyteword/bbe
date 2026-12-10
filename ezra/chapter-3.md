@@ -1,8 +1,7 @@
 ---
-title: "Ezra 3 BBE | Read the Bible Online"
+title: "Ezra 3"
 linkTitle: "3"
-description: >
-  Read Ezra 3 Online | And when the seventh month came, and the children of Israel were in the towns, the people came together like one man to Jerusalem...
+description: "Ezra 3 (BBE): And when the seventh month came, and the children of Israel were in the towns, the people came together like one man to Jerusalem..."
 weight: 3
 ---
 

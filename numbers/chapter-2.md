@@ -1,8 +1,7 @@
 ---
-title: "Numbers 2 BBE | Read the Bible Online"
+title: "Numbers 2"
 linkTitle: "2"
-description: >
-  Read Numbers 2 Online | And the Lord said to Moses and Aaron...
+description: "Numbers 2 (BBE): And the Lord said to Moses and Aaron..."
 weight: 2
 ---
 

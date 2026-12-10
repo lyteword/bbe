@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 13 BBE | Read the Bible Online"
+title: "Ezekiel 13"
 linkTitle: "13"
-description: >
-  Read Ezekiel 13 Online | And the word of the Lord came to me, saying...
+description: "Ezekiel 13 (BBE): And the word of the Lord came to me, saying..."
 weight: 13
 ---
 

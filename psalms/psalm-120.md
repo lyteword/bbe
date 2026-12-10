@@ -1,8 +1,7 @@
 ---
-title: "Psalm 120 BBE | Read the Bible Online"
+title: "Psalm 120"
 linkTitle: "120"
-description: >
-  Read Psalm 120 Online | In my trouble my cry went up to the Lord, and he gave me an answer...
+description: "Psalm 120 (BBE): In my trouble my cry went up to the Lord, and he gave me an answer..."
 weight: 120
 ---
 

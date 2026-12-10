@@ -1,8 +1,7 @@
 ---
-title: "Genesis 6 BBE | Read the Bible Online"
+title: "Genesis 6"
 linkTitle: "6"
-description: >
-  Read Genesis 6 Online | And after a time, when men were increasing on the earth, and had daughters...
+description: "Genesis 6 (BBE): And after a time, when men were increasing on the earth, and had daughters..."
 weight: 6
 ---
 

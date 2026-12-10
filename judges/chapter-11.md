@@ -1,8 +1,7 @@
 ---
-title: "Judges 11 BBE | Read the Bible Online"
+title: "Judges 11"
 linkTitle: "11"
-description: >
-  Read Judges 11 Online | Now Jephthah the Gileadite was a great man of war; he was the son of a loose woman, and Gilead was his father...
+description: "Judges 11 (BBE): Now Jephthah the Gileadite was a great man of war; he was the son of a loose woman, and Gilead was his father..."
 weight: 11
 ---
 

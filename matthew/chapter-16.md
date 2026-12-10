@@ -1,8 +1,7 @@
 ---
-title: "Matthew 16 BBE | Read the Bible Online"
+title: "Matthew 16"
 linkTitle: "16"
-description: >
-  Read Matthew 16 Online | And the Pharisees and Sadducees came and, testing him, made a request to him to give them a sign from heaven...
+description: "Matthew 16 (BBE): And the Pharisees and Sadducees came and, testing him, made a request to him to give them a sign from heaven..."
 weight: 16
 ---
 

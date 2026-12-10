@@ -1,8 +1,7 @@
 ---
-title: "Hosea 2 BBE | Read the Bible Online"
+title: "Hosea 2"
 linkTitle: "2"
-description: >
-  Read Hosea 2 Online | Say to your brothers, Ammi; and to your sisters, Ruhamah...
+description: "Hosea 2 (BBE): Say to your brothers, Ammi; and to your sisters, Ruhamah..."
 weight: 2
 ---
 

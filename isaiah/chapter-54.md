@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 54 BBE | Read the Bible Online"
+title: "Isaiah 54"
 linkTitle: "54"
-description: >
-  Read Isaiah 54 Online | Let your voice be loud in song, O woman without children; make melody and sounds of joy, you who did not give birth: for the children of her who had no husband are more than those of the married wife, says the Lord...
+description: "Isaiah 54 (BBE): Let your voice be loud in song, O woman without children; make melody and sounds of joy, you who did not give birth: for the children of her who had no husband are more than those of the married wife, says the Lord..."
 weight: 54
 ---
 

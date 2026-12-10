@@ -1,8 +1,7 @@
 ---
-title: "Ruth 1 BBE | Read the Bible Online"
+title: "Ruth 1"
 linkTitle: "1"
-description: >
-  Read Ruth 1 Online | Now there came a time, in the days of the judges, when there was no food in the land. And a certain man went from Beth-lehem-judah, he and his wife and his two sons, to make a living-place in the country of Moab...
+description: "Ruth 1 (BBE): Now there came a time, in the days of the judges, when there was no food in the land. And a certain man went from Beth-lehem-judah, he and his wife and his two sons, to make a living-place in the country of Moab..."
 weight: 1
 ---
 

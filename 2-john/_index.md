@@ -1,14 +1,8 @@
 ---
-title: "2 John BBE | Read the Bible Online"
+title: "2 John"
 linkTitle: "2 John"
+description: "Read 2 John in the Bible in Basic English (BBE)."
+group: "New Testament"
 weight: 63
-description: >
-  Read 2 John from the Bible in Basic English (BBE) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# 2 John
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}

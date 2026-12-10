@@ -1,8 +1,7 @@
 ---
-title: "Psalm 140 BBE | Read the Bible Online"
+title: "Psalm 140"
 linkTitle: "140"
-description: >
-  Read Psalm 140 Online | O Lord, take me out of the power of the evil man; keep me safe from the violent man...
+description: "Psalm 140 (BBE): O Lord, take me out of the power of the evil man; keep me safe from the violent man..."
 weight: 140
 ---
 

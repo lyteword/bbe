@@ -1,8 +1,7 @@
 ---
-title: "Esther 2 BBE | Read the Bible Online"
+title: "Esther 2"
 linkTitle: "2"
-description: >
-  Read Esther 2 Online | After these things, when the king's feelings were calmer, the thought of Vashti and what she had done and the order he had made against her, came back to his mind...
+description: "Esther 2 (BBE): After these things, when the king's feelings were calmer, the thought of Vashti and what she had done and the order he had made against her, came back to his mind..."
 weight: 2
 ---
 

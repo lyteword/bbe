@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 7 BBE | Read the Bible Online"
+title: "Leviticus 7"
 linkTitle: "7"
-description: >
-  Read Leviticus 7 Online | And this is the law of the offering for wrongdoing: it is most holy...
+description: "Leviticus 7 (BBE): And this is the law of the offering for wrongdoing: it is most holy..."
 weight: 7
 ---
 

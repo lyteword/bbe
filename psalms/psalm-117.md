@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 BBE | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | Let all the nations give praise to the Lord: let all the people give him praise...
+description: "Psalm 117 (BBE): Let all the nations give praise to the Lord: let all the people give him praise..."
 weight: 117
 ---
 

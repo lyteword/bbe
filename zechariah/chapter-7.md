@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 7 BBE | Read the Bible Online"
+title: "Zechariah 7"
 linkTitle: "7"
-description: >
-  Read Zechariah 7 Online | And it came about in the fourth year of King Darius, that the word of the Lord came to Zechariah on the fourth day of the ninth month, the month Chislev...
+description: "Zechariah 7 (BBE): And it came about in the fourth year of King Darius, that the word of the Lord came to Zechariah on the fourth day of the ninth month, the month Chislev..."
 weight: 7
 ---
 

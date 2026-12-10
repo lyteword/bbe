@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 16 BBE | Read the Bible Online"
+title: "Proverbs 16"
 linkTitle: "16"
-description: >
-  Read Proverbs 16 Online | The designs of the heart are man's, but the answer of the tongue comes from the Lord...
+description: "Proverbs 16 (BBE): The designs of the heart are man's, but the answer of the tongue comes from the Lord..."
 weight: 16
 ---
 

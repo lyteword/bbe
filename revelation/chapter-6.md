@@ -1,8 +1,7 @@
 ---
-title: "Revelation 6 BBE | Read the Bible Online"
+title: "Revelation 6"
 linkTitle: "6"
-description: >
-  Read Revelation 6 Online | And I saw when the Lamb undid one of the stamps, and the voice of one of the four beasts came to my ears, saying as with a voice of thunder, Come and see...
+description: "Revelation 6 (BBE): And I saw when the Lamb undid one of the stamps, and the voice of one of the four beasts came to my ears, saying as with a voice of thunder, Come and see..."
 weight: 6
 ---
 

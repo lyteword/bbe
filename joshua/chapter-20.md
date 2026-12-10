@@ -1,8 +1,7 @@
 ---
-title: "Joshua 20 BBE | Read the Bible Online"
+title: "Joshua 20"
 linkTitle: "20"
-description: >
-  Read Joshua 20 Online | And the Lord said to Joshua...
+description: "Joshua 20 (BBE): And the Lord said to Joshua..."
 weight: 20
 ---
 

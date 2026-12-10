@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 18 BBE | Read the Bible Online"
+title: "1 Kings 18"
 linkTitle: "18"
-description: >
-  Read 1 Kings 18 Online | Now after a long time, the word of the Lord came to Elijah, in the third year, saying, Go and let Ahab see you, so that I may send rain on the earth...
+description: "1 Kings 18 (BBE): Now after a long time, the word of the Lord came to Elijah, in the third year, saying, Go and let Ahab see you, so that I may send rain on the earth..."
 weight: 18
 ---
 

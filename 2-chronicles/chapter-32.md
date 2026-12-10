@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 32 BBE | Read the Bible Online"
+title: "2 Chronicles 32"
 linkTitle: "32"
-description: >
-  Read 2 Chronicles 32 Online | Now after these things and this true-hearted work, Sennacherib, king of Assyria, came into Judah, and put his army in position before the walled towns of Judah, designing to make his way into them by force...
+description: "2 Chronicles 32 (BBE): Now after these things and this true-hearted work, Sennacherib, king of Assyria, came into Judah, and put his army in position before the walled towns of Judah, designing to make his way into them by force..."
 weight: 32
 ---
 

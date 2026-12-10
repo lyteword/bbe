@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 35 BBE | Read the Bible Online"
+title: "Isaiah 35"
 linkTitle: "35"
-description: >
-  Read Isaiah 35 Online | The waste land and the dry places will be glad; the lowland will have joy and be full of flowers...
+description: "Isaiah 35 (BBE): The waste land and the dry places will be glad; the lowland will have joy and be full of flowers..."
 weight: 35
 ---
 

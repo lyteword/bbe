@@ -1,8 +1,7 @@
 ---
-title: "John 18 BBE | Read the Bible Online"
+title: "John 18"
 linkTitle: "18"
-description: >
-  Read John 18 Online | When Jesus had said these words he went out with his disciples over the stream Kedron to a garden, into which he went with his disciples...
+description: "John 18 (BBE): When Jesus had said these words he went out with his disciples over the stream Kedron to a garden, into which he went with his disciples..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 15 BBE | Read the Bible Online"
+title: "1 Chronicles 15"
 linkTitle: "15"
-description: >
-  Read 1 Chronicles 15 Online | And David made houses for himself in the town of David; and he got ready a place for the ark of God, and put up a tent for it...
+description: "1 Chronicles 15 (BBE): And David made houses for himself in the town of David; and he got ready a place for the ark of God, and put up a tent for it..."
 weight: 15
 ---
 

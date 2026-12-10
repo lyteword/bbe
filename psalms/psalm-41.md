@@ -1,8 +1,7 @@
 ---
-title: "Psalm 41 BBE | Read the Bible Online"
+title: "Psalm 41"
 linkTitle: "41"
-description: >
-  Read Psalm 41 Online | Happy is the man who gives thought to the poor; the Lord will be his saviour in the time of trouble...
+description: "Psalm 41 (BBE): Happy is the man who gives thought to the poor; the Lord will be his saviour in the time of trouble..."
 weight: 41
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 26 BBE | Read the Bible Online"
+title: "Genesis 26"
 linkTitle: "26"
-description: >
-  Read Genesis 26 Online | Then came a time of great need in the land, like that which had been before in the days of Abraham. And Isaac went to Abimelech, king of the Philistines, at Gerar...
+description: "Genesis 26 (BBE): Then came a time of great need in the land, like that which had been before in the days of Abraham. And Isaac went to Abimelech, king of the Philistines, at Gerar..."
 weight: 26
 ---
 

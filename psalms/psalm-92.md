@@ -1,8 +1,7 @@
 ---
-title: "Psalm 92 BBE | Read the Bible Online"
+title: "Psalm 92"
 linkTitle: "92"
-description: >
-  Read Psalm 92 Online | It is a good thing to give praise to the Lord, and to make melody to your name, O Most High...
+description: "Psalm 92 (BBE): It is a good thing to give praise to the Lord, and to make melody to your name, O Most High..."
 weight: 92
 ---
 

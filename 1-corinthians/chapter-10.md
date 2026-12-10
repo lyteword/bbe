@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 10 BBE | Read the Bible Online"
+title: "1 Corinthians 10"
 linkTitle: "10"
-description: >
-  Read 1 Corinthians 10 Online | For it is my desire, my brothers, that you may keep in mind how all our fathers were under the cloud, and they all went through the sea...
+description: "1 Corinthians 10 (BBE): For it is my desire, my brothers, that you may keep in mind how all our fathers were under the cloud, and they all went through the sea..."
 weight: 10
 ---
 

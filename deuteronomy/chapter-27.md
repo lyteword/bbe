@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 27 BBE | Read the Bible Online"
+title: "Deuteronomy 27"
 linkTitle: "27"
-description: >
-  Read Deuteronomy 27 Online | Then Moses and the responsible men of Israel gave the people these orders: Keep all the orders which I have given you this day...
+description: "Deuteronomy 27 (BBE): Then Moses and the responsible men of Israel gave the people these orders: Keep all the orders which I have given you this day..."
 weight: 27
 ---
 

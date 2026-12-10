@@ -1,8 +1,7 @@
 ---
-title: "Acts 15 BBE | Read the Bible Online"
+title: "Acts 15"
 linkTitle: "15"
-description: >
-  Read Acts 15 Online | Now certain men came down from Judaea, teaching the brothers and saying that without circumcision, after the rule of Moses, there is no salvation...
+description: "Acts 15 (BBE): Now certain men came down from Judaea, teaching the brothers and saying that without circumcision, after the rule of Moses, there is no salvation..."
 weight: 15
 ---
 

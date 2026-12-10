@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 25 BBE | Read the Bible Online"
+title: "Leviticus 25"
 linkTitle: "25"
-description: >
-  Read Leviticus 25 Online | And the Lord said to Moses on Mount Sinai...
+description: "Leviticus 25 (BBE): And the Lord said to Moses on Mount Sinai..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 25 BBE | Read the Bible Online"
+title: "Psalm 25"
 linkTitle: "25"
-description: >
-  Read Psalm 25 Online | To you, O Lord, my soul is lifted up...
+description: "Psalm 25 (BBE): To you, O Lord, my soul is lifted up..."
 weight: 25
 ---
 

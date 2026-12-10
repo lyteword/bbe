@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 11 BBE | Read the Bible Online"
+title: "Zechariah 11"
 linkTitle: "11"
-description: >
-  Read Zechariah 11 Online | Let your doors be open, O Lebanon, so that fire may be burning among your cedars...
+description: "Zechariah 11 (BBE): Let your doors be open, O Lebanon, so that fire may be burning among your cedars..."
 weight: 11
 ---
 

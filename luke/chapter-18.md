@@ -1,8 +1,7 @@
 ---
-title: "Luke 18 BBE | Read the Bible Online"
+title: "Luke 18"
 linkTitle: "18"
-description: >
-  Read Luke 18 Online | And he made a story for them, the point of which was that men were to go on making prayer and not get tired...
+description: "Luke 18 (BBE): And he made a story for them, the point of which was that men were to go on making prayer and not get tired..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jonah 1 BBE | Read the Bible Online"
+title: "Jonah 1"
 linkTitle: "1"
-description: >
-  Read Jonah 1 Online | And the word of the Lord came to Jonah, the son of Amittai, saying...
+description: "Jonah 1 (BBE): And the word of the Lord came to Jonah, the son of Amittai, saying..."
 weight: 1
 ---
 

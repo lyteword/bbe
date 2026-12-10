@@ -1,8 +1,7 @@
 ---
-title: "Ezra 5 BBE | Read the Bible Online"
+title: "Ezra 5"
 linkTitle: "5"
-description: >
-  Read Ezra 5 Online | Now the prophets Haggai and Zechariah, the son of Iddo, were preaching to the Jews in Judah and Jerusalem in the name of the God of Israel...
+description: "Ezra 5 (BBE): Now the prophets Haggai and Zechariah, the son of Iddo, were preaching to the Jews in Judah and Jerusalem in the name of the God of Israel..."
 weight: 5
 ---
 

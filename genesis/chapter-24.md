@@ -1,8 +1,7 @@
 ---
-title: "Genesis 24 BBE | Read the Bible Online"
+title: "Genesis 24"
 linkTitle: "24"
-description: >
-  Read Genesis 24 Online | Now Abraham was old and far on in years: and the Lord had given him everything in full measure...
+description: "Genesis 24 (BBE): Now Abraham was old and far on in years: and the Lord had given him everything in full measure..."
 weight: 24
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 33 BBE | Read the Bible Online"
+title: "Deuteronomy 33"
 linkTitle: "33"
-description: >
-  Read Deuteronomy 33 Online | Now this is the blessing which Moses, the man of God, gave to the children of Israel before his death...
+description: "Deuteronomy 33 (BBE): Now this is the blessing which Moses, the man of God, gave to the children of Israel before his death..."
 weight: 33
 ---
 

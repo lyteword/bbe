@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 BBE | Read the Bible Online"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Read Nehemiah 5 Online | Then there was a great outcry from the people and their wives against their countrymen the Jews...
+description: "Nehemiah 5 (BBE): Then there was a great outcry from the people and their wives against their countrymen the Jews..."
 weight: 5
 ---
 

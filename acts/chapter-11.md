@@ -1,8 +1,7 @@
 ---
-title: "Acts 11 BBE | Read the Bible Online"
+title: "Acts 11"
 linkTitle: "11"
-description: >
-  Read Acts 11 Online | Now the Apostles and the brothers who were in Judaea had news that the word of God had been given to the Gentiles...
+description: "Acts 11 (BBE): Now the Apostles and the brothers who were in Judaea had news that the word of God had been given to the Gentiles..."
 weight: 11
 ---
 

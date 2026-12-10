@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 19 BBE | Read the Bible Online"
+title: "1 Kings 19"
 linkTitle: "19"
-description: >
-  Read 1 Kings 19 Online | Ahab gave Jezebel news of all Elijah had done, and how he had put all the prophets to death with the sword...
+description: "1 Kings 19 (BBE): Ahab gave Jezebel news of all Elijah had done, and how he had put all the prophets to death with the sword..."
 weight: 19
 ---
 

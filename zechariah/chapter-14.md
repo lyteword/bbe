@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 14 BBE | Read the Bible Online"
+title: "Zechariah 14"
 linkTitle: "14"
-description: >
-  Read Zechariah 14 Online | See, a day of the Lord is coming when they will make division of your goods taken by force before your eyes...
+description: "Zechariah 14 (BBE): See, a day of the Lord is coming when they will make division of your goods taken by force before your eyes..."
 weight: 14
 ---
 

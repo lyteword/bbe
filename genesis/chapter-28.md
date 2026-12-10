@@ -1,8 +1,7 @@
 ---
-title: "Genesis 28 BBE | Read the Bible Online"
+title: "Genesis 28"
 linkTitle: "28"
-description: >
-  Read Genesis 28 Online | Then Isaac sent for Jacob, and blessing him, said, Do not take a wife from among the women of Canaan...
+description: "Genesis 28 (BBE): Then Isaac sent for Jacob, and blessing him, said, Do not take a wife from among the women of Canaan..."
 weight: 28
 ---
 

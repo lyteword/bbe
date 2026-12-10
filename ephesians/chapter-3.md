@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 3 BBE | Read the Bible Online"
+title: "Ephesians 3"
 linkTitle: "3"
-description: >
-  Read Ephesians 3 Online | For this cause I Paul, the prisoner of Christ Jesus for you Gentiles...
+description: "Ephesians 3 (BBE): For this cause I Paul, the prisoner of Christ Jesus for you Gentiles..."
 weight: 3
 ---
 

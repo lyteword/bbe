@@ -1,8 +1,7 @@
 ---
-title: "Luke 15 BBE | Read the Bible Online"
+title: "Luke 15"
 linkTitle: "15"
-description: >
-  Read Luke 15 Online | Now all the tax-farmers and sinners came near to give ear to him...
+description: "Luke 15 (BBE): Now all the tax-farmers and sinners came near to give ear to him..."
 weight: 15
 ---
 

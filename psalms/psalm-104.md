@@ -1,8 +1,7 @@
 ---
-title: "Psalm 104 BBE | Read the Bible Online"
+title: "Psalm 104"
 linkTitle: "104"
-description: >
-  Read Psalm 104 Online | Give praise to the Lord, O my soul. O Lord my God, you are very great; you are robed with honour and power...
+description: "Psalm 104 (BBE): Give praise to the Lord, O my soul. O Lord my God, you are very great; you are robed with honour and power..."
 weight: 104
 ---
 

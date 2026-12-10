@@ -1,8 +1,7 @@
 ---
-title: "Galatians 5 BBE | Read the Bible Online"
+title: "Galatians 5"
 linkTitle: "5"
-description: >
-  Read Galatians 5 Online | Christ has truly made us free: then keep your free condition and let no man put a yoke on you again...
+description: "Galatians 5 (BBE): Christ has truly made us free: then keep your free condition and let no man put a yoke on you again..."
 weight: 5
 ---
 

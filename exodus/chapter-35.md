@@ -1,8 +1,7 @@
 ---
-title: "Exodus 35 BBE | Read the Bible Online"
+title: "Exodus 35"
 linkTitle: "35"
-description: >
-  Read Exodus 35 Online | And Moses sent for all the children of Israel to come together, and said to them, This is what the Lord has said and these are his orders...
+description: "Exodus 35 (BBE): And Moses sent for all the children of Israel to come together, and said to them, This is what the Lord has said and these are his orders..."
 weight: 35
 ---
 

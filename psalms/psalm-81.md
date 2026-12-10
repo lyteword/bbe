@@ -1,8 +1,7 @@
 ---
-title: "Psalm 81 BBE | Read the Bible Online"
+title: "Psalm 81"
 linkTitle: "81"
-description: >
-  Read Psalm 81 Online | Make a song to God our strength: make a glad cry to the God of Jacob...
+description: "Psalm 81 (BBE): Make a song to God our strength: make a glad cry to the God of Jacob..."
 weight: 81
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 21 BBE | Read the Bible Online"
+title: "Acts 21"
 linkTitle: "21"
-description: >
-  Read Acts 21 Online | And after parting from them, we put out to sea and came straight to Cos, and the day after to Rhodes, and from there to Patara...
+description: "Acts 21 (BBE): And after parting from them, we put out to sea and came straight to Cos, and the day after to Rhodes, and from there to Patara..."
 weight: 21
 ---
 

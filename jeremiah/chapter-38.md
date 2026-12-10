@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 38 BBE | Read the Bible Online"
+title: "Jeremiah 38"
 linkTitle: "38"
-description: >
-  Read Jeremiah 38 Online | Now it came to the ears of Shephatiah, the son of Mattan, and Gedaliah, the son of Pashhur, and Jucal, the son of Shelemiah, and Pashhur, the son of Malchiah, that Jeremiah had said to all the people...
+description: "Jeremiah 38 (BBE): Now it came to the ears of Shephatiah, the son of Mattan, and Gedaliah, the son of Pashhur, and Jucal, the son of Shelemiah, and Pashhur, the son of Malchiah, that Jeremiah had said to all the people..."
 weight: 38
 ---
 

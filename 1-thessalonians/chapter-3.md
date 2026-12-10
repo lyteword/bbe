@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 3 BBE | Read the Bible Online"
+title: "1 Thessalonians 3"
 linkTitle: "3"
-description: >
-  Read 1 Thessalonians 3 Online | At last our desire to have news of you was so strong that, while we ourselves were waiting at Athens...
+description: "1 Thessalonians 3 (BBE): At last our desire to have news of you was so strong that, while we ourselves were waiting at Athens..."
 weight: 3
 ---
 

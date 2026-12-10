@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 19 BBE | Read the Bible Online"
+title: "Proverbs 19"
 linkTitle: "19"
-description: >
-  Read Proverbs 19 Online | Better is the poor man whose ways are upright, than the man of wealth whose ways are twisted...
+description: "Proverbs 19 (BBE): Better is the poor man whose ways are upright, than the man of wealth whose ways are twisted..."
 weight: 19
 ---
 

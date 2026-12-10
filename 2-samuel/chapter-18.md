@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 18 BBE | Read the Bible Online"
+title: "2 Samuel 18"
 linkTitle: "18"
-description: >
-  Read 2 Samuel 18 Online | And David had the people who were with him numbered, and he put over them captains of thousands and captains of hundreds...
+description: "2 Samuel 18 (BBE): And David had the people who were with him numbered, and he put over them captains of thousands and captains of hundreds..."
 weight: 18
 ---
 

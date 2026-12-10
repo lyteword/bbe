@@ -1,8 +1,7 @@
 ---
-title: "Psalm 135 BBE | Read the Bible Online"
+title: "Psalm 135"
 linkTitle: "135"
-description: >
-  Read Psalm 135 Online | Let the Lord be praised. O you servants of the Lord, give praise to the name of the Lord...
+description: "Psalm 135 (BBE): Let the Lord be praised. O you servants of the Lord, give praise to the name of the Lord..."
 weight: 135
 ---
 

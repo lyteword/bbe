@@ -1,8 +1,7 @@
 ---
-title: "Psalm 97 BBE | Read the Bible Online"
+title: "Psalm 97"
 linkTitle: "97"
-description: >
-  Read Psalm 97 Online | The Lord is King, let the earth have joy; let all the sea-lands be glad...
+description: "Psalm 97 (BBE): The Lord is King, let the earth have joy; let all the sea-lands be glad..."
 weight: 97
 ---
 

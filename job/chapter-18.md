@@ -1,8 +1,7 @@
 ---
-title: "Job 18 BBE | Read the Bible Online"
+title: "Job 18"
 linkTitle: "18"
-description: >
-  Read Job 18 Online | Then Bildad the Shuhite made answer and said...
+description: "Job 18 (BBE): Then Bildad the Shuhite made answer and said..."
 weight: 18
 ---
 

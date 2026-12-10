@@ -1,8 +1,7 @@
 ---
-title: "Judges 17 BBE | Read the Bible Online"
+title: "Judges 17"
 linkTitle: "17"
-description: >
-  Read Judges 17 Online | Now there was a man of the hill-country of Ephraim named Micah...
+description: "Judges 17 (BBE): Now there was a man of the hill-country of Ephraim named Micah..."
 weight: 17
 ---
 

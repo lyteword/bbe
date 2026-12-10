@@ -1,8 +1,7 @@
 ---
-title: "Luke 7 BBE | Read the Bible Online"
+title: "Luke 7"
 linkTitle: "7"
-description: >
-  Read Luke 7 Online | After he had come to the end of all his words in the hearing of the people, he went into Capernaum...
+description: "Luke 7 (BBE): After he had come to the end of all his words in the hearing of the people, he went into Capernaum..."
 weight: 7
 ---
 

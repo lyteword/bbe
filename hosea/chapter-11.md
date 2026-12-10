@@ -1,8 +1,7 @@
 ---
-title: "Hosea 11 BBE | Read the Bible Online"
+title: "Hosea 11"
 linkTitle: "11"
-description: >
-  Read Hosea 11 Online | When Israel was a child he was dear to me; and I took my son out of Egypt...
+description: "Hosea 11 (BBE): When Israel was a child he was dear to me; and I took my son out of Egypt..."
 weight: 11
 ---
 

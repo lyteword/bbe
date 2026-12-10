@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 30 BBE | Read the Bible Online"
+title: "Proverbs 30"
 linkTitle: "30"
-description: >
-  Read Proverbs 30 Online | The words of Agur, the son of Jakeh, from Massa. The man says: I am full of weariness, O God, I am full of weariness; O God, I have come to an end...
+description: "Proverbs 30 (BBE): The words of Agur, the son of Jakeh, from Massa. The man says: I am full of weariness, O God, I am full of weariness; O God, I have come to an end..."
 weight: 30
 ---
 

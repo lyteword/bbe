@@ -1,8 +1,7 @@
 ---
-title: "Numbers 11 BBE | Read the Bible Online"
+title: "Numbers 11"
 linkTitle: "11"
-description: >
-  Read Numbers 11 Online | Now the people were saying evil against the Lord; and the Lord, hearing it, was angry and sent fire on them, burning the outer parts of the tent-circle...
+description: "Numbers 11 (BBE): Now the people were saying evil against the Lord; and the Lord, hearing it, was angry and sent fire on them, burning the outer parts of the tent-circle..."
 weight: 11
 ---
 

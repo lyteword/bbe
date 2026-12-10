@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 20 BBE | Read the Bible Online"
+title: "1 Chronicles 20"
 linkTitle: "20"
-description: >
-  Read 1 Chronicles 20 Online | Now in the spring, at the time when kings go out to war, Joab went out at the head of the armed forces and made waste all the land of the Ammonites and put his men in position before Rabbah, shutting it in. But David was still at Jerusalem. And Joab took Rabbah and made it waste...
+description: "1 Chronicles 20 (BBE): Now in the spring, at the time when kings go out to war, Joab went out at the head of the armed forces and made waste all the land of the Ammonites and put his men in position before Rabbah, shutting it in. But David was still at Jerusalem. And Joab took Rabbah and made it waste..."
 weight: 20
 ---
 

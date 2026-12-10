@@ -1,8 +1,7 @@
 ---
-title: "Luke 14 BBE | Read the Bible Online"
+title: "Luke 14"
 linkTitle: "14"
-description: >
-  Read Luke 14 Online | And it came about that when he went into the house of one of the chief Pharisees on the Sabbath, to have a meal, they were watching him...
+description: "Luke 14 (BBE): And it came about that when he went into the house of one of the chief Pharisees on the Sabbath, to have a meal, they were watching him..."
 weight: 14
 ---
 

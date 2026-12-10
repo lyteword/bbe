@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 11 BBE | Read the Bible Online"
+title: "Isaiah 11"
 linkTitle: "11"
-description: >
-  Read Isaiah 11 Online | And there will come a rod out of the broken tree of Jesse, and a branch out of his roots will give fruit...
+description: "Isaiah 11 (BBE): And there will come a rod out of the broken tree of Jesse, and a branch out of his roots will give fruit..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 11 BBE | Read the Bible Online"
+title: "1 Chronicles 11"
 linkTitle: "11"
-description: >
-  Read 1 Chronicles 11 Online | Then all Israel came together to David at Hebron, and said, Truly, we are your bone and your flesh...
+description: "1 Chronicles 11 (BBE): Then all Israel came together to David at Hebron, and said, Truly, we are your bone and your flesh..."
 weight: 11
 ---
 

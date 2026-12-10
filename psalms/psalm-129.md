@@ -1,8 +1,7 @@
 ---
-title: "Psalm 129 BBE | Read the Bible Online"
+title: "Psalm 129"
 linkTitle: "129"
-description: >
-  Read Psalm 129 Online | Great have been my troubles from the time when I was young (let Israel now say)...
+description: "Psalm 129 (BBE): Great have been my troubles from the time when I was young (let Israel now say)..."
 weight: 129
 ---
 

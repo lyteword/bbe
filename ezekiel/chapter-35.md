@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 35 BBE | Read the Bible Online"
+title: "Ezekiel 35"
 linkTitle: "35"
-description: >
-  Read Ezekiel 35 Online | Then the word of the Lord came to me, saying...
+description: "Ezekiel 35 (BBE): Then the word of the Lord came to me, saying..."
 weight: 35
 ---
 

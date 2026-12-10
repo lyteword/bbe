@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 18 BBE | Read the Bible Online"
+title: "Isaiah 18"
 linkTitle: "18"
-description: >
-  Read Isaiah 18 Online | Ho! land of the sounding of wings, on the other side of the rivers of Ethiopia...
+description: "Isaiah 18 (BBE): Ho! land of the sounding of wings, on the other side of the rivers of Ethiopia..."
 weight: 18
 ---
 

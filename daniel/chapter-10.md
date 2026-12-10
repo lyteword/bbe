@@ -1,8 +1,7 @@
 ---
-title: "Daniel 10 BBE | Read the Bible Online"
+title: "Daniel 10"
 linkTitle: "10"
-description: >
-  Read Daniel 10 Online | In the third year of Cyrus, king of Persia, a secret was unfolded to Daniel, whose name was Belteshazzar; and the thing was true, even a hard work: and he had knowledge of it, and the vision was clear to him...
+description: "Daniel 10 (BBE): In the third year of Cyrus, king of Persia, a secret was unfolded to Daniel, whose name was Belteshazzar; and the thing was true, even a hard work: and he had knowledge of it, and the vision was clear to him..."
 weight: 10
 ---
 

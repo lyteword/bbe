@@ -1,8 +1,7 @@
 ---
-title: "Job 15 BBE | Read the Bible Online"
+title: "Job 15"
 linkTitle: "15"
-description: >
-  Read Job 15 Online | And Eliphaz the Temanite made answer and said...
+description: "Job 15 (BBE): And Eliphaz the Temanite made answer and said..."
 weight: 15
 ---
 

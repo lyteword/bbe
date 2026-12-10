@@ -1,8 +1,7 @@
 ---
-title: "Numbers 19 BBE | Read the Bible Online"
+title: "Numbers 19"
 linkTitle: "19"
-description: >
-  Read Numbers 19 Online | And the Lord said to Moses and Aaron...
+description: "Numbers 19 (BBE): And the Lord said to Moses and Aaron..."
 weight: 19
 ---
 

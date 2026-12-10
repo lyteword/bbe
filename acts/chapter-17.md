@@ -1,8 +1,7 @@
 ---
-title: "Acts 17 BBE | Read the Bible Online"
+title: "Acts 17"
 linkTitle: "17"
-description: >
-  Read Acts 17 Online | Now when they had gone through Amphipolis and Apollonia they came to Thessalonica, where there was a Synagogue of the Jews...
+description: "Acts 17 (BBE): Now when they had gone through Amphipolis and Apollonia they came to Thessalonica, where there was a Synagogue of the Jews..."
 weight: 17
 ---
 

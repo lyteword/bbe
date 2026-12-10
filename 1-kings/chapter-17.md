@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 17 BBE | Read the Bible Online"
+title: "1 Kings 17"
 linkTitle: "17"
-description: >
-  Read 1 Kings 17 Online | And Elijah the Tishbite, of Tishbe in Gilead, said to Ahab, By the living Lord, the God of Israel, whose servant I am, there will be no dew or rain in these years, but only at my word...
+description: "1 Kings 17 (BBE): And Elijah the Tishbite, of Tishbe in Gilead, said to Ahab, By the living Lord, the God of Israel, whose servant I am, there will be no dew or rain in these years, but only at my word..."
 weight: 17
 ---
 

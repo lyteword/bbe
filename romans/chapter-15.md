@@ -1,8 +1,7 @@
 ---
-title: "Romans 15 BBE | Read the Bible Online"
+title: "Romans 15"
 linkTitle: "15"
-description: >
-  Read Romans 15 Online | We who are strong have to be a support to the feeble, and not give pleasure to ourselves...
+description: "Romans 15 (BBE): We who are strong have to be a support to the feeble, and not give pleasure to ourselves..."
 weight: 15
 ---
 

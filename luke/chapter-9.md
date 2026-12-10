@@ -1,8 +1,7 @@
 ---
-title: "Luke 9 BBE | Read the Bible Online"
+title: "Luke 9"
 linkTitle: "9"
-description: >
-  Read Luke 9 Online | And getting the twelve together, he gave them power and authority over all evil spirits and over diseases, to make them well...
+description: "Luke 9 (BBE): And getting the twelve together, he gave them power and authority over all evil spirits and over diseases, to make them well..."
 weight: 9
 ---
 

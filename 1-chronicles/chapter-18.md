@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 18 BBE | Read the Bible Online"
+title: "1 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 1 Chronicles 18 Online | And it came about after this that David made an attack on the Philistines and overcame them, and took Gath with its daughter-towns out of the hands of the Philistines...
+description: "1 Chronicles 18 (BBE): And it came about after this that David made an attack on the Philistines and overcame them, and took Gath with its daughter-towns out of the hands of the Philistines..."
 weight: 18
 ---
 

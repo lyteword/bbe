@@ -1,8 +1,7 @@
 ---
-title: "Acts 13 BBE | Read the Bible Online"
+title: "Acts 13"
 linkTitle: "13"
-description: >
-  Read Acts 13 Online | Now there were at Antioch, in the church there, prophets and teachers, Barnabas, and Symeon who was named Niger, and Lucius of Cyrene, and Manaen, a relation of Herod the king, and Saul...
+description: "Acts 13 (BBE): Now there were at Antioch, in the church there, prophets and teachers, Barnabas, and Symeon who was named Niger, and Lucius of Cyrene, and Manaen, a relation of Herod the king, and Saul..."
 weight: 13
 ---
 

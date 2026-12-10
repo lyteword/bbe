@@ -1,8 +1,7 @@
 ---
-title: "Revelation 4 BBE | Read the Bible Online"
+title: "Revelation 4"
 linkTitle: "4"
-description: >
-  Read Revelation 4 Online | After these things I saw a door open in heaven, and the first voice came to my ears, like the sound of a horn, saying, Come up here, and I will make clear to you the things which are to come...
+description: "Revelation 4 (BBE): After these things I saw a door open in heaven, and the first voice came to my ears, like the sound of a horn, saying, Come up here, and I will make clear to you the things which are to come..."
 weight: 4
 ---
 

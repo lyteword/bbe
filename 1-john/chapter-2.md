@@ -1,8 +1,7 @@
 ---
-title: "1 John 2 BBE | Read the Bible Online"
+title: "1 John 2"
 linkTitle: "2"
-description: >
-  Read 1 John 2 Online | My little children, I am writing these things to you so that you may be without sin. And if any man is a sinner, we have a friend and helper with the Father, Jesus Christ, the upright one...
+description: "1 John 2 (BBE): My little children, I am writing these things to you so that you may be without sin. And if any man is a sinner, we have a friend and helper with the Father, Jesus Christ, the upright one..."
 weight: 2
 ---
 

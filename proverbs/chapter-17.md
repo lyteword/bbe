@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 17 BBE | Read the Bible Online"
+title: "Proverbs 17"
 linkTitle: "17"
-description: >
-  Read Proverbs 17 Online | Better a bit of dry bread in peace, than a house full of feasting and violent behaviour...
+description: "Proverbs 17 (BBE): Better a bit of dry bread in peace, than a house full of feasting and violent behaviour..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 43 BBE | Read the Bible Online"
+title: "Psalm 43"
 linkTitle: "43"
-description: >
-  Read Psalm 43 Online | Be my judge, O God, supporting my cause against a nation without religion; O keep me from the false and evil man...
+description: "Psalm 43 (BBE): Be my judge, O God, supporting my cause against a nation without religion; O keep me from the false and evil man..."
 weight: 43
 ---
 

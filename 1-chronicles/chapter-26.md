@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 26 BBE | Read the Bible Online"
+title: "1 Chronicles 26"
 linkTitle: "26"
-description: >
-  Read 1 Chronicles 26 Online | For the divisions of the door-keepers: of the Korahites, Meshelemiah, the son of Kore, of the sons of Ebiasaph...
+description: "1 Chronicles 26 (BBE): For the divisions of the door-keepers: of the Korahites, Meshelemiah, the son of Kore, of the sons of Ebiasaph..."
 weight: 26
 ---
 

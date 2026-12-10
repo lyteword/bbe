@@ -1,8 +1,7 @@
 ---
-title: "Job 10 BBE | Read the Bible Online"
+title: "Job 10"
 linkTitle: "10"
-description: >
-  Read Job 10 Online | My soul is tired of life; I will let my sad thoughts go free in words; my soul will make a bitter outcry...
+description: "Job 10 (BBE): My soul is tired of life; I will let my sad thoughts go free in words; my soul will make a bitter outcry..."
 weight: 10
 ---
 

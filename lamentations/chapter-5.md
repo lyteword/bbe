@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 5 BBE | Read the Bible Online"
+title: "Lamentations 5"
 linkTitle: "5"
-description: >
-  Read Lamentations 5 Online | Keep in mind, O Lord, what has come to us: take note and see our shame...
+description: "Lamentations 5 (BBE): Keep in mind, O Lord, what has come to us: take note and see our shame..."
 weight: 5
 ---
 

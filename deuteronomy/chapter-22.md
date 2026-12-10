@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 22 BBE | Read the Bible Online"
+title: "Deuteronomy 22"
 linkTitle: "22"
-description: >
-  Read Deuteronomy 22 Online | If you see your brother's ox or his sheep wandering, do not go by without helping, but take them back to your brother...
+description: "Deuteronomy 22 (BBE): If you see your brother's ox or his sheep wandering, do not go by without helping, but take them back to your brother..."
 weight: 22
 ---
 

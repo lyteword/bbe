@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 5 BBE | Read the Bible Online"
+title: "Song of Solomon 5"
 linkTitle: "5"
-description: >
-  Read Song Of Solomon 5 Online | I have come into my garden, my sister, my bride; to take my myrrh with my spice; my wax with my honey; my wine with my milk. Take meat, O friends; take wine, yes, be overcome with love...
+description: "Song of Solomon 5 (BBE): I have come into my garden, my sister, my bride; to take my myrrh with my spice; my wax with my honey; my wine with my milk. Take meat, O friends; take wine, yes, be overcome with love..."
 weight: 5
 ---
 

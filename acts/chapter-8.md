@@ -1,8 +1,7 @@
 ---
-title: "Acts 8 BBE | Read the Bible Online"
+title: "Acts 8"
 linkTitle: "8"
-description: >
-  Read Acts 8 Online | And Saul gave approval to his death. Now at that time a violent attack was started against the church in Jerusalem; and all but the Apostles went away into all parts of Judaea and Samaria...
+description: "Acts 8 (BBE): And Saul gave approval to his death. Now at that time a violent attack was started against the church in Jerusalem; and all but the Apostles went away into all parts of Judaea and Samaria..."
 weight: 8
 ---
 

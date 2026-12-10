@@ -1,8 +1,7 @@
 ---
-title: "John 1 BBE | Read the Bible Online"
+title: "John 1"
 linkTitle: "1"
-description: >
-  Read John 1 Online | From the first he was the Word, and the Word was in relation with God and was God...
+description: "John 1 (BBE): From the first he was the Word, and the Word was in relation with God and was God..."
 weight: 1
 ---
 

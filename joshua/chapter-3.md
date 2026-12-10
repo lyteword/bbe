@@ -1,8 +1,7 @@
 ---
-title: "Joshua 3 BBE | Read the Bible Online"
+title: "Joshua 3"
 linkTitle: "3"
-description: >
-  Read Joshua 3 Online | Then Joshua got up early in the morning, and, moving on from Shittim, he and all the children of Israel came to Jordan and were there for the night before going over...
+description: "Joshua 3 (BBE): Then Joshua got up early in the morning, and, moving on from Shittim, he and all the children of Israel came to Jordan and were there for the night before going over..."
 weight: 3
 ---
 

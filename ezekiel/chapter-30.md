@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 30 BBE | Read the Bible Online"
+title: "Ezekiel 30"
 linkTitle: "30"
-description: >
-  Read Ezekiel 30 Online | The word of the Lord came to me again, saying...
+description: "Ezekiel 30 (BBE): The word of the Lord came to me again, saying..."
 weight: 30
 ---
 

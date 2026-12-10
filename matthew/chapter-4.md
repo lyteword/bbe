@@ -1,8 +1,7 @@
 ---
-title: "Matthew 4 BBE | Read the Bible Online"
+title: "Matthew 4"
 linkTitle: "4"
-description: >
-  Read Matthew 4 Online | Then Jesus was sent by the Spirit into the waste land to be tested by the Evil One...
+description: "Matthew 4 (BBE): Then Jesus was sent by the Spirit into the waste land to be tested by the Evil One..."
 weight: 4
 ---
 

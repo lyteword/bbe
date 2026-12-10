@@ -1,8 +1,7 @@
 ---
-title: "Psalm 55 BBE | Read the Bible Online"
+title: "Psalm 55"
 linkTitle: "55"
-description: >
-  Read Psalm 55 Online | Give hearing to my prayer, O God; and let not your ear be shut against my request...
+description: "Psalm 55 (BBE): Give hearing to my prayer, O God; and let not your ear be shut against my request..."
 weight: 55
 ---
 

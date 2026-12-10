@@ -1,8 +1,7 @@
 ---
-title: "Acts 6 BBE | Read the Bible Online"
+title: "Acts 6"
 linkTitle: "6"
-description: >
-  Read Acts 6 Online | Now in those days, when the number of the disciples was increasing, protests were made by the Greek Jews against the Hebrews, because their widows were not taken care of in the distribution of food every day...
+description: "Acts 6 (BBE): Now in those days, when the number of the disciples was increasing, protests were made by the Greek Jews against the Hebrews, because their widows were not taken care of in the distribution of food every day..."
 weight: 6
 ---
 

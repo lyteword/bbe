@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 8 BBE | Read the Bible Online"
+title: "Leviticus 8"
 linkTitle: "8"
-description: >
-  Read Leviticus 8 Online | And the Lord said to Moses...
+description: "Leviticus 8 (BBE): And the Lord said to Moses..."
 weight: 8
 ---
 

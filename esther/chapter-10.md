@@ -1,8 +1,7 @@
 ---
-title: "Esther 10 BBE | Read the Bible Online"
+title: "Esther 10"
 linkTitle: "10"
-description: >
-  Read Esther 10 Online | And King Ahasuerus put a tax on the land and on the islands of the sea...
+description: "Esther 10 (BBE): And King Ahasuerus put a tax on the land and on the islands of the sea..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 132 BBE | Read the Bible Online"
+title: "Psalm 132"
 linkTitle: "132"
-description: >
-  Read Psalm 132 Online | Lord, give thought to David, and to all his troubles...
+description: "Psalm 132 (BBE): Lord, give thought to David, and to all his troubles..."
 weight: 132
 ---
 

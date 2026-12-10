@@ -1,8 +1,7 @@
 ---
-title: "Exodus 24 BBE | Read the Bible Online"
+title: "Exodus 24"
 linkTitle: "24"
-description: >
-  Read Exodus 24 Online | And he said to Moses, Come up to the Lord, you and Aaron, and Nadab and Abihu and seventy of the chiefs of Israel; and give me worship from a distance...
+description: "Exodus 24 (BBE): And he said to Moses, Come up to the Lord, you and Aaron, and Nadab and Abihu and seventy of the chiefs of Israel; and give me worship from a distance..."
 weight: 24
 ---
 

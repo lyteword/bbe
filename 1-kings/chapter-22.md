@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 22 BBE | Read the Bible Online"
+title: "1 Kings 22"
 linkTitle: "22"
-description: >
-  Read 1 Kings 22 Online | Now for three years there was no war between Aram and Israel...
+description: "1 Kings 22 (BBE): Now for three years there was no war between Aram and Israel..."
 weight: 22
 ---
 

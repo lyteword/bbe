@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 9 BBE | Read the Bible Online"
+title: "2 Kings 9"
 linkTitle: "9"
-description: >
-  Read 2 Kings 9 Online | And Elisha the prophet sent for one of the sons of the prophets, and said to him, Make yourself ready for a journey, and take this bottle of oil in your hand, and go to Ramoth-gilead...
+description: "2 Kings 9 (BBE): And Elisha the prophet sent for one of the sons of the prophets, and said to him, Make yourself ready for a journey, and take this bottle of oil in your hand, and go to Ramoth-gilead..."
 weight: 9
 ---
 

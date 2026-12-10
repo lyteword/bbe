@@ -1,8 +1,7 @@
 ---
-title: "Psalm 123 BBE | Read the Bible Online"
+title: "Psalm 123"
 linkTitle: "123"
-description: >
-  Read Psalm 123 Online | To you my eyes are lifted up, even to you whose seat is in the heavens...
+description: "Psalm 123 (BBE): To you my eyes are lifted up, even to you whose seat is in the heavens..."
 weight: 123
 ---
 

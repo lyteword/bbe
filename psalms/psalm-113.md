@@ -1,8 +1,7 @@
 ---
-title: "Psalm 113 BBE | Read the Bible Online"
+title: "Psalm 113"
 linkTitle: "113"
-description: >
-  Read Psalm 113 Online | Let the Lord be praised. O you servants of the Lord, give praise to the name of the Lord...
+description: "Psalm 113 (BBE): Let the Lord be praised. O you servants of the Lord, give praise to the name of the Lord..."
 weight: 113
 ---
 

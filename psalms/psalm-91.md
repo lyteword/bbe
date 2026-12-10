@@ -1,8 +1,7 @@
 ---
-title: "Psalm 91 BBE | Read the Bible Online"
+title: "Psalm 91"
 linkTitle: "91"
-description: >
-  Read Psalm 91 Online | Happy is he whose resting-place is in the secret of the Lord, and under the shade of the wings of the Most High...
+description: "Psalm 91 (BBE): Happy is he whose resting-place is in the secret of the Lord, and under the shade of the wings of the Most High..."
 weight: 91
 ---
 

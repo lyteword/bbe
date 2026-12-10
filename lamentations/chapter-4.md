@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 4 BBE | Read the Bible Online"
+title: "Lamentations 4"
 linkTitle: "4"
-description: >
-  Read Lamentations 4 Online | How dark has the gold become! how changed the best gold! the stones of the holy place are dropping out at the top of every street...
+description: "Lamentations 4 (BBE): How dark has the gold become! how changed the best gold! the stones of the holy place are dropping out at the top of every street..."
 weight: 4
 ---
 

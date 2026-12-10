@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 14 BBE | Read the Bible Online"
+title: "Jeremiah 14"
 linkTitle: "14"
-description: >
-  Read Jeremiah 14 Online | The word of the Lord came to Jeremiah when there was no water...
+description: "Jeremiah 14 (BBE): The word of the Lord came to Jeremiah when there was no water..."
 weight: 14
 ---
 

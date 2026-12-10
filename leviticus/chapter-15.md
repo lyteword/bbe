@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 15 BBE | Read the Bible Online"
+title: "Leviticus 15"
 linkTitle: "15"
-description: >
-  Read Leviticus 15 Online | And the Lord said to Moses and to Aaron...
+description: "Leviticus 15 (BBE): And the Lord said to Moses and to Aaron..."
 weight: 15
 ---
 

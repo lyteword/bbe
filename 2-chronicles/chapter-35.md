@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 35 BBE | Read the Bible Online"
+title: "2 Chronicles 35"
 linkTitle: "35"
-description: >
-  Read 2 Chronicles 35 Online | And Josiah kept a Passover to the Lord in Jerusalem; on the fourteenth day of the first month they put the Passover lamb to death...
+description: "2 Chronicles 35 (BBE): And Josiah kept a Passover to the Lord in Jerusalem; on the fourteenth day of the first month they put the Passover lamb to death..."
 weight: 35
 ---
 

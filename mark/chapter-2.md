@@ -1,8 +1,7 @@
 ---
-title: "Mark 2 BBE | Read the Bible Online"
+title: "Mark 2"
 linkTitle: "2"
-description: >
-  Read Mark 2 Online | And when he came into Capernaum again after some days, the news went about that he was in the house...
+description: "Mark 2 (BBE): And when he came into Capernaum again after some days, the news went about that he was in the house..."
 weight: 2
 ---
 

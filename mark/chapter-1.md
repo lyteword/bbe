@@ -1,8 +1,7 @@
 ---
-title: "Mark 1 BBE | Read the Bible Online"
+title: "Mark 1"
 linkTitle: "1"
-description: >
-  Read Mark 1 Online | The first words of the good news of Jesus Christ, the Son of God...
+description: "Mark 1 (BBE): The first words of the good news of Jesus Christ, the Son of God..."
 weight: 1
 ---
 

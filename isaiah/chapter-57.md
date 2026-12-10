@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 57 BBE | Read the Bible Online"
+title: "Isaiah 57"
 linkTitle: "57"
-description: >
-  Read Isaiah 57 Online | The upright man goes to his death, and no one gives a thought to it; and god-fearing men are taken away, and no one is troubled by it; for the upright man is taken away because of evil-doing, and goes into peace...
+description: "Isaiah 57 (BBE): The upright man goes to his death, and no one gives a thought to it; and god-fearing men are taken away, and no one is troubled by it; for the upright man is taken away because of evil-doing, and goes into peace..."
 weight: 57
 ---
 

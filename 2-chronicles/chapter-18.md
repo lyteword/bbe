@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 18 BBE | Read the Bible Online"
+title: "2 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 2 Chronicles 18 Online | Now Jehoshaphat had great wealth and honour, and his son was married to Ahab's daughter...
+description: "2 Chronicles 18 (BBE): Now Jehoshaphat had great wealth and honour, and his son was married to Ahab's daughter..."
 weight: 18
 ---
 

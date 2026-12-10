@@ -1,8 +1,7 @@
 ---
-title: "Exodus 5 BBE | Read the Bible Online"
+title: "Exodus 5"
 linkTitle: "5"
-description: >
-  Read Exodus 5 Online | And after that, Moses and Aaron came to Pharaoh, and said, The Lord, the God of Israel, says, Let my people go so that they may keep a feast to me in the waste land...
+description: "Exodus 5 (BBE): And after that, Moses and Aaron came to Pharaoh, and said, The Lord, the God of Israel, says, Let my people go so that they may keep a feast to me in the waste land..."
 weight: 5
 ---
 

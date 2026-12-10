@@ -1,8 +1,7 @@
 ---
-title: "Job 21 BBE | Read the Bible Online"
+title: "Job 21"
 linkTitle: "21"
-description: >
-  Read Job 21 Online | Then Job made answer and said...
+description: "Job 21 (BBE): Then Job made answer and said..."
 weight: 21
 ---
 

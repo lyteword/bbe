@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 21 BBE | Read the Bible Online"
+title: "Jeremiah 21"
 linkTitle: "21"
-description: >
-  Read Jeremiah 21 Online | The word which came to Jeremiah from the Lord, when King Zedekiah sent to him Pashhur, the son of Malchiah, and Zephaniah, the son of Maaseiah the priest, saying...
+description: "Jeremiah 21 (BBE): The word which came to Jeremiah from the Lord, when King Zedekiah sent to him Pashhur, the son of Malchiah, and Zephaniah, the son of Maaseiah the priest, saying..."
 weight: 21
 ---
 

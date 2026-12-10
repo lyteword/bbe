@@ -1,8 +1,7 @@
 ---
-title: "Exodus 13 BBE | Read the Bible Online"
+title: "Exodus 13"
 linkTitle: "13"
-description: >
-  Read Exodus 13 Online | And the Lord said to Moses...
+description: "Exodus 13 (BBE): And the Lord said to Moses..."
 weight: 13
 ---
 

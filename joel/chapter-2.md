@@ -1,8 +1,7 @@
 ---
-title: "Joel 2 BBE | Read the Bible Online"
+title: "Joel 2"
 linkTitle: "2"
-description: >
-  Read Joel 2 Online | Let the horn be sounded in Zion, and a war-cry in my holy mountain; let all the people of the land be troubled: for the day of the Lord is coming...
+description: "Joel 2 (BBE): Let the horn be sounded in Zion, and a war-cry in my holy mountain; let all the people of the land be troubled: for the day of the Lord is coming..."
 weight: 2
 ---
 

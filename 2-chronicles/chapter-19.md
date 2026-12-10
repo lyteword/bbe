@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 19 BBE | Read the Bible Online"
+title: "2 Chronicles 19"
 linkTitle: "19"
-description: >
-  Read 2 Chronicles 19 Online | And Jehoshaphat, king of Judah, went back to his house in Jerusalem in peace...
+description: "2 Chronicles 19 (BBE): And Jehoshaphat, king of Judah, went back to his house in Jerusalem in peace..."
 weight: 19
 ---
 

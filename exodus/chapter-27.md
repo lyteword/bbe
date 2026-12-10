@@ -1,8 +1,7 @@
 ---
-title: "Exodus 27 BBE | Read the Bible Online"
+title: "Exodus 27"
 linkTitle: "27"
-description: >
-  Read Exodus 27 Online | And make an altar of hard wood, a square altar, five cubits long, five cubits wide and three cubits high...
+description: "Exodus 27 (BBE): And make an altar of hard wood, a square altar, five cubits long, five cubits wide and three cubits high..."
 weight: 27
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 119 BBE | Read the Bible Online"
+title: "Psalm 119"
 linkTitle: "119"
-description: >
-  Read Psalm 119 Online | Happy are they who are without sin in their ways, walking in the law of the Lord...
+description: "Psalm 119 (BBE): Happy are they who are without sin in their ways, walking in the law of the Lord..."
 weight: 119
 ---
 

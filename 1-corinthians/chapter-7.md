@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 7 BBE | Read the Bible Online"
+title: "1 Corinthians 7"
 linkTitle: "7"
-description: >
-  Read 1 Corinthians 7 Online | Now, as to the things in your letter to me: It is good for a man to have nothing to do with a woman...
+description: "1 Corinthians 7 (BBE): Now, as to the things in your letter to me: It is good for a man to have nothing to do with a woman..."
 weight: 7
 ---
 

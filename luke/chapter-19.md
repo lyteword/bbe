@@ -1,8 +1,7 @@
 ---
-title: "Luke 19 BBE | Read the Bible Online"
+title: "Luke 19"
 linkTitle: "19"
-description: >
-  Read Luke 19 Online | And he went into Jericho, and when he was going through it...
+description: "Luke 19 (BBE): And he went into Jericho, and when he was going through it..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 13 BBE | Read the Bible Online"
+title: "Isaiah 13"
 linkTitle: "13"
-description: >
-  Read Isaiah 13 Online | The word of the Lord about Babylon which Isaiah, the son of Amoz, saw...
+description: "Isaiah 13 (BBE): The word of the Lord about Babylon which Isaiah, the son of Amoz, saw..."
 weight: 13
 ---
 

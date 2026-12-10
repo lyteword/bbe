@@ -1,8 +1,7 @@
 ---
-title: "John 15 BBE | Read the Bible Online"
+title: "John 15"
 linkTitle: "15"
-description: >
-  Read John 15 Online | I am the true vine and my Father is the gardener...
+description: "John 15 (BBE): I am the true vine and my Father is the gardener..."
 weight: 15
 ---
 

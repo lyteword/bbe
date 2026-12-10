@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 41 BBE | Read the Bible Online"
+title: "Ezekiel 41"
 linkTitle: "41"
-description: >
-  Read Ezekiel 41 Online | And he took me to the Temple, and took the measure of the uprights, six cubits wide on one side and six cubits wide on the other...
+description: "Ezekiel 41 (BBE): And he took me to the Temple, and took the measure of the uprights, six cubits wide on one side and six cubits wide on the other..."
 weight: 41
 ---
 

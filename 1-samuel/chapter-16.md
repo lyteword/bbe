@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 16 BBE | Read the Bible Online"
+title: "1 Samuel 16"
 linkTitle: "16"
-description: >
-  Read 1 Samuel 16 Online | And the Lord said to Samuel, How long will you go on sorrowing for Saul, seeing that I have put him from his place as king over Israel? Take oil in your vessel and go; I will send you to Jesse, the Beth-lehemite: for I have got a king for myself among his sons...
+description: "1 Samuel 16 (BBE): And the Lord said to Samuel, How long will you go on sorrowing for Saul, seeing that I have put him from his place as king over Israel? Take oil in your vessel and go; I will send you to Jesse, the Beth-lehemite: for I have got a king for myself among his sons..."
 weight: 16
 ---
 

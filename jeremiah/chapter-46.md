@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 46 BBE | Read the Bible Online"
+title: "Jeremiah 46"
 linkTitle: "46"
-description: >
-  Read Jeremiah 46 Online | The word of the Lord which came to Jeremiah the prophet about the nations...
+description: "Jeremiah 46 (BBE): The word of the Lord which came to Jeremiah the prophet about the nations..."
 weight: 46
 ---
 

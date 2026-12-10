@@ -1,8 +1,7 @@
 ---
-title: "Jonah 3 BBE | Read the Bible Online"
+title: "Jonah 3"
 linkTitle: "3"
-description: >
-  Read Jonah 3 Online | And the word of the Lord came to Jonah a second time, saying...
+description: "Jonah 3 (BBE): And the word of the Lord came to Jonah a second time, saying..."
 weight: 3
 ---
 

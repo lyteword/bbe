@@ -1,8 +1,7 @@
 ---
-title: "Amos 7 BBE | Read the Bible Online"
+title: "Amos 7"
 linkTitle: "7"
-description: >
-  Read Amos 7 Online | This is what the Lord God let me see: and I saw that, when the growth of the late grass was starting, he made locusts; it was the late growth after the king's cutting was done...
+description: "Amos 7 (BBE): This is what the Lord God let me see: and I saw that, when the growth of the late grass was starting, he made locusts; it was the late growth after the king's cutting was done..."
 weight: 7
 ---
 

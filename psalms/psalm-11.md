@@ -1,8 +1,7 @@
 ---
-title: "Psalm 11 BBE | Read the Bible Online"
+title: "Psalm 11"
 linkTitle: "11"
-description: >
-  Read Psalm 11 Online | In the Lord put I my faith; how will you say to my soul, Go in flight like a bird to the mountain...
+description: "Psalm 11 (BBE): In the Lord put I my faith; how will you say to my soul, Go in flight like a bird to the mountain..."
 weight: 11
 ---
 

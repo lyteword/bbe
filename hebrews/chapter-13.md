@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 13 BBE | Read the Bible Online"
+title: "Hebrews 13"
 linkTitle: "13"
-description: >
-  Read Hebrews 13 Online | Go on loving your brothers in the faith...
+description: "Hebrews 13 (BBE): Go on loving your brothers in the faith..."
 weight: 13
 ---
 

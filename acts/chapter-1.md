@@ -1,8 +1,7 @@
 ---
-title: "Acts 1 BBE | Read the Bible Online"
+title: "Acts 1"
 linkTitle: "1"
-description: >
-  Read Acts 1 Online | I have given an earlier account, O Theophilus, of all the things which Jesus did, and of his teaching from the first...
+description: "Acts 1 (BBE): I have given an earlier account, O Theophilus, of all the things which Jesus did, and of his teaching from the first..."
 weight: 1
 ---
 

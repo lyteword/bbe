@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 11 BBE | Read the Bible Online"
+title: "Hebrews 11"
 linkTitle: "11"
-description: >
-  Read Hebrews 11 Online | Now faith is the substance of things hoped for, and the sign that the things not seen are true...
+description: "Hebrews 11 (BBE): Now faith is the substance of things hoped for, and the sign that the things not seen are true..."
 weight: 11
 ---
 

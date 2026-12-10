@@ -1,8 +1,7 @@
 ---
-title: "Job 35 BBE | Read the Bible Online"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Read Job 35 Online | And Elihu made answer and said...
+description: "Job 35 (BBE): And Elihu made answer and said..."
 weight: 35
 ---
 

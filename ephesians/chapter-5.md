@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 5 BBE | Read the Bible Online"
+title: "Ephesians 5"
 linkTitle: "5"
-description: >
-  Read Ephesians 5 Online | Let it then be your desire to be like God, as well-loved children...
+description: "Ephesians 5 (BBE): Let it then be your desire to be like God, as well-loved children..."
 weight: 5
 ---
 

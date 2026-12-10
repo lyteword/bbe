@@ -1,8 +1,7 @@
 ---
-title: "Psalm 50 BBE | Read the Bible Online"
+title: "Psalm 50"
 linkTitle: "50"
-description: >
-  Read Psalm 50 Online | The God of gods, even the Lord, has sent out his voice, and the earth is full of fear; from the coming up of the sun to its going down...
+description: "Psalm 50 (BBE): The God of gods, even the Lord, has sent out his voice, and the earth is full of fear; from the coming up of the sun to its going down..."
 weight: 50
 ---
 

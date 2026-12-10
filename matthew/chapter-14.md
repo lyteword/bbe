@@ -1,8 +1,7 @@
 ---
-title: "Matthew 14 BBE | Read the Bible Online"
+title: "Matthew 14"
 linkTitle: "14"
-description: >
-  Read Matthew 14 Online | At that time news of Jesus came to Herod the king...
+description: "Matthew 14 (BBE): At that time news of Jesus came to Herod the king..."
 weight: 14
 ---
 

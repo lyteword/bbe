@@ -1,8 +1,7 @@
 ---
-title: "Psalm 149 BBE | Read the Bible Online"
+title: "Psalm 149"
 linkTitle: "149"
-description: >
-  Read Psalm 149 Online | Let the Lord be praised. Make a new song to the Lord, let his praise be in the meeting of his saints...
+description: "Psalm 149 (BBE): Let the Lord be praised. Make a new song to the Lord, let his praise be in the meeting of his saints..."
 weight: 149
 ---
 

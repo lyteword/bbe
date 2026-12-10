@@ -1,8 +1,7 @@
 ---
-title: "Psalm 7 BBE | Read the Bible Online"
+title: "Psalm 7"
 linkTitle: "7"
-description: >
-  Read Psalm 7 Online | O Lord my God, I put my faith in you; take me out of the hands of him who is cruel to me, and make me free...
+description: "Psalm 7 (BBE): O Lord my God, I put my faith in you; take me out of the hands of him who is cruel to me, and make me free..."
 weight: 7
 ---
 

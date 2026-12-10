@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 1 BBE | Read the Bible Online"
+title: "Zechariah 1"
 linkTitle: "1"
-description: >
-  Read Zechariah 1 Online | In the eighth month, in the second year of Darius, the word of the Lord came to Zechariah, the son of Berechiah, the son of Iddo the prophet, saying...
+description: "Zechariah 1 (BBE): In the eighth month, in the second year of Darius, the word of the Lord came to Zechariah, the son of Berechiah, the son of Iddo the prophet, saying..."
 weight: 1
 ---
 

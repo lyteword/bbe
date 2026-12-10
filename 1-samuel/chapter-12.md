@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 12 BBE | Read the Bible Online"
+title: "1 Samuel 12"
 linkTitle: "12"
-description: >
-  Read 1 Samuel 12 Online | And Samuel said to all Israel, You see that I have given ear to everything you said to me, and have made a king over you...
+description: "1 Samuel 12 (BBE): And Samuel said to all Israel, You see that I have given ear to everything you said to me, and have made a king over you..."
 weight: 12
 ---
 

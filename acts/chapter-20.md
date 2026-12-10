@@ -1,8 +1,7 @@
 ---
-title: "Acts 20 BBE | Read the Bible Online"
+title: "Acts 20"
 linkTitle: "20"
-description: >
-  Read Acts 20 Online | And after the noise had come to an end, Paul, having sent for the disciples and given them comfort, went away from them to Macedonia...
+description: "Acts 20 (BBE): And after the noise had come to an end, Paul, having sent for the disciples and given them comfort, went away from them to Macedonia..."
 weight: 20
 ---
 

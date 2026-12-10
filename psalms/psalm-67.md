@@ -1,8 +1,7 @@
 ---
-title: "Psalm 67 BBE | Read the Bible Online"
+title: "Psalm 67"
 linkTitle: "67"
-description: >
-  Read Psalm 67 Online | May God give us mercy and blessing, and let the light of his face be shining on us; (Selah....
+description: "Psalm 67 (BBE): May God give us mercy and blessing, and let the light of his face be shining on us; (Selah..."
 weight: 67
 ---
 

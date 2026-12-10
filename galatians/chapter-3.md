@@ -1,8 +1,7 @@
 ---
-title: "Galatians 3 BBE | Read the Bible Online"
+title: "Galatians 3"
 linkTitle: "3"
-description: >
-  Read Galatians 3 Online | O foolish Galatians, by what strange powers have you been tricked, to whom it was made clear that Jesus Christ was put to death on the cross...
+description: "Galatians 3 (BBE): O foolish Galatians, by what strange powers have you been tricked, to whom it was made clear that Jesus Christ was put to death on the cross..."
 weight: 3
 ---
 

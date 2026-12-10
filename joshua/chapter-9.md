@@ -1,8 +1,7 @@
 ---
-title: "Joshua 9 BBE | Read the Bible Online"
+title: "Joshua 9"
 linkTitle: "9"
-description: >
-  Read Joshua 9 Online | Now on hearing the news of these things, all the kings on the west side of Jordan, in the hill-country and the lowlands and by the Great Sea in front of Lebanon, the Hittites and the Amorites, the Canaanites, the Perizzites, the Hivites, and the Jebusites...
+description: "Joshua 9 (BBE): Now on hearing the news of these things, all the kings on the west side of Jordan, in the hill-country and the lowlands and by the Great Sea in front of Lebanon, the Hittites and the Amorites, the Canaanites, the Perizzites, the Hivites, and the Jebusites..."
 weight: 9
 ---
 

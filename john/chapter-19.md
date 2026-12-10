@@ -1,8 +1,7 @@
 ---
-title: "John 19 BBE | Read the Bible Online"
+title: "John 19"
 linkTitle: "19"
-description: >
-  Read John 19 Online | Then Pilate took Jesus and had him whipped with cords...
+description: "John 19 (BBE): Then Pilate took Jesus and had him whipped with cords..."
 weight: 19
 ---
 

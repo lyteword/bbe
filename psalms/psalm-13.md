@@ -1,8 +1,7 @@
 ---
-title: "Psalm 13 BBE | Read the Bible Online"
+title: "Psalm 13"
 linkTitle: "13"
-description: >
-  Read Psalm 13 Online | Will you for ever put me out of your memory, O Lord? will your face for ever be turned away from me...
+description: "Psalm 13 (BBE): Will you for ever put me out of your memory, O Lord? will your face for ever be turned away from me..."
 weight: 13
 ---
 

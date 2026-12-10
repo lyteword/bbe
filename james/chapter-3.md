@@ -1,8 +1,7 @@
 ---
-title: "James 3 BBE | Read the Bible Online"
+title: "James 3"
 linkTitle: "3"
-description: >
-  Read James 3 Online | Do not all be teachers, my brothers, because we teachers will be judged more hardly than others...
+description: "James 3 (BBE): Do not all be teachers, my brothers, because we teachers will be judged more hardly than others..."
 weight: 3
 ---
 

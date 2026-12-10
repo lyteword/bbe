@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 23 BBE | Read the Bible Online"
+title: "1 Chronicles 23"
 linkTitle: "23"
-description: >
-  Read 1 Chronicles 23 Online | Now David was old and full of days; and he made his son Solomon king over Israel...
+description: "1 Chronicles 23 (BBE): Now David was old and full of days; and he made his son Solomon king over Israel..."
 weight: 23
 ---
 

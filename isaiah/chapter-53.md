@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 53 BBE | Read the Bible Online"
+title: "Isaiah 53"
 linkTitle: "53"
-description: >
-  Read Isaiah 53 Online | Who would have had faith in the word which has come to our ears, and to whom had the arm of the Lord been unveiled...
+description: "Isaiah 53 (BBE): Who would have had faith in the word which has come to our ears, and to whom had the arm of the Lord been unveiled..."
 weight: 53
 ---
 

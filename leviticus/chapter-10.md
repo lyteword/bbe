@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 10 BBE | Read the Bible Online"
+title: "Leviticus 10"
 linkTitle: "10"
-description: >
-  Read Leviticus 10 Online | And Nadab and Abihu, the sons of Aaron, took their vessels and put fire in them and perfume, burning strange fire before the Lord, which he had not given them orders to do...
+description: "Leviticus 10 (BBE): And Nadab and Abihu, the sons of Aaron, took their vessels and put fire in them and perfume, burning strange fire before the Lord, which he had not given them orders to do..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 7 BBE | Read the Bible Online"
+title: "2 Corinthians 7"
 linkTitle: "7"
-description: >
-  Read 2 Corinthians 7 Online | Because God, then, will give us such rewards, dear brothers, let us make ourselves clean from all evil of flesh and spirit, and become completely holy in the fear of God...
+description: "2 Corinthians 7 (BBE): Because God, then, will give us such rewards, dear brothers, let us make ourselves clean from all evil of flesh and spirit, and become completely holy in the fear of God..."
 weight: 7
 ---
 

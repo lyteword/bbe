@@ -1,8 +1,7 @@
 ---
-title: "Genesis 35 BBE | Read the Bible Online"
+title: "Genesis 35"
 linkTitle: "35"
-description: >
-  Read Genesis 35 Online | And God said to Jacob, Go up now to Beth-el and make your living-place there: and put up an altar there to the God who came to you when you were in flight from your brother Esau...
+description: "Genesis 35 (BBE): And God said to Jacob, Go up now to Beth-el and make your living-place there: and put up an altar there to the God who came to you when you were in flight from your brother Esau..."
 weight: 35
 ---
 

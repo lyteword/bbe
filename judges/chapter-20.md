@@ -1,8 +1,7 @@
 ---
-title: "Judges 20 BBE | Read the Bible Online"
+title: "Judges 20"
 linkTitle: "20"
-description: >
-  Read Judges 20 Online | Then all the children of Israel took up arms, and the people came together like one man, from Dan to Beer-sheba, and the land of Gilead, before the Lord at Mizpah...
+description: "Judges 20 (BBE): Then all the children of Israel took up arms, and the people came together like one man, from Dan to Beer-sheba, and the land of Gilead, before the Lord at Mizpah..."
 weight: 20
 ---
 

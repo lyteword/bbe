@@ -1,8 +1,7 @@
 ---
-title: "Daniel 8 BBE | Read the Bible Online"
+title: "Daniel 8"
 linkTitle: "8"
-description: >
-  Read Daniel 8 Online | In the third year of the rule of Belshazzar the king, a vision was seen by me, Daniel, after the one I saw at first...
+description: "Daniel 8 (BBE): In the third year of the rule of Belshazzar the king, a vision was seen by me, Daniel, after the one I saw at first..."
 weight: 8
 ---
 

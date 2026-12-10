@@ -1,8 +1,7 @@
 ---
-title: "Luke 21 BBE | Read the Bible Online"
+title: "Luke 21"
 linkTitle: "21"
-description: >
-  Read Luke 21 Online | And looking up, he saw the men of wealth putting their offerings in the money-box...
+description: "Luke 21 (BBE): And looking up, he saw the men of wealth putting their offerings in the money-box..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 27 BBE | Read the Bible Online"
+title: "Acts 27"
 linkTitle: "27"
-description: >
-  Read Acts 27 Online | And when the decision had been made that we were to go by sea to Italy, they gave Paul and certain other prisoners into the care of a captain named Julius, of the Augustan band...
+description: "Acts 27 (BBE): And when the decision had been made that we were to go by sea to Italy, they gave Paul and certain other prisoners into the care of a captain named Julius, of the Augustan band..."
 weight: 27
 ---
 

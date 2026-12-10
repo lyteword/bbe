@@ -1,8 +1,7 @@
 ---
-title: "Matthew 26 BBE | Read the Bible Online"
+title: "Matthew 26"
 linkTitle: "26"
-description: >
-  Read Matthew 26 Online | And when Jesus had come to the end of all these words, he said to his disciples...
+description: "Matthew 26 (BBE): And when Jesus had come to the end of all these words, he said to his disciples..."
 weight: 26
 ---
 

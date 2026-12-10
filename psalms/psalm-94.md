@@ -1,8 +1,7 @@
 ---
-title: "Psalm 94 BBE | Read the Bible Online"
+title: "Psalm 94"
 linkTitle: "94"
-description: >
-  Read Psalm 94 Online | O God, in whose hands is punishment, O God of punishment, let your shining face be seen...
+description: "Psalm 94 (BBE): O God, in whose hands is punishment, O God of punishment, let your shining face be seen..."
 weight: 94
 ---
 

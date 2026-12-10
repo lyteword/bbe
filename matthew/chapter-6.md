@@ -1,8 +1,7 @@
 ---
-title: "Matthew 6 BBE | Read the Bible Online"
+title: "Matthew 6"
 linkTitle: "6"
-description: >
-  Read Matthew 6 Online | Take care not to do your good works before men, to be seen by them; or you will have no reward from your Father in heaven...
+description: "Matthew 6 (BBE): Take care not to do your good works before men, to be seen by them; or you will have no reward from your Father in heaven..."
 weight: 6
 ---
 

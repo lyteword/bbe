@@ -1,8 +1,7 @@
 ---
-title: "Psalm 70 BBE | Read the Bible Online"
+title: "Psalm 70"
 linkTitle: "70"
-description: >
-  Read Psalm 70 Online | Let your salvation come quickly, O God; come quickly to my help, O Lord...
+description: "Psalm 70 (BBE): Let your salvation come quickly, O God; come quickly to my help, O Lord..."
 weight: 70
 ---
 

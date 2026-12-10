@@ -1,8 +1,7 @@
 ---
-title: "Psalm 6 BBE | Read the Bible Online"
+title: "Psalm 6"
 linkTitle: "6"
-description: >
-  Read Psalm 6 Online | O Lord, do not be bitter with me in your wrath; do not send punishment on me in the heat of your passion...
+description: "Psalm 6 (BBE): O Lord, do not be bitter with me in your wrath; do not send punishment on me in the heat of your passion..."
 weight: 6
 ---
 

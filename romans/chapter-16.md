@@ -1,8 +1,7 @@
 ---
-title: "Romans 16 BBE | Read the Bible Online"
+title: "Romans 16"
 linkTitle: "16"
-description: >
-  Read Romans 16 Online | It is my desire to say a good word for Phoebe, who is a servant of the church in Cenchreae...
+description: "Romans 16 (BBE): It is my desire to say a good word for Phoebe, who is a servant of the church in Cenchreae..."
 weight: 16
 ---
 

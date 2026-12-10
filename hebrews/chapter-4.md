@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 4 BBE | Read the Bible Online"
+title: "Hebrews 4"
 linkTitle: "4"
-description: >
-  Read Hebrews 4 Online | Let us then, though we still have God's word that we may come into his rest, go in fear that some of you may be unable to do so...
+description: "Hebrews 4 (BBE): Let us then, though we still have God's word that we may come into his rest, go in fear that some of you may be unable to do so..."
 weight: 4
 ---
 

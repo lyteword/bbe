@@ -1,8 +1,7 @@
 ---
-title: "Genesis 1 BBE | Read the Bible Online"
+title: "Genesis 1"
 linkTitle: "1"
-description: >
-  Read Genesis 1 Online | At the first God made the heaven and the earth...
+description: "Genesis 1 (BBE): At the first God made the heaven and the earth..."
 weight: 1
 ---
 

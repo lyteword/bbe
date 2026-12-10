@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 6 BBE | Read the Bible Online"
+title: "Song of Solomon 6"
 linkTitle: "6"
-description: >
-  Read Song Of Solomon 6 Online | Where is your loved one gone, O most fair among women? Where is your loved one turned away, that we may go looking for him with you...
+description: "Song of Solomon 6 (BBE): Where is your loved one gone, O most fair among women? Where is your loved one turned away, that we may go looking for him with you..."
 weight: 6
 ---
 

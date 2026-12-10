@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 11 BBE | Read the Bible Online"
+title: "2 Chronicles 11"
 linkTitle: "11"
-description: >
-  Read 2 Chronicles 11 Online | And Rehoboam came to Jerusalem, and got together the men of Judah and Benjamin, a hundred and eighty thousand of his best fighting-men, to make war against Israel and get the kingdom back for Rehoboam...
+description: "2 Chronicles 11 (BBE): And Rehoboam came to Jerusalem, and got together the men of Judah and Benjamin, a hundred and eighty thousand of his best fighting-men, to make war against Israel and get the kingdom back for Rehoboam..."
 weight: 11
 ---
 

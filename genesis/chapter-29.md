@@ -1,8 +1,7 @@
 ---
-title: "Genesis 29 BBE | Read the Bible Online"
+title: "Genesis 29"
 linkTitle: "29"
-description: >
-  Read Genesis 29 Online | Then Jacob went on his journey till he came to the land of the children of the East...
+description: "Genesis 29 (BBE): Then Jacob went on his journey till he came to the land of the children of the East..."
 weight: 29
 ---
 

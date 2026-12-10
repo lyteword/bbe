@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 6 BBE | Read the Bible Online"
+title: "2 Corinthians 6"
 linkTitle: "6"
-description: >
-  Read 2 Corinthians 6 Online | We then, working together with God, make our request to you not to take the grace of God to no purpose...
+description: "2 Corinthians 6 (BBE): We then, working together with God, make our request to you not to take the grace of God to no purpose..."
 weight: 6
 ---
 

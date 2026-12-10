@@ -1,8 +1,7 @@
 ---
-title: "Revelation 8 BBE | Read the Bible Online"
+title: "Revelation 8"
 linkTitle: "8"
-description: >
-  Read Revelation 8 Online | And when the seventh stamp was undone there was quiet in heaven for about half an hour...
+description: "Revelation 8 (BBE): And when the seventh stamp was undone there was quiet in heaven for about half an hour..."
 weight: 8
 ---
 

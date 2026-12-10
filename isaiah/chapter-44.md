@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 44 BBE | Read the Bible Online"
+title: "Isaiah 44"
 linkTitle: "44"
-description: >
-  Read Isaiah 44 Online | And now, give ear, O Jacob my servant, and Israel whom I have taken for myself...
+description: "Isaiah 44 (BBE): And now, give ear, O Jacob my servant, and Israel whom I have taken for myself..."
 weight: 44
 ---
 

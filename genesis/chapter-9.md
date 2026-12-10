@@ -1,8 +1,7 @@
 ---
-title: "Genesis 9 BBE | Read the Bible Online"
+title: "Genesis 9"
 linkTitle: "9"
-description: >
-  Read Genesis 9 Online | And God gave his blessing to Noah and his sons, and said, Be fertile, and have increase, and make the earth full...
+description: "Genesis 9 (BBE): And God gave his blessing to Noah and his sons, and said, Be fertile, and have increase, and make the earth full..."
 weight: 9
 ---
 

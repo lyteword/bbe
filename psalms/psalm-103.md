@@ -1,8 +1,7 @@
 ---
-title: "Psalm 103 BBE | Read the Bible Online"
+title: "Psalm 103"
 linkTitle: "103"
-description: >
-  Read Psalm 103 Online | Give praise to the Lord, O my soul; let everything in me give praise to his holy name...
+description: "Psalm 103 (BBE): Give praise to the Lord, O my soul; let everything in me give praise to his holy name..."
 weight: 103
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 2 BBE | Read the Bible Online"
+title: "1 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 1 Thessalonians 2 Online | For you yourselves, brothers, are conscious that our coming among you was not without effect...
+description: "1 Thessalonians 2 (BBE): For you yourselves, brothers, are conscious that our coming among you was not without effect..."
 weight: 2
 ---
 

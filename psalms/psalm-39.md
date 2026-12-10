@@ -1,8 +1,7 @@
 ---
-title: "Psalm 39 BBE | Read the Bible Online"
+title: "Psalm 39"
 linkTitle: "39"
-description: >
-  Read Psalm 39 Online | I said, I will give attention to my ways, so that my tongue may do no wrong; I will keep my mouth under control, while the sinner is before me...
+description: "Psalm 39 (BBE): I said, I will give attention to my ways, so that my tongue may do no wrong; I will keep my mouth under control, while the sinner is before me..."
 weight: 39
 ---
 

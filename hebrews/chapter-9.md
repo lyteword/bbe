@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 9 BBE | Read the Bible Online"
+title: "Hebrews 9"
 linkTitle: "9"
-description: >
-  Read Hebrews 9 Online | Now the first agreement had its rules of worship, and a holy order...
+description: "Hebrews 9 (BBE): Now the first agreement had its rules of worship, and a holy order..."
 weight: 9
 ---
 

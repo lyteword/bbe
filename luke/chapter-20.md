@@ -1,8 +1,7 @@
 ---
-title: "Luke 20 BBE | Read the Bible Online"
+title: "Luke 20"
 linkTitle: "20"
-description: >
-  Read Luke 20 Online | And it came about on one of those days, when he was teaching the people in the Temple and preaching the good news...
+description: "Luke 20 (BBE): And it came about on one of those days, when he was teaching the people in the Temple and preaching the good news..."
 weight: 20
 ---
 

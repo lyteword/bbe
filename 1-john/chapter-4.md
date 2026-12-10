@@ -1,8 +1,7 @@
 ---
-title: "1 John 4 BBE | Read the Bible Online"
+title: "1 John 4"
 linkTitle: "4"
-description: >
-  Read 1 John 4 Online | My loved ones, do not put your faith in every spirit, but put them to the test, to see if they are from God: because a great number of false prophets have gone out into the world...
+description: "1 John 4 (BBE): My loved ones, do not put your faith in every spirit, but put them to the test, to see if they are from God: because a great number of false prophets have gone out into the world..."
 weight: 4
 ---
 

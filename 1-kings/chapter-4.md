@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 4 BBE | Read the Bible Online"
+title: "1 Kings 4"
 linkTitle: "4"
-description: >
-  Read 1 Kings 4 Online | Now Solomon was king over all Israel...
+description: "1 Kings 4 (BBE): Now Solomon was king over all Israel..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 125 BBE | Read the Bible Online"
+title: "Psalm 125"
 linkTitle: "125"
-description: >
-  Read Psalm 125 Online | Those whose hope is in the Lord are like the mountain of Zion, which may not be moved, but keeps its place for ever...
+description: "Psalm 125 (BBE): Those whose hope is in the Lord are like the mountain of Zion, which may not be moved, but keeps its place for ever..."
 weight: 125
 ---
 

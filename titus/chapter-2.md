@@ -1,8 +1,7 @@
 ---
-title: "Titus 2 BBE | Read the Bible Online"
+title: "Titus 2"
 linkTitle: "2"
-description: >
-  Read Titus 2 Online | But let your words be in agreement with true and right teaching...
+description: "Titus 2 (BBE): But let your words be in agreement with true and right teaching..."
 weight: 2
 ---
 

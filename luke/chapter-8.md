@@ -1,8 +1,7 @@
 ---
-title: "Luke 8 BBE | Read the Bible Online"
+title: "Luke 8"
 linkTitle: "8"
-description: >
-  Read Luke 8 Online | And it came about, after a short time, that he went through town and country giving the good news of the kingdom of God, and with him were the twelve...
+description: "Luke 8 (BBE): And it came about, after a short time, that he went through town and country giving the good news of the kingdom of God, and with him were the twelve..."
 weight: 8
 ---
 

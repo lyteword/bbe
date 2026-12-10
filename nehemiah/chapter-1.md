@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 1 BBE | Read the Bible Online"
+title: "Nehemiah 1"
 linkTitle: "1"
-description: >
-  Read Nehemiah 1 Online | The history of Nehemiah, the son of Hacaliah. Now it came about, in the month Chislev, in the twentieth year, when I was in Shushan, the king's town...
+description: "Nehemiah 1 (BBE): The history of Nehemiah, the son of Hacaliah. Now it came about, in the month Chislev, in the twentieth year, when I was in Shushan, the king's town..."
 weight: 1
 ---
 

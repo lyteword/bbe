@@ -1,8 +1,7 @@
 ---
-title: "Job 23 BBE | Read the Bible Online"
+title: "Job 23"
 linkTitle: "23"
-description: >
-  Read Job 23 Online | And Job made answer and said...
+description: "Job 23 (BBE): And Job made answer and said..."
 weight: 23
 ---
 

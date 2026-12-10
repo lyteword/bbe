@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 6 BBE | Read the Bible Online"
+title: "2 Kings 6"
 linkTitle: "6"
-description: >
-  Read 2 Kings 6 Online | Now the sons of the prophets said to Elisha, There is not room enough for us in the place where we are living under your care...
+description: "2 Kings 6 (BBE): Now the sons of the prophets said to Elisha, There is not room enough for us in the place where we are living under your care..."
 weight: 6
 ---
 

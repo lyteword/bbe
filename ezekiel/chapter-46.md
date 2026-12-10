@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 46 BBE | Read the Bible Online"
+title: "Ezekiel 46"
 linkTitle: "46"
-description: >
-  Read Ezekiel 46 Online | This is what the Lord has said: The doorway of the inner square looking to the east is to be shut on the six working days; but on the Sabbath it is to be open, and at the time of the new moon it is to be open...
+description: "Ezekiel 46 (BBE): This is what the Lord has said: The doorway of the inner square looking to the east is to be shut on the six working days; but on the Sabbath it is to be open, and at the time of the new moon it is to be open..."
 weight: 46
 ---
 

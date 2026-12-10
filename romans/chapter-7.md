@@ -1,8 +1,7 @@
 ---
-title: "Romans 7 BBE | Read the Bible Online"
+title: "Romans 7"
 linkTitle: "7"
-description: >
-  Read Romans 7 Online | Is it not clear, my brothers (I am using an argument to those who have knowledge of the law), that the law has power over a man as long as he is living...
+description: "Romans 7 (BBE): Is it not clear, my brothers (I am using an argument to those who have knowledge of the law), that the law has power over a man as long as he is living..."
 weight: 7
 ---
 

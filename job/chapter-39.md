@@ -1,8 +1,7 @@
 ---
-title: "Job 39 BBE | Read the Bible Online"
+title: "Job 39"
 linkTitle: "39"
-description: >
-  Read Job 39 Online | Have you knowledge of the rock-goats? or do you see the roes giving birth to their young...
+description: "Job 39 (BBE): Have you knowledge of the rock-goats? or do you see the roes giving birth to their young..."
 weight: 39
 ---
 

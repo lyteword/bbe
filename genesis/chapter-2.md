@@ -1,8 +1,7 @@
 ---
-title: "Genesis 2 BBE | Read the Bible Online"
+title: "Genesis 2"
 linkTitle: "2"
-description: >
-  Read Genesis 2 Online | And the heaven and the earth and all things in them were complete...
+description: "Genesis 2 (BBE): And the heaven and the earth and all things in them were complete..."
 weight: 2
 ---
 

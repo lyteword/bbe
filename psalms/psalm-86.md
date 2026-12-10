@@ -1,8 +1,7 @@
 ---
-title: "Psalm 86 BBE | Read the Bible Online"
+title: "Psalm 86"
 linkTitle: "86"
-description: >
-  Read Psalm 86 Online | Let your ears be open to my voice, O Lord, and give me an answer; for I am poor and in need...
+description: "Psalm 86 (BBE): Let your ears be open to my voice, O Lord, and give me an answer; for I am poor and in need..."
 weight: 86
 ---
 

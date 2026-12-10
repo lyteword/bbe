@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 35 BBE | Read the Bible Online"
+title: "Jeremiah 35"
 linkTitle: "35"
-description: >
-  Read Jeremiah 35 Online | The word which came to Jeremiah from the Lord, in the days of Jehoiakim, the son of Josiah, king of Judah, saying...
+description: "Jeremiah 35 (BBE): The word which came to Jeremiah from the Lord, in the days of Jehoiakim, the son of Josiah, king of Judah, saying..."
 weight: 35
 ---
 

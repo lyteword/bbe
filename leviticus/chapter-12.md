@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 12 BBE | Read the Bible Online"
+title: "Leviticus 12"
 linkTitle: "12"
-description: >
-  Read Leviticus 12 Online | And the Lord said to Moses...
+description: "Leviticus 12 (BBE): And the Lord said to Moses..."
 weight: 12
 ---
 

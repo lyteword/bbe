@@ -1,8 +1,7 @@
 ---
-title: "Job 1 BBE | Read the Bible Online"
+title: "Job 1"
 linkTitle: "1"
-description: >
-  Read Job 1 Online | There was a man in the land of Uz whose name was Job. He was without sin and upright, fearing God and keeping himself far from evil...
+description: "Job 1 (BBE): There was a man in the land of Uz whose name was Job. He was without sin and upright, fearing God and keeping himself far from evil..."
 weight: 1
 ---
 

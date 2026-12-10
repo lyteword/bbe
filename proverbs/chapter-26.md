@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 26 BBE | Read the Bible Online"
+title: "Proverbs 26"
 linkTitle: "26"
-description: >
-  Read Proverbs 26 Online | Like snow in summer and rain when the grain is being cut, so honour is not natural for the foolish...
+description: "Proverbs 26 (BBE): Like snow in summer and rain when the grain is being cut, so honour is not natural for the foolish..."
 weight: 26
 ---
 

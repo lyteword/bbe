@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 BBE | Read the Bible Online"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Read Jeremiah 10 Online | Give ear to the word which the Lord says to you, O people of Israel...
+description: "Jeremiah 10 (BBE): Give ear to the word which the Lord says to you, O people of Israel..."
 weight: 10
 ---
 

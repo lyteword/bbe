@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 18 BBE | Read the Bible Online"
+title: "2 Kings 18"
 linkTitle: "18"
-description: >
-  Read 2 Kings 18 Online | Now in the third year of Hoshea, son of Elah, king of Israel, Hezekiah, the son of Ahaz, became king of Judah...
+description: "2 Kings 18 (BBE): Now in the third year of Hoshea, son of Elah, king of Israel, Hezekiah, the son of Ahaz, became king of Judah..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 11 BBE | Read the Bible Online"
+title: "Deuteronomy 11"
 linkTitle: "11"
-description: >
-  Read Deuteronomy 11 Online | So have love for the Lord your God, and give him worship, and keep his laws and his decisions and his orders at all times...
+description: "Deuteronomy 11 (BBE): So have love for the Lord your God, and give him worship, and keep his laws and his decisions and his orders at all times..."
 weight: 11
 ---
 

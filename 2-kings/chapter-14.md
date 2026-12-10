@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 14 BBE | Read the Bible Online"
+title: "2 Kings 14"
 linkTitle: "14"
-description: >
-  Read 2 Kings 14 Online | In the second year of Joash, son of Joahaz, king of Israel, Amaziah, the son of Joash, became king of Judah...
+description: "2 Kings 14 (BBE): In the second year of Joash, son of Joahaz, king of Israel, Amaziah, the son of Joash, became king of Judah..."
 weight: 14
 ---
 

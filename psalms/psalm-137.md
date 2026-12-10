@@ -1,8 +1,7 @@
 ---
-title: "Psalm 137 BBE | Read the Bible Online"
+title: "Psalm 137"
 linkTitle: "137"
-description: >
-  Read Psalm 137 Online | By the rivers of Babylon we were seated, weeping at the memory of Zion...
+description: "Psalm 137 (BBE): By the rivers of Babylon we were seated, weeping at the memory of Zion..."
 weight: 137
 ---
 

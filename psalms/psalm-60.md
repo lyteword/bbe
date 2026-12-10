@@ -1,8 +1,7 @@
 ---
-title: "Psalm 60 BBE | Read the Bible Online"
+title: "Psalm 60"
 linkTitle: "60"
-description: >
-  Read Psalm 60 Online | God, you have put us away from you, you have sent us in all directions, you have been angry; O be turned to us again...
+description: "Psalm 60 (BBE): God, you have put us away from you, you have sent us in all directions, you have been angry; O be turned to us again..."
 weight: 60
 ---
 

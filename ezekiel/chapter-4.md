@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 BBE | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | And you, son of man, take a back and put it before you and on it make a picture of a town, even Jerusalem...
+description: "Ezekiel 4 (BBE): And you, son of man, take a back and put it before you and on it make a picture of a town, even Jerusalem..."
 weight: 4
 ---
 

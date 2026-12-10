@@ -1,8 +1,7 @@
 ---
-title: "Daniel 2 BBE | Read the Bible Online"
+title: "Daniel 2"
 linkTitle: "2"
-description: >
-  Read Daniel 2 Online | In the second year of the rule of Nebuchadnezzar, Nebuchadnezzar had dreams; and his spirit was troubled and his sleep went from him...
+description: "Daniel 2 (BBE): In the second year of the rule of Nebuchadnezzar, Nebuchadnezzar had dreams; and his spirit was troubled and his sleep went from him..."
 weight: 2
 ---
 

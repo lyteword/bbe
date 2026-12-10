@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 15 BBE | Read the Bible Online"
+title: "Proverbs 15"
 linkTitle: "15"
-description: >
-  Read Proverbs 15 Online | By a soft answer wrath is turned away, but a bitter word is a cause of angry feelings...
+description: "Proverbs 15 (BBE): By a soft answer wrath is turned away, but a bitter word is a cause of angry feelings..."
 weight: 15
 ---
 

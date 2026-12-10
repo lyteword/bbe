@@ -1,8 +1,7 @@
 ---
-title: "Genesis 16 BBE | Read the Bible Online"
+title: "Genesis 16"
 linkTitle: "16"
-description: >
-  Read Genesis 16 Online | Now Sarai, Abram's wife, had given him no children; and she had a servant, a woman of Egypt whose name was Hagar...
+description: "Genesis 16 (BBE): Now Sarai, Abram's wife, had given him no children; and she had a servant, a woman of Egypt whose name was Hagar..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 8 BBE | Read the Bible Online"
+title: "1 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 1 Corinthians 8 Online | Now about things offered to images: we all seem to ourselves to have knowledge. Knowledge gives pride, but love gives true strength...
+description: "1 Corinthians 8 (BBE): Now about things offered to images: we all seem to ourselves to have knowledge. Knowledge gives pride, but love gives true strength..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 16 BBE | Read the Bible Online"
+title: "1 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 1 Chronicles 16 Online | Then they took in the ark of God and put it inside the tent which David had put up for it; and they made offerings, burned offerings and peace-offerings before God...
+description: "1 Chronicles 16 (BBE): Then they took in the ark of God and put it inside the tent which David had put up for it; and they made offerings, burned offerings and peace-offerings before God..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "John 14 BBE | Read the Bible Online"
+title: "John 14"
 linkTitle: "14"
-description: >
-  Read John 14 Online | Let not your heart be troubled: have faith in God and have faith in me...
+description: "John 14 (BBE): Let not your heart be troubled: have faith in God and have faith in me..."
 weight: 14
 ---
 

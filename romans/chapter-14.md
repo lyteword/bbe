@@ -1,8 +1,7 @@
 ---
-title: "Romans 14 BBE | Read the Bible Online"
+title: "Romans 14"
 linkTitle: "14"
-description: >
-  Read Romans 14 Online | Do not put on one side him who is feeble in faith, and do not put him in doubt by your reasonings...
+description: "Romans 14 (BBE): Do not put on one side him who is feeble in faith, and do not put him in doubt by your reasonings..."
 weight: 14
 ---
 

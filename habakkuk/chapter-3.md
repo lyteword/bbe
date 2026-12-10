@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 BBE | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | A prayer of Habakkuk the prophet, put to Shigionoth...
+description: "Habakkuk 3 (BBE): A prayer of Habakkuk the prophet, put to Shigionoth..."
 weight: 3
 ---
 

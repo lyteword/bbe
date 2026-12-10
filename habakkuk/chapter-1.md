@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 1 BBE | Read the Bible Online"
+title: "Habakkuk 1"
 linkTitle: "1"
-description: >
-  Read Habakkuk 1 Online | The word which Habakkuk the prophet saw...
+description: "Habakkuk 1 (BBE): The word which Habakkuk the prophet saw..."
 weight: 1
 ---
 

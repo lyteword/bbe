@@ -1,8 +1,7 @@
 ---
-title: "2 Thessalonians 2 BBE | Read the Bible Online"
+title: "2 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 2 Thessalonians 2 Online | Now as to the coming of the Lord Jesus Christ, and our meeting with him, it is our desire, my brothers...
+description: "2 Thessalonians 2 (BBE): Now as to the coming of the Lord Jesus Christ, and our meeting with him, it is our desire, my brothers..."
 weight: 2
 ---
 

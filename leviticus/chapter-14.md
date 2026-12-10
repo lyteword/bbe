@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 14 BBE | Read the Bible Online"
+title: "Leviticus 14"
 linkTitle: "14"
-description: >
-  Read Leviticus 14 Online | And the Lord said to Moses...
+description: "Leviticus 14 (BBE): And the Lord said to Moses..."
 weight: 14
 ---
 

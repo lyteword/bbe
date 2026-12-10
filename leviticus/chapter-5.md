@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 5 BBE | Read the Bible Online"
+title: "Leviticus 5"
 linkTitle: "5"
-description: >
-  Read Leviticus 5 Online | And if anyone does wrong by saying nothing when he is put under oath as a witness of something he has seen or had knowledge of, then he will be responsible...
+description: "Leviticus 5 (BBE): And if anyone does wrong by saying nothing when he is put under oath as a witness of something he has seen or had knowledge of, then he will be responsible..."
 weight: 5
 ---
 

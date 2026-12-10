@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 6 BBE | Read the Bible Online"
+title: "Leviticus 6"
 linkTitle: "6"
-description: >
-  Read Leviticus 6 Online | And the Lord said to Moses...
+description: "Leviticus 6 (BBE): And the Lord said to Moses..."
 weight: 6
 ---
 

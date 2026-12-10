@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 24 BBE | Read the Bible Online"
+title: "Leviticus 24"
 linkTitle: "24"
-description: >
-  Read Leviticus 24 Online | And the Lord said to Moses...
+description: "Leviticus 24 (BBE): And the Lord said to Moses..."
 weight: 24
 ---
 

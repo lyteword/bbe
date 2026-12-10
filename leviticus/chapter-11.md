@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 11 BBE | Read the Bible Online"
+title: "Leviticus 11"
 linkTitle: "11"
-description: >
-  Read Leviticus 11 Online | And the Lord said to Moses and Aaron...
+description: "Leviticus 11 (BBE): And the Lord said to Moses and Aaron..."
 weight: 11
 ---
 

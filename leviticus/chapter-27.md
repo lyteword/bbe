@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 27 BBE | Read the Bible Online"
+title: "Leviticus 27"
 linkTitle: "27"
-description: >
-  Read Leviticus 27 Online | And the Lord said to Moses...
+description: "Leviticus 27 (BBE): And the Lord said to Moses..."
 weight: 27
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 4 BBE | Read the Bible Online"
+title: "Leviticus 4"
 linkTitle: "4"
-description: >
-  Read Leviticus 4 Online | And the Lord said to Moses...
+description: "Leviticus 4 (BBE): And the Lord said to Moses..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "James 4 BBE | Read the Bible Online"
+title: "James 4"
 linkTitle: "4"
-description: >
-  Read James 4 Online | What is the cause of wars and fighting among you? is it not in your desires which are at war in your bodies...
+description: "James 4 (BBE): What is the cause of wars and fighting among you? is it not in your desires which are at war in your bodies..."
 weight: 4
 ---
 

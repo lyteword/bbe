@@ -1,8 +1,7 @@
 ---
-title: "James 5 BBE | Read the Bible Online"
+title: "James 5"
 linkTitle: "5"
-description: >
-  Read James 5 Online | Come now, you men of wealth, give yourselves to weeping and crying because of the bitter troubles which are coming to you...
+description: "James 5 (BBE): Come now, you men of wealth, give yourselves to weeping and crying because of the bitter troubles which are coming to you..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 121 BBE | Read the Bible Online"
+title: "Psalm 121"
 linkTitle: "121"
-description: >
-  Read Psalm 121 Online | My eyes are lifted up to the hills: O where will my help come from...
+description: "Psalm 121 (BBE): My eyes are lifted up to the hills: O where will my help come from..."
 weight: 121
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 134 BBE | Read the Bible Online"
+title: "Psalm 134"
 linkTitle: "134"
-description: >
-  Read Psalm 134 Online | Give praise to the Lord, all you servants of the Lord, who take your places in the house of the Lord by night...
+description: "Psalm 134 (BBE): Give praise to the Lord, all you servants of the Lord, who take your places in the house of the Lord by night..."
 weight: 134
 ---
 

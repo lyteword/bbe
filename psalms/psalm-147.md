@@ -1,8 +1,7 @@
 ---
-title: "Psalm 147 BBE | Read the Bible Online"
+title: "Psalm 147"
 linkTitle: "147"
-description: >
-  Read Psalm 147 Online | Give praise to the Lord; for it is good to make melody to our God; praise is pleasing and beautiful...
+description: "Psalm 147 (BBE): Give praise to the Lord; for it is good to make melody to our God; praise is pleasing and beautiful..."
 weight: 147
 ---
 

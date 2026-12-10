@@ -1,8 +1,7 @@
 ---
-title: "Psalm 53 BBE | Read the Bible Online"
+title: "Psalm 53"
 linkTitle: "53"
-description: >
-  Read Psalm 53 Online | The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good...
+description: "Psalm 53 (BBE): The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good..."
 weight: 53
 ---
 

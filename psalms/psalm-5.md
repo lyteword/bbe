@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 BBE | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | Give ear to my words, O Lord; give thought to my heart-searchings...
+description: "Psalm 5 (BBE): Give ear to my words, O Lord; give thought to my heart-searchings..."
 weight: 5
 ---
 

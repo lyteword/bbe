@@ -1,8 +1,7 @@
 ---
-title: "Psalm 51 BBE | Read the Bible Online"
+title: "Psalm 51"
 linkTitle: "51"
-description: >
-  Read Psalm 51 Online | Have pity on me, O God, in your mercy; out of a full heart, take away my sin...
+description: "Psalm 51 (BBE): Have pity on me, O God, in your mercy; out of a full heart, take away my sin..."
 weight: 51
 ---
 

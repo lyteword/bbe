@@ -1,8 +1,7 @@
 ---
-title: "Psalm 66 BBE | Read the Bible Online"
+title: "Psalm 66"
 linkTitle: "66"
-description: >
-  Read Psalm 66 Online | Send up a glad cry to God, all the earth...
+description: "Psalm 66 (BBE): Send up a glad cry to God, all the earth..."
 weight: 66
 ---
 

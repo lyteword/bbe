@@ -1,8 +1,7 @@
 ---
-title: "Psalm 24 BBE | Read the Bible Online"
+title: "Psalm 24"
 linkTitle: "24"
-description: >
-  Read Psalm 24 Online | The earth is the Lord's, with all its wealth; the world and all the people living in it...
+description: "Psalm 24 (BBE): The earth is the Lord's, with all its wealth; the world and all the people living in it..."
 weight: 24
 ---
 

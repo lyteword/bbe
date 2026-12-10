@@ -1,8 +1,7 @@
 ---
-title: "Psalm 110 BBE | Read the Bible Online"
+title: "Psalm 110"
 linkTitle: "110"
-description: >
-  Read Psalm 110 Online | The Lord said to my lord, Be seated at my right hand, till I put all those who are against you under your feet...
+description: "Psalm 110 (BBE): The Lord said to my lord, Be seated at my right hand, till I put all those who are against you under your feet..."
 weight: 110
 ---
 

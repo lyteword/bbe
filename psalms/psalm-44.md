@@ -1,8 +1,7 @@
 ---
-title: "Psalm 44 BBE | Read the Bible Online"
+title: "Psalm 44"
 linkTitle: "44"
-description: >
-  Read Psalm 44 Online | It has come to our ears, O God, our fathers have given us the story, of the works which you did in their days, in the old times...
+description: "Psalm 44 (BBE): It has come to our ears, O God, our fathers have given us the story, of the works which you did in their days, in the old times..."
 weight: 44
 ---
 

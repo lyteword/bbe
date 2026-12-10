@@ -1,8 +1,7 @@
 ---
-title: "Psalm 32 BBE | Read the Bible Online"
+title: "Psalm 32"
 linkTitle: "32"
-description: >
-  Read Psalm 32 Online | Happy is he who has forgiveness for his wrongdoing, and whose sin is covered...
+description: "Psalm 32 (BBE): Happy is he who has forgiveness for his wrongdoing, and whose sin is covered..."
 weight: 32
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 64 BBE | Read the Bible Online"
+title: "Psalm 64"
 linkTitle: "64"
-description: >
-  Read Psalm 64 Online | O God, let the voice of my grief come to your ear: keep my life from the fear of those who are against me...
+description: "Psalm 64 (BBE): O God, let the voice of my grief come to your ear: keep my life from the fear of those who are against me..."
 weight: 64
 ---
 

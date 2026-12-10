@@ -1,8 +1,7 @@
 ---
-title: "Psalm 17 BBE | Read the Bible Online"
+title: "Psalm 17"
 linkTitle: "17"
-description: >
-  Read Psalm 17 Online | Let my cause come to your ears, O Lord, give attention to my cry; give ear to my prayer which goes not out from false lips...
+description: "Psalm 17 (BBE): Let my cause come to your ears, O Lord, give attention to my cry; give ear to my prayer which goes not out from false lips..."
 weight: 17
 ---
 

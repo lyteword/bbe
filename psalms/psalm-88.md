@@ -1,8 +1,7 @@
 ---
-title: "Psalm 88 BBE | Read the Bible Online"
+title: "Psalm 88"
 linkTitle: "88"
-description: >
-  Read Psalm 88 Online | O Lord, God of my salvation, I have been crying to you for help by day and by night...
+description: "Psalm 88 (BBE): O Lord, God of my salvation, I have been crying to you for help by day and by night..."
 weight: 88
 ---
 

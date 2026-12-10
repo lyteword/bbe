@@ -1,8 +1,7 @@
 ---
-title: "Psalm 49 BBE | Read the Bible Online"
+title: "Psalm 49"
 linkTitle: "49"
-description: >
-  Read Psalm 49 Online | Give attention to this, all you peoples; let your ears be open, all you who are living in the world...
+description: "Psalm 49 (BBE): Give attention to this, all you peoples; let your ears be open, all you who are living in the world..."
 weight: 49
 ---
 

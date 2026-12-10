@@ -1,8 +1,7 @@
 ---
-title: "Psalm 87 BBE | Read the Bible Online"
+title: "Psalm 87"
 linkTitle: "87"
-description: >
-  Read Psalm 87 Online | This house is resting on the holy mountain...
+description: "Psalm 87 (BBE): This house is resting on the holy mountain..."
 weight: 87
 ---
 

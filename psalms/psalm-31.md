@@ -1,8 +1,7 @@
 ---
-title: "Psalm 31 BBE | Read the Bible Online"
+title: "Psalm 31"
 linkTitle: "31"
-description: >
-  Read Psalm 31 Online | In you, O Lord, have I put my hope; let me never be shamed; keep me safe in your righteousness...
+description: "Psalm 31 (BBE): In you, O Lord, have I put my hope; let me never be shamed; keep me safe in your righteousness..."
 weight: 31
 ---
 

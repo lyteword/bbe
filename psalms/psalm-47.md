@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 BBE | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | O make a glad noise with your hands, all you peoples; letting your voices go up to God with joy...
+description: "Psalm 47 (BBE): O make a glad noise with your hands, all you peoples; letting your voices go up to God with joy..."
 weight: 47
 ---
 

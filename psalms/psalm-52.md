@@ -1,8 +1,7 @@
 ---
-title: "Psalm 52 BBE | Read the Bible Online"
+title: "Psalm 52"
 linkTitle: "52"
-description: >
-  Read Psalm 52 Online | Why do you take pride in wrongdoing, lifting yourself up against the upright man all the day...
+description: "Psalm 52 (BBE): Why do you take pride in wrongdoing, lifting yourself up against the upright man all the day..."
 weight: 52
 ---
 

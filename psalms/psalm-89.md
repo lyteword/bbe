@@ -1,8 +1,7 @@
 ---
-title: "Psalm 89 BBE | Read the Bible Online"
+title: "Psalm 89"
 linkTitle: "89"
-description: >
-  Read Psalm 89 Online | My song will be of the mercies of the Lord for ever: with my mouth will I make his faith clear to all generations...
+description: "Psalm 89 (BBE): My song will be of the mercies of the Lord for ever: with my mouth will I make his faith clear to all generations..."
 weight: 89
 ---
 

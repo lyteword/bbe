@@ -1,8 +1,7 @@
 ---
-title: "Psalm 143 BBE | Read the Bible Online"
+title: "Psalm 143"
 linkTitle: "143"
-description: >
-  Read Psalm 143 Online | Let my prayer come to you, O Lord; give ear to my requests for your grace; keep faith with me, and give me an answer in your righteousness...
+description: "Psalm 143 (BBE): Let my prayer come to you, O Lord; give ear to my requests for your grace; keep faith with me, and give me an answer in your righteousness..."
 weight: 143
 ---
 

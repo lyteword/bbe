@@ -1,8 +1,7 @@
 ---
-title: "Psalm 2 BBE | Read the Bible Online"
+title: "Psalm 2"
 linkTitle: "2"
-description: >
-  Read Psalm 2 Online | Why are the nations so violently moved, and why are the thoughts of the people so foolish...
+description: "Psalm 2 (BBE): Why are the nations so violently moved, and why are the thoughts of the people so foolish..."
 weight: 2
 ---
 

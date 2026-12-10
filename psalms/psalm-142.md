@@ -1,8 +1,7 @@
 ---
-title: "Psalm 142 BBE | Read the Bible Online"
+title: "Psalm 142"
 linkTitle: "142"
-description: >
-  Read Psalm 142 Online | The sound of my cry went up to the Lord; with my voice I made my prayer for grace to the Lord...
+description: "Psalm 142 (BBE): The sound of my cry went up to the Lord; with my voice I made my prayer for grace to the Lord..."
 weight: 142
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 BBE | Read the Bible Online"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Read Psalm 14 Online | The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good...
+description: "Psalm 14 (BBE): The foolish man has said in his heart, God will not do anything. They are unclean, they have done evil works; there is not one who does good..."
 weight: 14
 ---
 

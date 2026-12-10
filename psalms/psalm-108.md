@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 BBE | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | O God, my heart is fixed; I will make songs and melody, even with my glory...
+description: "Psalm 108 (BBE): O God, my heart is fixed; I will make songs and melody, even with my glory..."
 weight: 108
 ---
 

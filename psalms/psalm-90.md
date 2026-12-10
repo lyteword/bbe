@@ -1,8 +1,7 @@
 ---
-title: "Psalm 90 BBE | Read the Bible Online"
+title: "Psalm 90"
 linkTitle: "90"
-description: >
-  Read Psalm 90 Online | Lord, you have been our resting-place in all generations...
+description: "Psalm 90 (BBE): Lord, you have been our resting-place in all generations..."
 weight: 90
 ---
 

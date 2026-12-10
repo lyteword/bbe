@@ -1,8 +1,7 @@
 ---
-title: "Psalm 12 BBE | Read the Bible Online"
+title: "Psalm 12"
 linkTitle: "12"
-description: >
-  Read Psalm 12 Online | Send help, Lord, for mercy has come to an end; there is no more faith among the children of men...
+description: "Psalm 12 (BBE): Send help, Lord, for mercy has come to an end; there is no more faith among the children of men..."
 weight: 12
 ---
 

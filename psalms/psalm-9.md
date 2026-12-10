@@ -1,8 +1,7 @@
 ---
-title: "Psalm 9 BBE | Read the Bible Online"
+title: "Psalm 9"
 linkTitle: "9"
-description: >
-  Read Psalm 9 Online | I will give you praise, O Lord, with all my heart; I will make clear all the wonder of your works...
+description: "Psalm 9 (BBE): I will give you praise, O Lord, with all my heart; I will make clear all the wonder of your works..."
 weight: 9
 ---
 

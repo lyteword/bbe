@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 BBE | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | I will make a song of mercy and righteousness; to you, O Lord, will I make melody...
+description: "Psalm 101 (BBE): I will make a song of mercy and righteousness; to you, O Lord, will I make melody..."
 weight: 101
 ---
 

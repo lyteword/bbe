@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 BBE | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | Keep me safe, O God: for in you I have put my faith...
+description: "Psalm 16 (BBE): Keep me safe, O God: for in you I have put my faith..."
 weight: 16
 ---
 

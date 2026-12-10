@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 BBE | Read the Bible Online"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Read Psalm 100 Online | Make a glad sound to the Lord, all the earth...
+description: "Psalm 100 (BBE): Make a glad sound to the Lord, all the earth..."
 weight: 100
 ---
 

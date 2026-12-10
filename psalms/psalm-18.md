@@ -1,8 +1,7 @@
 ---
-title: "Psalm 18 BBE | Read the Bible Online"
+title: "Psalm 18"
 linkTitle: "18"
-description: >
-  Read Psalm 18 Online | I will give you my love, O Lord, my strength...
+description: "Psalm 18 (BBE): I will give you my love, O Lord, my strength..."
 weight: 18
 ---
 

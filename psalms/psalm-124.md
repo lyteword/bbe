@@ -1,8 +1,7 @@
 ---
-title: "Psalm 124 BBE | Read the Bible Online"
+title: "Psalm 124"
 linkTitle: "124"
-description: >
-  Read Psalm 124 Online | If it had not been the Lord who was on our side (let Israel now say)...
+description: "Psalm 124 (BBE): If it had not been the Lord who was on our side (let Israel now say)..."
 weight: 124
 ---
 

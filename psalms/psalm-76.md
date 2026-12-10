@@ -1,8 +1,7 @@
 ---
-title: "Psalm 76 BBE | Read the Bible Online"
+title: "Psalm 76"
 linkTitle: "76"
-description: >
-  Read Psalm 76 Online | In Judah is the knowledge of God; his name is great in Israel...
+description: "Psalm 76 (BBE): In Judah is the knowledge of God; his name is great in Israel..."
 weight: 76
 ---
 

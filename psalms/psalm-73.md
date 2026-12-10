@@ -1,8 +1,7 @@
 ---
-title: "Psalm 73 BBE | Read the Bible Online"
+title: "Psalm 73"
 linkTitle: "73"
-description: >
-  Read Psalm 73 Online | Truly, God is good to Israel, even to such as are clean in heart...
+description: "Psalm 73 (BBE): Truly, God is good to Israel, even to such as are clean in heart..."
 weight: 73
 ---
 

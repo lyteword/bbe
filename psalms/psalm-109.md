@@ -1,8 +1,7 @@
 ---
-title: "Psalm 109 BBE | Read the Bible Online"
+title: "Psalm 109"
 linkTitle: "109"
-description: >
-  Read Psalm 109 Online | God of my praise, let my prayer be answered...
+description: "Psalm 109 (BBE): God of my praise, let my prayer be answered..."
 weight: 109
 ---
 

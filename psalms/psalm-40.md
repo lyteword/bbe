@@ -1,8 +1,7 @@
 ---
-title: "Psalm 40 BBE | Read the Bible Online"
+title: "Psalm 40"
 linkTitle: "40"
-description: >
-  Read Psalm 40 Online | When I was waiting quietly for the Lord, his heart was turned to me, and he gave ear to my cry...
+description: "Psalm 40 (BBE): When I was waiting quietly for the Lord, his heart was turned to me, and he gave ear to my cry..."
 weight: 40
 ---
 

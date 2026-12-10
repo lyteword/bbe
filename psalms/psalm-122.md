@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 BBE | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | I was glad because they said to me, We will go into the house of the Lord...
+description: "Psalm 122 (BBE): I was glad because they said to me, We will go into the house of the Lord..."
 weight: 122
 ---
 

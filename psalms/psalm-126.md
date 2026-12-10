@@ -1,8 +1,7 @@
 ---
-title: "Psalm 126 BBE | Read the Bible Online"
+title: "Psalm 126"
 linkTitle: "126"
-description: >
-  Read Psalm 126 Online | When the Lord made a change in Zion's fate, we were like men in a dream...
+description: "Psalm 126 (BBE): When the Lord made a change in Zion's fate, we were like men in a dream..."
 weight: 126
 ---
 

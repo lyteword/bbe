@@ -1,8 +1,7 @@
 ---
-title: "Psalm 148 BBE | Read the Bible Online"
+title: "Psalm 148"
 linkTitle: "148"
-description: >
-  Read Psalm 148 Online | Give praise to the Lord. Let the Lord be praised from the heavens: give him praise in the skies...
+description: "Psalm 148 (BBE): Give praise to the Lord. Let the Lord be praised from the heavens: give him praise in the skies..."
 weight: 148
 ---
 

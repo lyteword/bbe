@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 BBE | Read the Bible Online"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Read Psalm 146 Online | Let the Lord be praised. Give praise to the Lord, O my soul...
+description: "Psalm 146 (BBE): Let the Lord be praised. Give praise to the Lord, O my soul..."
 weight: 146
 ---
 

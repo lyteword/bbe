@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 BBE | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | How dear are your tents, O Lord of armies...
+description: "Psalm 84 (BBE): How dear are your tents, O Lord of armies..."
 weight: 84
 ---
 

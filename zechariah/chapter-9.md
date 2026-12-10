@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 9 BBE | Read the Bible Online"
+title: "Zechariah 9"
 linkTitle: "9"
-description: >
-  Read Zechariah 9 Online | A word of the Lord: The Lord has come to the land of Hadrach, and Damascus is his resting-place: for the towns of Aram are the Lord's...
+description: "Zechariah 9 (BBE): A word of the Lord: The Lord has come to the land of Hadrach, and Damascus is his resting-place: for the towns of Aram are the Lord's..."
 weight: 9
 ---
 

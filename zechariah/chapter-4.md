@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 4 BBE | Read the Bible Online"
+title: "Zechariah 4"
 linkTitle: "4"
-description: >
-  Read Zechariah 4 Online | And the angel who was talking to me came again, awaking me as a man out of his sleep...
+description: "Zechariah 4 (BBE): And the angel who was talking to me came again, awaking me as a man out of his sleep..."
 weight: 4
 ---
 

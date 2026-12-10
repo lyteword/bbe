@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 12 BBE | Read the Bible Online"
+title: "Zechariah 12"
 linkTitle: "12"
-description: >
-  Read Zechariah 12 Online | The word of the Lord about Israel. The Lord by whom the heavens are stretched out and the bases of the earth put in place, and the spirit of man formed inside him, has said...
+description: "Zechariah 12 (BBE): The word of the Lord about Israel. The Lord by whom the heavens are stretched out and the bases of the earth put in place, and the spirit of man formed inside him, has said..."
 weight: 12
 ---
 

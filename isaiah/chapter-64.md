@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 64 BBE | Read the Bible Online"
+title: "Isaiah 64"
 linkTitle: "64"
-description: >
-  Read Isaiah 64 Online | O let the heavens be broken open and come down, so that the mountains may be shaking before you...
+description: "Isaiah 64 (BBE): O let the heavens be broken open and come down, so that the mountains may be shaking before you..."
 weight: 64
 ---
 

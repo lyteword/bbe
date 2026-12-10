@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 10 BBE | Read the Bible Online"
+title: "Isaiah 10"
 linkTitle: "10"
-description: >
-  Read Isaiah 10 Online | Cursed are those who make evil decisions, and the writers who make the records of their cruel acts...
+description: "Isaiah 10 (BBE): Cursed are those who make evil decisions, and the writers who make the records of their cruel acts..."
 weight: 10
 ---
 

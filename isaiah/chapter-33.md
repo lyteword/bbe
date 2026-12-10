@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 33 BBE | Read the Bible Online"
+title: "Isaiah 33"
 linkTitle: "33"
-description: >
-  Read Isaiah 33 Online | Ho! you who make waste those who did not make you waste; acting falsely to those who were not false to you. When you have come to an end of wasting, you will be made waste, and after your false acts, they will do the same to you...
+description: "Isaiah 33 (BBE): Ho! you who make waste those who did not make you waste; acting falsely to those who were not false to you. When you have come to an end of wasting, you will be made waste, and after your false acts, they will do the same to you..."
 weight: 33
 ---
 

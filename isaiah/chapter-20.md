@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 20 BBE | Read the Bible Online"
+title: "Isaiah 20"
 linkTitle: "20"
-description: >
-  Read Isaiah 20 Online | In the year when the Tartan came to Ashdod, sent by Sargon, king of Assyria, and made war against it and took it...
+description: "Isaiah 20 (BBE): In the year when the Tartan came to Ashdod, sent by Sargon, king of Assyria, and made war against it and took it..."
 weight: 20
 ---
 

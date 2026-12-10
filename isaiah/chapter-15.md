@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 15 BBE | Read the Bible Online"
+title: "Isaiah 15"
 linkTitle: "15"
-description: >
-  Read Isaiah 15 Online | The word about Moab. For in a night Ar of Moab has become waste, and is seen no longer; for in a night Kir of Moab has become waste, and is seen no longer...
+description: "Isaiah 15 (BBE): The word about Moab. For in a night Ar of Moab has become waste, and is seen no longer; for in a night Kir of Moab has become waste, and is seen no longer..."
 weight: 15
 ---
 

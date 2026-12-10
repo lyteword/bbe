@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 17 BBE | Read the Bible Online"
+title: "Isaiah 17"
 linkTitle: "17"
-description: >
-  Read Isaiah 17 Online | The word about Damascus. See, they have made Damascus a town no longer; it has become a waste place...
+description: "Isaiah 17 (BBE): The word about Damascus. See, they have made Damascus a town no longer; it has become a waste place..."
 weight: 17
 ---
 

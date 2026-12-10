@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 12 BBE | Read the Bible Online"
+title: "Isaiah 12"
 linkTitle: "12"
-description: >
-  Read Isaiah 12 Online | And in that day you will say I will give praise to you, O Lord; for though you were angry with me, your wrath is turned away, and I am comforted...
+description: "Isaiah 12 (BBE): And in that day you will say I will give praise to you, O Lord; for though you were angry with me, your wrath is turned away, and I am comforted..."
 weight: 12
 ---
 

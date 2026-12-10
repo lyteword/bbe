@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 52 BBE | Read the Bible Online"
+title: "Isaiah 52"
 linkTitle: "52"
-description: >
-  Read Isaiah 52 Online | Awake! awake! put on your strength, O Zion; put on your beautiful robes, O Jerusalem, the holy town: for from now there will never again come into you the unclean and those without circumcision...
+description: "Isaiah 52 (BBE): Awake! awake! put on your strength, O Zion; put on your beautiful robes, O Jerusalem, the holy town: for from now there will never again come into you the unclean and those without circumcision..."
 weight: 52
 ---
 

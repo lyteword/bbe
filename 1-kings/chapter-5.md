@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 5 BBE | Read the Bible Online"
+title: "1 Kings 5"
 linkTitle: "5"
-description: >
-  Read 1 Kings 5 Online | Now Hiram, king of Tyre, hearing that Solomon had been made king in place of his father, sent his servants to him; for Hiram had ever been a friend to David...
+description: "1 Kings 5 (BBE): Now Hiram, king of Tyre, hearing that Solomon had been made king in place of his father, sent his servants to him; for Hiram had ever been a friend to David..."
 weight: 5
 ---
 

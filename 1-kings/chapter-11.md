@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 11 BBE | Read the Bible Online"
+title: "1 Kings 11"
 linkTitle: "11"
-description: >
-  Read 1 Kings 11 Online | Now a number of strange women were loved by Solomon, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites...
+description: "1 Kings 11 (BBE): Now a number of strange women were loved by Solomon, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites..."
 weight: 11
 ---
 

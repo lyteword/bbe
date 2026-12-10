@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 16 BBE | Read the Bible Online"
+title: "1 Kings 16"
 linkTitle: "16"
-description: >
-  Read 1 Kings 16 Online | And the word of the Lord came to Jehu, son of Hanani, protesting against Baasha and saying...
+description: "1 Kings 16 (BBE): And the word of the Lord came to Jehu, son of Hanani, protesting against Baasha and saying..."
 weight: 16
 ---
 

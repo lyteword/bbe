@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 31 BBE | Read the Bible Online"
+title: "Deuteronomy 31"
 linkTitle: "31"
-description: >
-  Read Deuteronomy 31 Online | So Moses said all these things to Israel...
+description: "Deuteronomy 31 (BBE): So Moses said all these things to Israel..."
 weight: 31
 ---
 

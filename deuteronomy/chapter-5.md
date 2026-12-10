@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 5 BBE | Read the Bible Online"
+title: "Deuteronomy 5"
 linkTitle: "5"
-description: >
-  Read Deuteronomy 5 Online | And Moses sent for all Israel, and said to them, Give ear, O Israel, to the laws and the decisions which I give you today, and give attention to them so that you may keep and do them...
+description: "Deuteronomy 5 (BBE): And Moses sent for all Israel, and said to them, Give ear, O Israel, to the laws and the decisions which I give you today, and give attention to them so that you may keep and do them..."
 weight: 5
 ---
 

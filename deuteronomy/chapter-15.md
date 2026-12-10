@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 15 BBE | Read the Bible Online"
+title: "Deuteronomy 15"
 linkTitle: "15"
-description: >
-  Read Deuteronomy 15 Online | At the end of every seven years there is to be a general forgiveness of debt...
+description: "Deuteronomy 15 (BBE): At the end of every seven years there is to be a general forgiveness of debt..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 3 BBE | Read the Bible Online"
+title: "Deuteronomy 3"
 linkTitle: "3"
-description: >
-  Read Deuteronomy 3 Online | Then turning we took the road to Bashan: and Og, king of Bashan, came out against us with all his people, and made an attack on us at Edrei...
+description: "Deuteronomy 3 (BBE): Then turning we took the road to Bashan: and Og, king of Bashan, came out against us with all his people, and made an attack on us at Edrei..."
 weight: 3
 ---
 

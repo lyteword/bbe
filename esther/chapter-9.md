@@ -1,8 +1,7 @@
 ---
-title: "Esther 9 BBE | Read the Bible Online"
+title: "Esther 9"
 linkTitle: "9"
-description: >
-  Read Esther 9 Online | Now on the thirteenth day of the twelfth month, which is the month Adar, when the time came for the king's order to be put into effect, on the very day when the haters of the Jews had been hoping to have rule over them; though the opposite had come about, and the Jews had rule over their haters...
+description: "Esther 9 (BBE): Now on the thirteenth day of the twelfth month, which is the month Adar, when the time came for the king's order to be put into effect, on the very day when the haters of the Jews had been hoping to have rule over them; though the opposite had come about, and the Jews had rule over their haters..."
 weight: 9
 ---
 

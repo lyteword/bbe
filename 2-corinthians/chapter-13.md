@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 13 BBE | Read the Bible Online"
+title: "2 Corinthians 13"
 linkTitle: "13"
-description: >
-  Read 2 Corinthians 13 Online | This is the third time that I am coming to you. From the mouth of two or three witnesses will every word be made certain...
+description: "2 Corinthians 13 (BBE): This is the third time that I am coming to you. From the mouth of two or three witnesses will every word be made certain..."
 weight: 13
 ---
 

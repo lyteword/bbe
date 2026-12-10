@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 8 BBE | Read the Bible Online"
+title: "2 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 2 Corinthians 8 Online | And now we give you news, brothers, about the grace of God which has been given to the churches of Macedonia...
+description: "2 Corinthians 8 (BBE): And now we give you news, brothers, about the grace of God which has been given to the churches of Macedonia..."
 weight: 8
 ---
 

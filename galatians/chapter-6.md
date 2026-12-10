@@ -1,8 +1,7 @@
 ---
-title: "Galatians 6 BBE | Read the Bible Online"
+title: "Galatians 6"
 linkTitle: "6"
-description: >
-  Read Galatians 6 Online | Brothers, if a man is taken in any wrongdoing, you who are of the Spirit will put such a one right in a spirit of love; keeping watch on yourself, for fear that you yourself may be tested...
+description: "Galatians 6 (BBE): Brothers, if a man is taken in any wrongdoing, you who are of the Spirit will put such a one right in a spirit of love; keeping watch on yourself, for fear that you yourself may be tested..."
 weight: 6
 ---
 

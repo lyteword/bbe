@@ -1,8 +1,7 @@
 ---
-title: "Matthew 18 BBE | Read the Bible Online"
+title: "Matthew 18"
 linkTitle: "18"
-description: >
-  Read Matthew 18 Online | In that hour the disciples came to Jesus, saying, Who is greatest in the kingdom of heaven...
+description: "Matthew 18 (BBE): In that hour the disciples came to Jesus, saying, Who is greatest in the kingdom of heaven..."
 weight: 18
 ---
 

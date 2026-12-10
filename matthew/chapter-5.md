@@ -1,8 +1,7 @@
 ---
-title: "Matthew 5 BBE | Read the Bible Online"
+title: "Matthew 5"
 linkTitle: "5"
-description: >
-  Read Matthew 5 Online | And seeing great masses of people he went up into the mountain; and when he was seated his disciples came to him...
+description: "Matthew 5 (BBE): And seeing great masses of people he went up into the mountain; and when he was seated his disciples came to him..."
 weight: 5
 ---
 

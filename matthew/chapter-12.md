@@ -1,8 +1,7 @@
 ---
-title: "Matthew 12 BBE | Read the Bible Online"
+title: "Matthew 12"
 linkTitle: "12"
-description: >
-  Read Matthew 12 Online | At that time Jesus went through the fields on the Sabbath day; and his disciples, being in need of food, were taking the heads of grain...
+description: "Matthew 12 (BBE): At that time Jesus went through the fields on the Sabbath day; and his disciples, being in need of food, were taking the heads of grain..."
 weight: 12
 ---
 

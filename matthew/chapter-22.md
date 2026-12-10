@@ -1,8 +1,7 @@
 ---
-title: "Matthew 22 BBE | Read the Bible Online"
+title: "Matthew 22"
 linkTitle: "22"
-description: >
-  Read Matthew 22 Online | And Jesus, talking to them again in stories, said...
+description: "Matthew 22 (BBE): And Jesus, talking to them again in stories, said..."
 weight: 22
 ---
 

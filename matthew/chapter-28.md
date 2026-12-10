@@ -1,8 +1,7 @@
 ---
-title: "Matthew 28 BBE | Read the Bible Online"
+title: "Matthew 28"
 linkTitle: "28"
-description: >
-  Read Matthew 28 Online | Now late on the Sabbath, when the dawn of the first day of the week was near, Mary Magdalene and the other Mary came to see the place where his body was...
+description: "Matthew 28 (BBE): Now late on the Sabbath, when the dawn of the first day of the week was near, Mary Magdalene and the other Mary came to see the place where his body was..."
 weight: 28
 ---
 

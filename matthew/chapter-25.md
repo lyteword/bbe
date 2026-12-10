@@ -1,8 +1,7 @@
 ---
-title: "Matthew 25 BBE | Read the Bible Online"
+title: "Matthew 25"
 linkTitle: "25"
-description: >
-  Read Matthew 25 Online | Then the kingdom of heaven will be like ten virgins, the friends of the bride, who took their lights, and went out with the purpose of meeting the husband...
+description: "Matthew 25 (BBE): Then the kingdom of heaven will be like ten virgins, the friends of the bride, who took their lights, and went out with the purpose of meeting the husband..."
 weight: 25
 ---
 

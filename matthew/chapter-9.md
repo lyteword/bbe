@@ -1,8 +1,7 @@
 ---
-title: "Matthew 9 BBE | Read the Bible Online"
+title: "Matthew 9"
 linkTitle: "9"
-description: >
-  Read Matthew 9 Online | And he got into a boat and went across and came to his town...
+description: "Matthew 9 (BBE): And he got into a boat and went across and came to his town..."
 weight: 9
 ---
 

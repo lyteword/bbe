@@ -1,8 +1,7 @@
 ---
-title: "Matthew 3 BBE | Read the Bible Online"
+title: "Matthew 3"
 linkTitle: "3"
-description: >
-  Read Matthew 3 Online | And in those days John the Baptist came preaching in the waste land of Judaea...
+description: "Matthew 3 (BBE): And in those days John the Baptist came preaching in the waste land of Judaea..."
 weight: 3
 ---
 

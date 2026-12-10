@@ -1,8 +1,7 @@
 ---
-title: "Matthew 7 BBE | Read the Bible Online"
+title: "Matthew 7"
 linkTitle: "7"
-description: >
-  Read Matthew 7 Online | Be not judges of others, and you will not be judged...
+description: "Matthew 7 (BBE): Be not judges of others, and you will not be judged..."
 weight: 7
 ---
 

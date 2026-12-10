@@ -1,8 +1,7 @@
 ---
-title: "Numbers 5 BBE | Read the Bible Online"
+title: "Numbers 5"
 linkTitle: "5"
-description: >
-  Read Numbers 5 Online | And the Lord said to Moses...
+description: "Numbers 5 (BBE): And the Lord said to Moses..."
 weight: 5
 ---
 

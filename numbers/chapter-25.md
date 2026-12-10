@@ -1,8 +1,7 @@
 ---
-title: "Numbers 25 BBE | Read the Bible Online"
+title: "Numbers 25"
 linkTitle: "25"
-description: >
-  Read Numbers 25 Online | Now when Israel was living in Shittim the people became false to the Lord, doing evil with the daughters of Moab...
+description: "Numbers 25 (BBE): Now when Israel was living in Shittim the people became false to the Lord, doing evil with the daughters of Moab..."
 weight: 25
 ---
 

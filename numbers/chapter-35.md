@@ -1,8 +1,7 @@
 ---
-title: "Numbers 35 BBE | Read the Bible Online"
+title: "Numbers 35"
 linkTitle: "35"
-description: >
-  Read Numbers 35 Online | And the Lord said to Moses in the lowlands of Moab by Jordan at Jericho...
+description: "Numbers 35 (BBE): And the Lord said to Moses in the lowlands of Moab by Jordan at Jericho..."
 weight: 35
 ---
 

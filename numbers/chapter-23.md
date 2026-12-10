@@ -1,8 +1,7 @@
 ---
-title: "Numbers 23 BBE | Read the Bible Online"
+title: "Numbers 23"
 linkTitle: "23"
-description: >
-  Read Numbers 23 Online | And Balaam said to Balak, Make me here seven altars and get ready seven oxen and seven male sheep...
+description: "Numbers 23 (BBE): And Balaam said to Balak, Make me here seven altars and get ready seven oxen and seven male sheep..."
 weight: 23
 ---
 

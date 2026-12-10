@@ -1,8 +1,7 @@
 ---
-title: "Numbers 34 BBE | Read the Bible Online"
+title: "Numbers 34"
 linkTitle: "34"
-description: >
-  Read Numbers 34 Online | And the Lord said to Moses...
+description: "Numbers 34 (BBE): And the Lord said to Moses..."
 weight: 34
 ---
 

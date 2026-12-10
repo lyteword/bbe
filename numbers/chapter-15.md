@@ -1,8 +1,7 @@
 ---
-title: "Numbers 15 BBE | Read the Bible Online"
+title: "Numbers 15"
 linkTitle: "15"
-description: >
-  Read Numbers 15 Online | And the Lord said to Moses...
+description: "Numbers 15 (BBE): And the Lord said to Moses..."
 weight: 15
 ---
 

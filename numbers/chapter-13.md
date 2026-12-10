@@ -1,8 +1,7 @@
 ---
-title: "Numbers 13 BBE | Read the Bible Online"
+title: "Numbers 13"
 linkTitle: "13"
-description: >
-  Read Numbers 13 Online | And the Lord said to Moses...
+description: "Numbers 13 (BBE): And the Lord said to Moses..."
 weight: 13
 ---
 

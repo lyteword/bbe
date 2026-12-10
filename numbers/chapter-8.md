@@ -1,8 +1,7 @@
 ---
-title: "Numbers 8 BBE | Read the Bible Online"
+title: "Numbers 8"
 linkTitle: "8"
-description: >
-  Read Numbers 8 Online | And the Lord said to Moses...
+description: "Numbers 8 (BBE): And the Lord said to Moses..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 3 BBE | Read the Bible Online"
+title: "Ecclesiastes 3"
 linkTitle: "3"
-description: >
-  Read Ecclesiastes 3 Online | For everything there is a fixed time, and a time for every business under the sun...
+description: "Ecclesiastes 3 (BBE): For everything there is a fixed time, and a time for every business under the sun..."
 weight: 3
 ---
 

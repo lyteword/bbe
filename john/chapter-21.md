@@ -1,8 +1,7 @@
 ---
-title: "John 21 BBE | Read the Bible Online"
+title: "John 21"
 linkTitle: "21"
-description: >
-  Read John 21 Online | After these things Jesus let himself be seen again by the disciples at the sea of Tiberias; and it came about in this way...
+description: "John 21 (BBE): After these things Jesus let himself be seen again by the disciples at the sea of Tiberias; and it came about in this way..."
 weight: 21
 ---
 

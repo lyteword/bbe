@@ -1,8 +1,7 @@
 ---
-title: "John 9 BBE | Read the Bible Online"
+title: "John 9"
 linkTitle: "9"
-description: >
-  Read John 9 Online | And when he went on his way, he saw a man blind from birth...
+description: "John 9 (BBE): And when he went on his way, he saw a man blind from birth..."
 weight: 9
 ---
 

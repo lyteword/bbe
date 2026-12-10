@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 5 BBE | Read the Bible Online"
+title: "Proverbs 5"
 linkTitle: "5"
-description: >
-  Read Proverbs 5 Online | My son, give attention to my wisdom; let your ear be turned to my teaching...
+description: "Proverbs 5 (BBE): My son, give attention to my wisdom; let your ear be turned to my teaching..."
 weight: 5
 ---
 

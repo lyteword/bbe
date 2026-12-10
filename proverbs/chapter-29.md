@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 29 BBE | Read the Bible Online"
+title: "Proverbs 29"
 linkTitle: "29"
-description: >
-  Read Proverbs 29 Online | A man hating sharp words and making his heart hard, will suddenly be broken and will not be made well again...
+description: "Proverbs 29 (BBE): A man hating sharp words and making his heart hard, will suddenly be broken and will not be made well again..."
 weight: 29
 ---
 

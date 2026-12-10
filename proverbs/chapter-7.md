@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 7 BBE | Read the Bible Online"
+title: "Proverbs 7"
 linkTitle: "7"
-description: >
-  Read Proverbs 7 Online | My son, keep my sayings, and let my rules be stored up with you...
+description: "Proverbs 7 (BBE): My son, keep my sayings, and let my rules be stored up with you..."
 weight: 7
 ---
 

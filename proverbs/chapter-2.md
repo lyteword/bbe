@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 2 BBE | Read the Bible Online"
+title: "Proverbs 2"
 linkTitle: "2"
-description: >
-  Read Proverbs 2 Online | My son, if you will take my words to your heart, storing up my laws in your mind...
+description: "Proverbs 2 (BBE): My son, if you will take my words to your heart, storing up my laws in your mind..."
 weight: 2
 ---
 

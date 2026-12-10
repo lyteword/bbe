@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 10 BBE | Read the Bible Online"
+title: "Proverbs 10"
 linkTitle: "10"
-description: >
-  Read Proverbs 10 Online | A wise son makes a glad father, but a foolish son is a sorrow to his mother...
+description: "Proverbs 10 (BBE): A wise son makes a glad father, but a foolish son is a sorrow to his mother..."
 weight: 10
 ---
 

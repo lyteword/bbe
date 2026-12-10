@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 18 BBE | Read the Bible Online"
+title: "Proverbs 18"
 linkTitle: "18"
-description: >
-  Read Proverbs 18 Online | He who keeps himself separate for his private purpose goes against all good sense...
+description: "Proverbs 18 (BBE): He who keeps himself separate for his private purpose goes against all good sense..."
 weight: 18
 ---
 

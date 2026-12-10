@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 14 BBE | Read the Bible Online"
+title: "Proverbs 14"
 linkTitle: "14"
-description: >
-  Read Proverbs 14 Online | Wisdom is building her house, but the foolish woman is pulling it down with her hands...
+description: "Proverbs 14 (BBE): Wisdom is building her house, but the foolish woman is pulling it down with her hands..."
 weight: 14
 ---
 

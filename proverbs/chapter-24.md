@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 24 BBE | Read the Bible Online"
+title: "Proverbs 24"
 linkTitle: "24"
-description: >
-  Read Proverbs 24 Online | Have no envy for evil men, or any desire to be with them...
+description: "Proverbs 24 (BBE): Have no envy for evil men, or any desire to be with them..."
 weight: 24
 ---
 

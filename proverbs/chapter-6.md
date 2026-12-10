@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 6 BBE | Read the Bible Online"
+title: "Proverbs 6"
 linkTitle: "6"
-description: >
-  Read Proverbs 6 Online | My son, if you have made yourself responsible for your neighbour, or given your word for another...
+description: "Proverbs 6 (BBE): My son, if you have made yourself responsible for your neighbour, or given your word for another..."
 weight: 6
 ---
 

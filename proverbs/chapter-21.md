@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 21 BBE | Read the Bible Online"
+title: "Proverbs 21"
 linkTitle: "21"
-description: >
-  Read Proverbs 21 Online | The king's heart in the hands of the Lord is like the water streams, and by him it is turned in any direction at his pleasure...
+description: "Proverbs 21 (BBE): The king's heart in the hands of the Lord is like the water streams, and by him it is turned in any direction at his pleasure..."
 weight: 21
 ---
 

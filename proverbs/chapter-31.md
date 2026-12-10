@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 31 BBE | Read the Bible Online"
+title: "Proverbs 31"
 linkTitle: "31"
-description: >
-  Read Proverbs 31 Online | The words of Lemuel, king of Massa: the teaching which he had from his mother...
+description: "Proverbs 31 (BBE): The words of Lemuel, king of Massa: the teaching which he had from his mother..."
 weight: 31
 ---
 

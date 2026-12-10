@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 13 BBE | Read the Bible Online"
+title: "Proverbs 13"
 linkTitle: "13"
-description: >
-  Read Proverbs 13 Online | A wise son is a lover of teaching, but the ears of the haters of authority are shut to sharp words...
+description: "Proverbs 13 (BBE): A wise son is a lover of teaching, but the ears of the haters of authority are shut to sharp words..."
 weight: 13
 ---
 

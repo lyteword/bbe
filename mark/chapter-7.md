@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 BBE | Read the Bible Online"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Read Mark 7 Online | And there came together to him the Pharisees and certain of the scribes who had come from Jerusalem...
+description: "Mark 7 (BBE): And there came together to him the Pharisees and certain of the scribes who had come from Jerusalem..."
 weight: 7
 ---
 

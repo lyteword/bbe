@@ -1,8 +1,7 @@
 ---
-title: "Mark 10 BBE | Read the Bible Online"
+title: "Mark 10"
 linkTitle: "10"
-description: >
-  Read Mark 10 Online | And he got up, and went into the country of Judaea on the other side of Jordan: and great numbers of people came together to him again; and, as was his way, he gave them teaching...
+description: "Mark 10 (BBE): And he got up, and went into the country of Judaea on the other side of Jordan: and great numbers of people came together to him again; and, as was his way, he gave them teaching..."
 weight: 10
 ---
 

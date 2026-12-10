@@ -1,8 +1,7 @@
 ---
-title: "Mark 15 BBE | Read the Bible Online"
+title: "Mark 15"
 linkTitle: "15"
-description: >
-  Read Mark 15 Online | And the first thing in the morning the chief priests, with those in authority and the scribes and all the Sanhedrin, had a meeting, and put cords round Jesus, and took him away, and gave him up to Pilate...
+description: "Mark 15 (BBE): And the first thing in the morning the chief priests, with those in authority and the scribes and all the Sanhedrin, had a meeting, and put cords round Jesus, and took him away, and gave him up to Pilate..."
 weight: 15
 ---
 

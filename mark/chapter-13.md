@@ -1,8 +1,7 @@
 ---
-title: "Mark 13 BBE | Read the Bible Online"
+title: "Mark 13"
 linkTitle: "13"
-description: >
-  Read Mark 13 Online | And when he was going out of the Temple, one of his disciples said to him, Master, see, what stones and what buildings...
+description: "Mark 13 (BBE): And when he was going out of the Temple, one of his disciples said to him, Master, see, what stones and what buildings..."
 weight: 13
 ---
 

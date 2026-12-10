@@ -1,8 +1,7 @@
 ---
-title: "Mark 11 BBE | Read the Bible Online"
+title: "Mark 11"
 linkTitle: "11"
-description: >
-  Read Mark 11 Online | And when they came near to Jerusalem, to Beth-phage and Bethany, at the Mountain of Olives, he sent two of his disciples...
+description: "Mark 11 (BBE): And when they came near to Jerusalem, to Beth-phage and Bethany, at the Mountain of Olives, he sent two of his disciples..."
 weight: 11
 ---
 

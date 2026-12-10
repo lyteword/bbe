@@ -1,8 +1,7 @@
 ---
-title: "Mark 8 BBE | Read the Bible Online"
+title: "Mark 8"
 linkTitle: "8"
-description: >
-  Read Mark 8 Online | In those days again, when there was a great mass of people and they had no food, he made his disciples come to him and said to them...
+description: "Mark 8 (BBE): In those days again, when there was a great mass of people and they had no food, he made his disciples come to him and said to them..."
 weight: 8
 ---
 

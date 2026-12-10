@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 19 BBE | Read the Bible Online"
+title: "2 Samuel 19"
 linkTitle: "19"
-description: >
-  Read 2 Samuel 19 Online | And word was given to Joab that the king was weeping and sorrowing for Absalom...
+description: "2 Samuel 19 (BBE): And word was given to Joab that the king was weeping and sorrowing for Absalom..."
 weight: 19
 ---
 

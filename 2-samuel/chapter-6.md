@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 6 BBE | Read the Bible Online"
+title: "2 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 2 Samuel 6 Online | And David got together all the fighting-men of Israel to the number of thirty thousand...
+description: "2 Samuel 6 (BBE): And David got together all the fighting-men of Israel to the number of thirty thousand..."
 weight: 6
 ---
 

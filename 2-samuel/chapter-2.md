@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 2 BBE | Read the Bible Online"
+title: "2 Samuel 2"
 linkTitle: "2"
-description: >
-  Read 2 Samuel 2 Online | Now after this, David, questioning the Lord, said, Am I to go up into any of the towns of Judah? And the Lord said to him, Go up. And David said, Where am I to go? And he said, To Hebron...
+description: "2 Samuel 2 (BBE): Now after this, David, questioning the Lord, said, Am I to go up into any of the towns of Judah? And the Lord said to him, Go up. And David said, Where am I to go? And he said, To Hebron..."
 weight: 2
 ---
 

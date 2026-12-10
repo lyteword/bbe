@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 26 BBE | Read the Bible Online"
+title: "1 Samuel 26"
 linkTitle: "26"
-description: >
-  Read 1 Samuel 26 Online | And the Ziphites came to Saul at Gibeah, and said, Is not David waiting secretly near us in the hill of Hachilah, before the waste land...
+description: "1 Samuel 26 (BBE): And the Ziphites came to Saul at Gibeah, and said, Is not David waiting secretly near us in the hill of Hachilah, before the waste land..."
 weight: 26
 ---
 

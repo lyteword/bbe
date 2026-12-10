@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 23 BBE | Read the Bible Online"
+title: "1 Samuel 23"
 linkTitle: "23"
-description: >
-  Read 1 Samuel 23 Online | And they sent word to David, saying, The Philistines are fighting against Keilah and taking the grain from the grain-floors...
+description: "1 Samuel 23 (BBE): And they sent word to David, saying, The Philistines are fighting against Keilah and taking the grain from the grain-floors..."
 weight: 23
 ---
 

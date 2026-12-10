@@ -1,8 +1,7 @@
 ---
-title: "Genesis 3 BBE | Read the Bible Online"
+title: "Genesis 3"
 linkTitle: "3"
-description: >
-  Read Genesis 3 Online | Now the snake was wiser than any beast of the field which the Lord God had made. And he said to the woman, Has God truly said that you may not take of the fruit of any tree in the garden...
+description: "Genesis 3 (BBE): Now the snake was wiser than any beast of the field which the Lord God had made. And he said to the woman, Has God truly said that you may not take of the fruit of any tree in the garden..."
 weight: 3
 ---
 

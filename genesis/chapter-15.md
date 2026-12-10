@@ -1,8 +1,7 @@
 ---
-title: "Genesis 15 BBE | Read the Bible Online"
+title: "Genesis 15"
 linkTitle: "15"
-description: >
-  Read Genesis 15 Online | After these things, the word of the Lord came to Abram in a vision, saying, Have no fear, Abram: I will keep you safe, and great will be your reward...
+description: "Genesis 15 (BBE): After these things, the word of the Lord came to Abram in a vision, saying, Have no fear, Abram: I will keep you safe, and great will be your reward..."
 weight: 15
 ---
 

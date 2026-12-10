@@ -1,8 +1,7 @@
 ---
-title: "Genesis 10 BBE | Read the Bible Online"
+title: "Genesis 10"
 linkTitle: "10"
-description: >
-  Read Genesis 10 Online | Now these are the generations of the sons of Noah, Shem, Ham, and Japheth: these are the sons which they had after the great flow of waters...
+description: "Genesis 10 (BBE): Now these are the generations of the sons of Noah, Shem, Ham, and Japheth: these are the sons which they had after the great flow of waters..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 11 BBE | Read the Bible Online"
+title: "Genesis 11"
 linkTitle: "11"
-description: >
-  Read Genesis 11 Online | And all the earth had one language and one tongue...
+description: "Genesis 11 (BBE): And all the earth had one language and one tongue..."
 weight: 11
 ---
 

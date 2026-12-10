@@ -1,8 +1,7 @@
 ---
-title: "Genesis 33 BBE | Read the Bible Online"
+title: "Genesis 33"
 linkTitle: "33"
-description: >
-  Read Genesis 33 Online | Then Jacob, lifting up his eyes, saw Esau coming with his four hundred men. So he made a division of the children between Leah and Rachel and the two women-servants...
+description: "Genesis 33 (BBE): Then Jacob, lifting up his eyes, saw Esau coming with his four hundred men. So he made a division of the children between Leah and Rachel and the two women-servants..."
 weight: 33
 ---
 

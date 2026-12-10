@@ -1,8 +1,7 @@
 ---
-title: "Genesis 50 BBE | Read the Bible Online"
+title: "Genesis 50"
 linkTitle: "50"
-description: >
-  Read Genesis 50 Online | And Joseph put his head down on his father's face, weeping and kissing him...
+description: "Genesis 50 (BBE): And Joseph put his head down on his father's face, weeping and kissing him..."
 weight: 50
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 44 BBE | Read the Bible Online"
+title: "Genesis 44"
 linkTitle: "44"
-description: >
-  Read Genesis 44 Online | Then he gave orders to the servant who was over his house, saying, Put as much food into the men's bags as will go into them, and put every man's money in the mouth of his bag...
+description: "Genesis 44 (BBE): Then he gave orders to the servant who was over his house, saying, Put as much food into the men's bags as will go into them, and put every man's money in the mouth of his bag..."
 weight: 44
 ---
 

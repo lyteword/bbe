@@ -1,8 +1,7 @@
 ---
-title: "Genesis 49 BBE | Read the Bible Online"
+title: "Genesis 49"
 linkTitle: "49"
-description: >
-  Read Genesis 49 Online | And Jacob sent for his sons, and said, Come together, all of you, so that I may give you news of your fate in future times...
+description: "Genesis 49 (BBE): And Jacob sent for his sons, and said, Come together, all of you, so that I may give you news of your fate in future times..."
 weight: 49
 ---
 

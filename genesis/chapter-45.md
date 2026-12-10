@@ -1,8 +1,7 @@
 ---
-title: "Genesis 45 BBE | Read the Bible Online"
+title: "Genesis 45"
 linkTitle: "45"
-description: >
-  Read Genesis 45 Online | Then Joseph, unable to keep back his feelings before those who were with him, gave orders for everyone to be sent away, and no one was present when he made clear to his brothers who he was...
+description: "Genesis 45 (BBE): Then Joseph, unable to keep back his feelings before those who were with him, gave orders for everyone to be sent away, and no one was present when he made clear to his brothers who he was..."
 weight: 45
 ---
 

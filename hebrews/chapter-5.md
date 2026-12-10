@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 5 BBE | Read the Bible Online"
+title: "Hebrews 5"
 linkTitle: "5"
-description: >
-  Read Hebrews 5 Online | Every high priest who is taken from among men is given his position to take care of the interests of men in those things which have to do with God, so that he may make offerings for sins...
+description: "Hebrews 5 (BBE): Every high priest who is taken from among men is given his position to take care of the interests of men in those things which have to do with God, so that he may make offerings for sins..."
 weight: 5
 ---
 

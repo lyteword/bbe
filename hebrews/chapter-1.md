@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 BBE | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | In times past the word of God came to our fathers through the prophets, in different parts and in different ways...
+description: "Hebrews 1 (BBE): In times past the word of God came to our fathers through the prophets, in different parts and in different ways..."
 weight: 1
 ---
 

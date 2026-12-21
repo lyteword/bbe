@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "The Holy Bible: Bible in Basic English (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/bbe"
+url: "https://github.com/lyteword/bbe"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - bible-in-basic-english
+  - bbe
+  - basic-english
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Bible in Basic English"
+    authors:
+      - family-names: "Hooke"
+        given-names: "Samuel Henry"
+    year: 1949
+    publisher:
+      name: "Cambridge University Press"
+      city: "Cambridge"
+    notes: "Translated by S. H. Hooke in collaboration with C. K. Ogden's Orthological Institute (New Testament published 1941; complete Bible published by Cambridge University Press in 1949; 1965 Cambridge Press printing distributed in the United States without copyright notice, entering the U.S. public domain)."
+  - type: data
+    title: "Bible in Basic English (engBBE)"
+    authors:
+      - family-names: "Hooke"
+        given-names: "Samuel Henry"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=engBBE"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions."
